@@ -33,9 +33,9 @@ Hemp-Craft and Hempdustry 2 share some mechanics and textures, but they are comp
 |---|---|
 | **Music** | **[Nefuß](https://nefu1.bandcamp.com/)**: two tracks written for this mod, *Moonlight* ([Bandcamp](https://nefu1.bandcamp.com/track/moonlight) · [SoundCloud](https://soundcloud.com/user-427551104/moonlight)) and *Robadob* ([Bandcamp](https://nefu1.bandcamp.com/track/robadob-2) · [SoundCloud](https://soundcloud.com/user-427551104/robadob)). The game shows each track's artist and title while it plays |
 | **Russian translation** | **MargoxaTheGamer**, translated by hand from English |
-| **German translation** | **Gülps'sch420**: German and Swiss German, translated by hand from English; the Austrian locale is adapted from her German |
+| **German translation** | **Gülps'sch420**: German and Swiss German, translated by hand from English |
 | **Some of the textures** | a commissioned pixel artist, who was paid for the work and asked not to be credited by name |
-| **Everything else** | **Warlon Mhite**: the code and data, the rest of the art (textures, the music disc art, the paintings, the mod icon), and the English and French locales ([Translating](Translating) says how each locale was made) |
+| **Everything else** | **Warlon Mhite**: the code and data, the rest of the art (textures, the music disc art, the paintings, the mod icon), and the American English and French locales; the other regional locales were adapted with an LLM from those and from Gülps'sch420's German ([Translating](Translating) says how each locale was made) |
 
 The **Hempdustry 2** wordmark (the logo, which is not in the mod) was built with Ewan Howell's [Minecraft Title Generator](https://ewanhowell.com/plugins/minecraft-title-generator/), a Blockbench plugin. Its title lettering is the Minecraft logo's own, its subtitle font and flat texture are Ewan Howell's, and its grass textures are by ShrimpSnail, DamienBrittan, blank3times, Magminer and Ewan Howell; only the composition (wording, colour, proportions, layout) is Warlon's.
 

@@ -18,21 +18,21 @@ Counted from the files of 2.1.0 on Minecraft 1.21.11, which have **316** strings
 | Locale | In the game's language menu | Translated by | Status |
 |---|---|---|---|
 | `en_us` | English (United States) | Warlon Mhite | complete, 314 of 314: the source every other file is checked against |
-| `en_gb` | English (United Kingdom) | Warlon Mhite | complete |
-| `en_ca` | English (Canada) | Warlon Mhite | complete |
-| `en_au` | English (Australia) | Warlon Mhite | complete |
-| `en_nz` | English (New Zealand) | Warlon Mhite | complete |
+| `en_gb` | English (United Kingdom) | adapted with an LLM from Warlon Mhite's American English | complete |
+| `en_ca` | English (Canada) | adapted with an LLM from Warlon Mhite's American English | complete |
+| `en_au` | English (Australia) | adapted with an LLM from Warlon Mhite's American English | complete |
+| `en_nz` | English (New Zealand) | adapted with an LLM from Warlon Mhite's American English | complete |
 | `fr_fr` | Français (France) | Warlon Mhite | complete |
-| `fr_ca` | Français (Canada) | Warlon Mhite | complete |
-| `fr_ch` | Français (Suisse) | Warlon Mhite | complete |
+| `fr_ca` | Français (Canada) | adapted with an LLM from Warlon Mhite's French | complete |
+| `fr_ch` | Français (Suisse) | adapted with an LLM from Warlon Mhite's French | complete |
 | `de_de` | Deutsch (Deutschland) | **Gülps'sch420** | complete |
-| `de_at` | Deitsch (Österreich) | adapted from Gülps'sch420's German, with vanilla's Austrian words for the blocks it shares with vanilla | complete |
+| `de_at` | Deitsch (Österreich) | adapted with an LLM from Gülps'sch420's German, with vanilla's Austrian words for the blocks it shares with vanilla | complete |
 | `de_ch` | Schwiizerdütsch (Schwiiz) | **Gülps'sch420** | complete |
 | `ru_ru` | Русский (Россия) | **MargoxaTheGamer** | 178 of 316: catching up with 2.1 |
 
 **Russian is catching up with 2.1.** Nearly everything from before 2.1 is translated (a handful of 2.0 strings are still in English); most of what 2.1 adds (the hash family, the Redstone Vaporizer, indoor growing, Beldía, the furniture, the new advancements) still shows in English there. This is a known issue of 2.1.0, and the most useful place to help.
 
-**The regional locales** read well to us, but nobody who grew up speaking them has read them yet. If you are Canadian, British, Australian, a New Zealander, a Quebecer or Austrian, a read-through is worth a lot, even if all you find is one word nobody there would say.
+**The regional locales** were adapted with a Large Language Model, and nobody who grew up speaking them has read them yet. If you are Canadian, British, Australian, a New Zealander, a Quebecer or Austrian, a read-through is worth a lot, even if all you find is one word nobody there would say.
 
 > **Minecraft 1.21.1:** the files have 313 strings there, the same less the Hemp Shelf, the Hemp Harness and one item tag, which only exist on 1.21.11.
 

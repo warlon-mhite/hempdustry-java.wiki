@@ -134,6 +134,8 @@ At stages 6–7 the shears do something else. They snip one small, resin-caked s
 
 On average that is about four plants for a pinch, and nine pinches roll into a **Charas Ball**. What to do with it is on [Hash and Concentrates](Hash-and-Concentrates).
 
+*Minecraft 26.2:* a plant under a roof can also catch powdery mildew, which turns a quarter of its buds to schwag; a field plant never does. See [Indoor Growing](Indoor-Growing#powdery-mildew).
+
 ## Stress and schwag in a field
 
 *New in 2.1.*

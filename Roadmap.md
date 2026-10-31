@@ -6,6 +6,8 @@ What is out now, and what Hempdustry hopes to add after it. Everything past the 
 
 **2.1.0 is the current release**, out first as **2.1.0-beta**, for Fabric and NeoForge on Minecraft 1.21.11 and 1.21.1. It brings hash and the extraction bench (the Sifting Box, the Hemp Press, rosin and moon rocks), the Redstone Vaporizer, indoor growing, Beldía, glass bongs you can set down, schwag and stressed plants, the Hemp Bed, Hemp Parquet and more to build with, an outfit worth wearing, eighteen new advancements, and the NeoForge builds. The [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) has the full list, and [Installation](Installation) says which download you need.
 
+On **Minecraft 26.2** the same release comes with a few extras that need that version: a [footbag, jelly legs, powdery mildew](Minecraft-26.2) and more.
+
 Whatever comes next will keep the [Stability Promise](Stability-Promise): your 2.1 world opens on every later version.
 
 ## After that

@@ -164,6 +164,8 @@ Every smokeable gives **Hunger**, and its level is the dose: one bud Hunger I, t
 
 A well-fed player loses saturation first and notices late. A full green-out empties your saturation, so the next Hunger eats straight into the bar.
 
+*On Minecraft 26.2, eating under Hunger once you are too hungry to sprint earns the advancement [The Munchies](Advancements#smoking).*
+
 <details><summary>Reading a strain: what the strain file says, in plain words</summary>
 
 Each smokeable is a file in a datapack ([Datapacks](Datapacks), [Custom Strains](Custom-Strains)). What its fields mean in play:
@@ -231,7 +233,7 @@ A green-out **replaces** the hit: none of its effects arrive, and the bud, charg
 
 ### The spins (two buds)
 
-Instead of the hit's effects: **Nausea** for 20 s, and **Slowness II**, **Weakness II** and **Mining Fatigue II** for 15 s. Anything you already had keeps running, and the device's usual cooldown applies.
+Instead of the hit's effects: **Nausea** for 20 s, and **Slowness II**, **Weakness II** and **Mining Fatigue II** for 15 s. Anything you already had keeps running, and the device's usual cooldown applies. *On Minecraft 26.2 the Slowness also gives you [jelly legs](#jelly-legs).*
 
 ### A full green-out (three or more)
 
@@ -239,6 +241,10 @@ Instead of the hit's effects: **Nausea** for 20 s, and **Slowness II**, **Weakne
 - **Your saturation is emptied** (the cold sweat), so Hunger hits the food bar at once.
 - **Nausea** for 35 s, and **Slowness II**, **Weakness II** and **Mining Fatigue II** for 30 s.
 - **No smoking for 60 s** — every smokeable is locked out.
+
+### Jelly legs
+
+*Minecraft 26.2 only.* While a green-out slows you, either kind, your footing goes soft: you **slide a little** when you stop, as on slightly icy ground, and a hit **sends you further**. A squelch and a puff of slime say when it starts. Standing still is safe; a fight or a cliff edge is not. Milk firms your legs up again, and a Slowness potion on its own does not soften them. On NeoForge only the sliding is felt. Details: [Minecraft 26.2](Minecraft-26.2#jelly-legs).
 
 ### Over a whole bowl
 

@@ -9,6 +9,8 @@ four ways to smoke, a hash bench, a cannabutter kitchen, and fireproof building 
 what's left over. It aims to feel like something Mojang could have shipped: vanilla's rules,
 vanilla's numbers, and a few jokes.
 
+> **Minecraft 26.2** has its own builds, with a few things the older versions cannot have: a footbag, jelly legs, powdery mildew and more. [What is different there](Minecraft-26.2).
+
 > **This wiki documents Hempdustry 2.1.0**, first released as **2.1.0-beta**. Anything marked
 > *New in 2.1* is not in 2.0.x. If you are still on 2.0.3, everything else applies to you as well.
 

@@ -155,7 +155,7 @@ Usually, yes: a pack decides when the mod updates. Set `updateCheck` to `false` 
 
 ### Is there a version for Bedrock, Forge or an older Minecraft?
 
-No. Hempdustry 2 is for **Minecraft Java Edition 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**. There is nothing for Bedrock or Pocket Edition, for Forge (NeoForge is a different loader), or for Minecraft 1.21.2 to 1.21.10 and anything older. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life and are a different mod from this one. Newer Minecraft versions: watch the [Roadmap](Roadmap).
+No. Hempdustry 2 is for **Minecraft Java Edition 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**. There is nothing for Bedrock or Pocket Edition, for Forge (NeoForge is a different loader), or for Minecraft 1.21.2 to 1.21.10 and anything older. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life and are a different mod from this one. Minecraft 26.2 has its own builds, with a few extras: see [Minecraft 26.2](Minecraft-26.2). Newer Minecraft versions: watch the [Roadmap](Roadmap).
 
 ### Is EMI supported?
 

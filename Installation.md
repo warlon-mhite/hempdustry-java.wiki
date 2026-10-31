@@ -17,6 +17,8 @@ A file name reads `hempdustry-<loader>-<mod version>+<Minecraft version>.jar`. W
 
 Each jar loads only on its own Minecraft version: the 1.21.11 file will not start on 1.21.10 or 1.21.12, and there is no build for 1.21.2 to 1.21.10, for 1.20 or older, for Forge or for Bedrock. If you are on one of those, see the [FAQ](FAQ#is-there-a-version-for-bedrock-forge-or-an-older-minecraft).
 
+> **Minecraft 26.2.** The 26.2 builds (`2.1.0+26.2`) run on Java 25 and have a few things the older versions cannot: a footbag, jelly legs, powdery mildew and more. [What is different there](Minecraft-26.2).
+
 > **Minecraft 1.21.11 only.** The **Hemp Shelf** (vanilla has no shelves before 1.21.9), the **Hemp Harness** (the happy ghast arrived in 1.21.6) and bundles made from canvas (on 1.21.1 the bundle is still an experiment). A 1.21.1 world moved up to 1.21.11 gains them.
 
 ## What you need

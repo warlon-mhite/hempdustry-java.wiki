@@ -2,7 +2,7 @@
 
 Hempdustry adds one command, `/hempdustry reload`. This page covers it, and the vanilla commands that are most useful with the mod: giving items (including a packed bong or a dosed edible), finding where wild hemp grows, testing loot, and resetting advancements. For server owners, pack makers and anyone testing in a creative world.
 
-**On this page:** [/hempdustry reload](#hempdustry-reload) · [Giving items](#giving-items) · [Packed devices and dosed edibles](#packed-devices-and-dosed-edibles) · [Other vanilla commands](#other-vanilla-commands)
+**On this page:** [/hempdustry reload](#hempdustry-reload) · [Giving items](#giving-items) · [Packed devices and dosed edibles](#packed-devices-and-dosed-edibles) · [The time marker](#the-time-marker) · [Other vanilla commands](#other-vanilla-commands)
 
 ## /hempdustry reload
 
@@ -87,6 +87,16 @@ Strain ids are `hempdustry:indica`, `hempdustry:sativa`, `hempdustry:beldia`, an
 ```
 
 > **Tip:** keep loads to what a device can really hold — a pipe takes 2 buds, a bong 3, the vaporizer 1, a spliff 3 — and charges to its bowl's hits: pipe 2, bong 4, vaporizer 2. The mod never makes anything bigger, so nothing is balanced for it. The numbers are the shipped device data; a datapack can change them ([Datapacks](Datapacks)).
+
+## The time marker
+
+*Minecraft 26.2 only.* Minecraft 26.x lets `/time set` take named markers, and Hempdustry adds one beside `day`, `noon`, `night` and `midnight`:
+
+```
+/time set hempdustry:four_twenty
+```
+
+It puts the Overworld at 4:20 in the afternoon (tick 10333). It tab-completes, needs the same permission level as any `/time set`, and does nothing unless you type it. More: [Minecraft 26.2](Minecraft-26.2#420-on-the-clock).
 
 ## Other vanilla commands
 

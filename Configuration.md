@@ -62,6 +62,7 @@ Coughing is only a sound, so no setting changes it; the odds are in the device d
 | `cropGrowthMultiplier` | number | `1.0` | 0.05–20 | How fast all three strains grow, in fields, Grow Pots and Hydro Trays alike. It scales the chance that a random tick grows the plant, so `2.0` really is twice as fast — up to the point where every random tick grows it. Dry ground still never grows anything, and wild plants do not grow | `/hempdustry reload`, at once |
 | `machineSpeedMultiplier` | number | `1.0` | 0.05–20 | How fast the **Decarboxylator** (25 s a tray at 1.0) and the **Hemp Press** (10 s an item) work; `2.0` is twice as fast. The Infuser has its own section below | `/hempdustry reload`, at once |
 | `creepersSeekHemp` | switch | `true` | — | Whether creepers now and then wander into grown, open-sky hemp fields and lurk there. `false` makes them ordinary creepers again | `/hempdustry reload`, at once — on creepers already in the world too |
+| `mildew` | switch | `true` | — | *Minecraft 26.2 only.* Whether hemp under a roof can catch [powdery mildew](Minecraft-26.2#powdery-mildew). `false`: no plant catches it, and a plant that has it is clean again on its next random tick | `/hempdustry reload`, at once |
 
 > **Note:** with `machineSpeedMultiplier` changed on a server, a player's game still uses **its own** file for two cosmetic things: the rhythm of the Hemp Press's moving screw, and the times printed on the JEI and REI pages. What the machines actually do, and their progress bars, follow the server.
 
@@ -139,7 +140,8 @@ What the mod writes on first start (2.1.0, every line as written):
     "_comment": "cropGrowthMultiplier and machineSpeedMultiplier are speeds: 2.0 is twice as fast. machineSpeed drives the Decarboxylator and the Hemp Press; the Infuser has its own section. Whether bees pollinate hemp is the #minecraft:bee_growables tag, not a setting here. creepersSeekHemp=false stops creepers now and then wandering into grown, open-sky hemp fields; the goal is still added to them, it simply never starts, so it takes effect on the next /hempdustry reload.",
     "creepersSeekHemp": true,
     "cropGrowthMultiplier": 1.0,
-    "machineSpeedMultiplier": 1.0
+    "machineSpeedMultiplier": 1.0,
+    "mildew": true
   },
   "infuser": {
     "_comment": "Ticks. minTime is the earliest a batch can be pulled, fullTime a full simmer. 20 ticks = 1 second. Defaults are 5 and 15 minutes; the ceiling is 32000 (about 26 minutes), which is as long a simmer as the screen can be told about.",

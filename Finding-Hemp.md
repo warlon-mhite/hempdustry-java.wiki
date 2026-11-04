@@ -4,7 +4,7 @@ Every way into Hempdustry 2 that needs no crafting: the wild plants and where th
 
 **On this page:** [The short version](#the-short-version) · [Wild plants](#wild-plants) · [Tall grass](#tall-grass) · [Chests and suspicious sand](#chests-and-suspicious-sand) · [Fishing](#fishing) · [Music discs](#music-discs) · [The Villager Trade Rebalance experiment](#the-villager-trade-rebalance-experiment) · [When a datapack or a server changes things](#when-a-datapack-or-a-server-changes-things)
 
-All the chances here are the same on Minecraft 1.21.11 and 1.21.1, on Fabric and on NeoForge, at the mod's default settings.
+All the chances here are the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge, at the mod's default settings.
 
 ## The short version
 

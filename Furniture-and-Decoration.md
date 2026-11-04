@@ -63,7 +63,7 @@ Put it on a happy ghast as you would any harness; it wears it with the ropes and
 
 <img src="images/icons/hemp_leaf.png" width="32" height="32" alt=""> The **Hemp Leaf** is a banner pattern. At a loom, put a banner and a dye in their slots and a Hemp Leaf in the **pattern slot**, and pick the leaf: a seven-leaflet cannabis leaf, in any of the sixteen colours. **The leaf is not used up** — the loom only ever takes the banner and the dye — so one leaf serves you for good.
 
-The layer is named after its colour (*Green Cannabis Leaf*, *Black Cannabis Leaf*…). Put the banner on a shield in the crafting grid as usual and the leaf goes with it. It works on both Minecraft versions.
+The layer is named after its colour (*Green Cannabis Leaf*, *Black Cannabis Leaf*…). Put the banner on a shield in the crafting grid as usual and the leaf goes with it. It works on every Minecraft version.
 
 <img src="images/screens/banner-pattern.webp" width="320" alt="A white banner with a green cannabis leaf">
 

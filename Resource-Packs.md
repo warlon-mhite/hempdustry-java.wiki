@@ -7,7 +7,7 @@ Where Hempdustry 2 keeps its art, models, block states and sounds, and the rules
 ## Basics
 
 - Everything is under **`assets/hempdustry/`**. The mod's jar is a zip file: open it and copy what you want to replace from `assets/hempdustry/`, keeping the path.
-- **`pack.mcmeta`:** on Minecraft 1.21.11 the resource pack format is 75 — `{"pack": {"description": "…", "min_format": 75, "max_format": 75}}`; on 1.21.1 it is 34 — `{"pack": {"description": "…", "pack_format": 34}}`.
+- **`pack.mcmeta`:** on Minecraft 1.21.11 the resource pack format is 75 — `{"pack": {"description": "…", "min_format": 75, "max_format": 75}}`; on 1.21.1 it is 34 — `{"pack": {"description": "…", "pack_format": 34}}`; on 26.2 it is 88 and on 26.3 97, written as on 1.21.11.
 - **On 1.21.11 an item's look starts at its item definition**, `items/<id>.json`, which picks a model from `models/`; the model names the textures. On 1.21.1 the model `models/item/<id>.json` is the start, with `overrides`. Replacing a texture works the same on both.
 - **Paths are a promise.** A model, texture, block state or sound file keeps its name from one release to the next, so a pack keeps working ([Stability Promise](Stability-Promise)). What is free to change is the pixels.
 - **Text** is in `lang/<locale>.json` — twelve locales; a pack's lang file overrides the mod's line by line ([Translating](Translating)).
@@ -63,6 +63,7 @@ The three crops' block states are **multipart** (`blockstates/indica_crop.json`,
 | `condition` | `natural`, `ambient`, `lamp`, `grow_lamp`, `stressed` | all three: how the plant grew ([Indoor Growing](Indoor-Growing)) |
 | `trimmed_early`, `trimmed_late` | `true`, `false` | all three |
 | `rubbed` | `true`, `false` | all three (rubbed for charas) |
+| `mildew` | `clean`, `mildewed`, `sulfured` | all three, *Minecraft 26.2 and 26.3 only* ([powdery mildew](Minecraft-26.x#powdery-mildew)) |
 
 **The shipped block states key on `age`, `half` or `segment`, and `condition` — `stressed` or not — only.** A pack may key on any property above (a rubbed plant, a lamp-grown one), but in a multipart file every possible state must match at least one part, or that plant draws nothing. A pack that replaced a whole crop block state file for 2.0 still works; it simply shows no stressed art.
 
@@ -269,6 +270,19 @@ Titles and authors are the lang keys `painting.hempdustry.<id>.title` and `.auth
 | **Hemp Harness** on a happy ghast | `textures/entity/equipment/happy_ghast_body/hemp_harness.png` (128×128), `equipment/hemp_harness.json`; item `item/hemp_harness` | *Minecraft 1.21.11 only.* |
 | **Hemp Shelf** | `textures/block/hemp_planks_shelf.png` (32×32, vanilla's shelf layout) | *Minecraft 1.21.11 only.* |
 | The mod's icon | `assets/hempdustry/icon.png` | shown in the loader's mod list |
+
+## Differences on Minecraft 26.2 and 26.3
+
+Items are drawn as on 1.21.11, so everything above holds. Minecraft 26.x draws beds and signs differently, and a few files exist only there:
+
+| | Minecraft 1.21.11 | Minecraft 26.x |
+|---|---|---|
+| Resource pack format | 75 | 88 on 26.2, 97 on 26.3 |
+| Hemp Bed | `textures/entity/bed/hemp.png`, drawn by a block entity | block models `models/block/hemp_bed_head.json` and `_foot.json` (parents `minecraft:block/template_bed_head` and `_foot`), with seven face textures `textures/block/hemp_bed_{head,foot}_<face>.png` |
+| Signs | `textures/entity/signs/hemp.png` and `hanging/hemp.png` | the same, plus the block textures `textures/block/hemp_planks_sign.png` and `hemp_planks_hanging_sign.png` (32×32) and the edit screen's `textures/gui/signs/hemp.png` |
+| Powdery mildew | — | `textures/block/<strain>_crop_stage<n>_mildew.png` (white powder) and `_sulfur.png` (a sulfured plant), drawn over the crop by its block state |
+| The outfit on babies | — | `textures/entity/equipment/humanoid_baby/hemp_fiber.png` and `hemp_fiber_dyeable.png` |
+| An element that is not shaded | `"shade": false` (26.2 too) | on 26.3, `"shade_direction_override": "up"`; 26.3 skips `shade` without a word, and the face comes out a shade darker |
 
 ## Differences on Minecraft 1.21.1
 

@@ -4,7 +4,7 @@ Every way to smoke in Hempdustry 2, one by one: the recipe, how many hits it las
 
 **On this page:** [At a glance](#at-a-glance) · [What goes in which device](#what-goes-in-which-device) · [Spliff](#spliff) · [Wooden Pipe](#wooden-pipe) · [Bong](#bong) · [Redstone Vaporizer](#redstone-vaporizer) · [Enchanting and repairing](#enchanting-and-repairing)
 
-Everything here is the same on Minecraft 1.21.11 and 1.21.1, on Fabric and on NeoForge. JEI or REI (and EMI on 1.21.1) show every recipe and every way to pack a device in game.
+Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge. JEI or REI (and EMI on 1.21.1) show every recipe and every way to pack a device in game.
 
 ## At a glance
 

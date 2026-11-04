@@ -4,7 +4,7 @@
 * [Installation](Installation)
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
-* [Minecraft 26.2](Minecraft-26.2)
+* [Minecraft 26.2 and 26.3](Minecraft-26.x)
 
 **Growing**
 * [Strains](Strains)

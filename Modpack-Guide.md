@@ -12,12 +12,14 @@ Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the 
 
 | | Fabric | NeoForge |
 |---|---|---|
-| **Minecraft 1.21.11** | `hempdustry-fabric-2.1.0-beta+1.21.11.jar` — Fabric Loader 0.18.2+, Fabric API 0.139.4+1.21.11 or newer | `hempdustry-neoforge-2.1.0-beta+1.21.11.jar` — NeoForge 21.11.45+ |
-| **Minecraft 1.21.1** | `hempdustry-fabric-2.1.0-beta+1.21.1.jar` — Fabric Loader 0.16.5+, Fabric API 0.105.0+1.21.1 or newer | `hempdustry-neoforge-2.1.0-beta+1.21.1.jar` — NeoForge 21.1.209+ |
+| **Minecraft 26.3** | `hempdustry-fabric-2.1.0+26.3.jar` — Fabric Loader 0.20.1+, Fabric API 0.165.0+26.3 or newer | `hempdustry-neoforge-2.1.0+26.3.jar` — NeoForge 26.3.0.101+ |
+| **Minecraft 26.2** | `hempdustry-fabric-2.1.0+26.2.jar` — Fabric Loader 0.20.1+, Fabric API 0.161.0+26.2 or newer | `hempdustry-neoforge-2.1.0+26.2.jar` — NeoForge 26.2.0.93+ |
+| **Minecraft 1.21.11** | `hempdustry-fabric-2.1.0+1.21.11.jar` — Fabric Loader 0.18.2+, Fabric API 0.139.4+1.21.11 or newer | `hempdustry-neoforge-2.1.0+1.21.11.jar` — NeoForge 21.11.45+ |
+| **Minecraft 1.21.1** | `hempdustry-fabric-2.1.0+1.21.1.jar` — Fabric Loader 0.16.5+, Fabric API 0.105.0+1.21.1 or newer | `hempdustry-neoforge-2.1.0+1.21.1.jar` — NeoForge 21.1.209+ |
 
 - **One jar, on the client and on the server.** It is required on both; a player without it cannot join.
-- **Java 21.** On NeoForge the mod needs nothing else; on Fabric only Fabric API.
-- **The four builds have the same features**, bar two blocks the older game has no place for: the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6) are Minecraft 1.21.11 only.
+- **Java 21, or 25 on 26.x.** On NeoForge the mod needs nothing else; on Fabric only Fabric API.
+- **The builds have the same features**, bar two blocks 1.21.1 has no place for, the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6), and the few things only 26.2 and 26.3 have ([Minecraft 26.x](Minecraft-26.x)).
 - **Ship a config with `"updateCheck": false`** in its `client` section. Otherwise each player's game asks once on start-up whether a newer Hempdustry exists and says so in chat — an update your players cannot take until you ship it. A file holding just that is enough; the mod fills in the rest:
 
 ```json
@@ -34,12 +36,14 @@ Optional, and the mod loads none of its viewer code unless the viewer is there.
 
 | | JEI | REI | EMI |
 |---|---|---|---|
+| Minecraft 26.3 | yes | yes (on NeoForge, Architectury API 22.0.5 or newer: 22.0.3 stops NeoForge 26.3 from starting) | — |
+| Minecraft 26.2 | yes | Fabric only | — |
 | Minecraft 1.21.11 | yes | yes | — (EMI has never been released past 1.21.1) |
 | Minecraft 1.21.1 | yes | yes | yes |
 
 Each shows pages for the Decarboxylator, the Infuser, the cauldron steps (retting and washing), the Hemp Press, dry sifting and the ice-water wash, plus an **In the World** page for what has no recipe behind it (trimming a plant, rubbing charas, cutting a hash bar, the vaporizer's scorched hemp, schwag), information pages for the Grow Pot, Hydro Tray and Grow Lamp, and every packing combination in the ordinary crafting tab.
 
-> **Watch out:** on a **Minecraft 1.21.11** dedicated server, JEI shows the mod's *crafting* recipes only if JEI is installed on the server too — since 1.21.2 a server no longer sends players its recipes. The machine and packing pages show either way. Put JEI in your server pack.
+> **Watch out:** on a **Minecraft 1.21.11 or 26.x** dedicated server, JEI shows the mod's *crafting* recipes only if JEI is installed on the server too — since 1.21.2 a server no longer sends players its recipes. The machine and packing pages show either way. Put JEI in your server pack.
 
 ## Hooks that need no code
 
@@ -164,7 +168,9 @@ The placed features are `hempdustry:indica_placed`, `indica_cave_placed`, `sativ
 | Furnace fuel | set in code | data map `data/neoforge/data_maps/item/furnace_fuels.json` — a datapack can change it |
 | Flammability | set in code | set in code |
 
-The numbers are the same on both loaders. The hemp wood set — planks, stairs, slabs, doors, signs, the shelf, the parquet — is never fuel, like crimson and warped, because it is in vanilla's `#minecraft:non_flammable_wood`.
+That is Minecraft 1.21.11, 1.21.1 and 26.2. **On Minecraft 26.3** compost and fuel are part of each item, and the numbers are datapack entries on both loaders, in `data/hempdustry/context_int_provider/cooking/time_<ticks>.json` and `compostable/chance_<percent>.json`; each entry serves every Hempdustry item with that value ([Minecraft 26.x](Minecraft-26.x#for-servers-and-pack-makers)).
+
+The numbers are the same on both loaders and every version. The hemp wood set — planks, stairs, slabs, doors, signs, the shelf, the parquet — is never fuel, like crimson and warped, because it is in vanilla's `#minecraft:non_flammable_wood`.
 
 <details><summary>The compost chances and burn times</summary>
 

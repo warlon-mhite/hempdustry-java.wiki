@@ -4,7 +4,7 @@ Hempdustry 2 has three plants you can grow: **Purple Kush**, **Lemon Haze** and 
 
 **On this page:** [At a glance](#at-a-glance) · [Purple Kush](#purple-kush) · [Lemon Haze](#lemon-haze) · [Beldía](#beldía) · [The harvest, side by side](#the-harvest-side-by-side) · [Smoked](#smoked) · [Strains with no plant](#strains-with-no-plant) · [IDs](#ids)
 
-Everything here is the same on Minecraft 1.21.11 and 1.21.1, on Fabric and on NeoForge.
+Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge.
 
 ## At a glance
 

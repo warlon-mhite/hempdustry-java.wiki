@@ -6,7 +6,7 @@ Growing hemp under a roof: the **Grow Pot**, the **Hydro Tray** and the **Grow L
 
 **On this page:** [Quick start](#quick-start) · [The Grow Pot](#the-grow-pot) · [The Hydro Tray](#the-hydro-tray) · [How fast, side by side](#how-fast-side-by-side) · [The Grow Lamp](#the-grow-lamp) · [Other lights](#other-lights) · [The light record](#the-light-record) · [Stress](#stress) · [Powdery mildew](#powdery-mildew) · [Automation with dispensers](#automation-with-dispensers) · [A sample grow room](#a-sample-grow-room) · [Top Shelf](#top-shelf)
 
-Everything here is the same on Minecraft 1.21.11 and 1.21.1, on Fabric and on NeoForge. JEI and REI (and EMI on 1.21.1) have an information page for each of the three blocks.
+Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge, except what is marked *Minecraft 26.2 and 26.3*. JEI and REI (and EMI on 1.21.1) have an information page for each of the three blocks.
 
 ![A grow aisle: rows of Grow Pots of Purple Kush and Lemon Haze under Grow Lamps hanging from the ceiling](images/screens/grow-aisle.webp)
 
@@ -211,7 +211,7 @@ The rules:
 
 ## Powdery mildew
 
-*Minecraft 26.2 only.* Stress is not the only way a roofed grow goes wrong. Hemp under a roof (glass included) can catch **powdery mildew**: about 1 chance in 150 per growth step, white powder on the plant, and a spread to the plants right beside it. A field plant never catches it, and it never kills a plant. At harvest **a quarter of a mildewed plant's buds** come out as Schwag (20%, 15% or 10% with Fortune I to III). Shears in a trim window clear it, with no leaf; vanilla's **potent sulfur under water** gives off a gas that keeps plants within 3 blocks clean, but a plant gassed while it flowers is left *sulfured* and a tenth of its buds turn to schwag. Mildew is not stress, so it costs no bud and gives no seeds. The whole story, and the switch to turn it off: [Minecraft 26.2](Minecraft-26.2#powdery-mildew).
+*Minecraft 26.2 and 26.3 only.* Stress is not the only way a roofed grow goes wrong. Hemp under a roof (glass included) can catch **powdery mildew**: about 1 chance in 150 per growth step, white powder on the plant, and a spread to the plants right beside it. A field plant never catches it, and it never kills a plant. At harvest **a quarter of a mildewed plant's buds** come out as Schwag (20%, 15% or 10% with Fortune I to III). Shears in a trim window clear it, with no leaf; vanilla's **potent sulfur under water** gives off a gas that keeps plants within 3 blocks clean, but a plant gassed while it flowers is left *sulfured* and a tenth of its buds turn to schwag. Mildew is not stress, so it costs no bud and gives no seeds. The whole story, and the switch to turn it off: [Minecraft 26.x](Minecraft-26.x#powdery-mildew).
 
 ## Automation with dispensers
 

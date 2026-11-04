@@ -7,7 +7,7 @@ Every setting in `config/hempdustry.json`: what it does, its default and range, 
 ## The file
 
 - **Where:** `config/hempdustry.json`, in the server's folder — or, in single player, in the game's own `config/` folder, where it applies to every world.
-- **When it is read:** once when the game or server starts, and again by [`/hempdustry reload`](Commands) (permission level 2). It is the same file and the same keys on Fabric and NeoForge, Minecraft 1.21.11 and 1.21.1.
+- **When it is read:** once when the game or server starts, and again by [`/hempdustry reload`](Commands) (permission level 2). It is the same file and the same keys on Fabric and NeoForge, Minecraft 26.3, 26.2, 1.21.11 and 1.21.1.
 - **It is rewritten every time it is read successfully**: complete, every key present, the keys in alphabetical order with a `_comment` line first in each section. A setting added in a later version appears in your file at its default; there is never a migration step. Your own comments and unknown keys are dropped when it is rewritten.
 - **Server-side, except `client`.** A player's own `effects`, `world`, `infuser` and `loot` sections do nothing on someone else's server, and the machine screens are sent the server's timings, so their progress bars are always right.
 - **Values out of range are pulled into range** and logged as a warning (`Config effects.maxLevel was 99, clamped to 10`), and the corrected value is written back. A file the mod cannot read at all — broken JSON, a word where a number goes — is left untouched and nothing in it is applied; see [Server Guide](Server-Guide#the-config-file).
@@ -62,7 +62,7 @@ Coughing is only a sound, so no setting changes it; the odds are in the device d
 | `cropGrowthMultiplier` | number | `1.0` | 0.05–20 | How fast all three strains grow, in fields, Grow Pots and Hydro Trays alike. It scales the chance that a random tick grows the plant, so `2.0` really is twice as fast — up to the point where every random tick grows it. Dry ground still never grows anything, and wild plants do not grow | `/hempdustry reload`, at once |
 | `machineSpeedMultiplier` | number | `1.0` | 0.05–20 | How fast the **Decarboxylator** (25 s a tray at 1.0) and the **Hemp Press** (10 s an item) work; `2.0` is twice as fast. The Infuser has its own section below | `/hempdustry reload`, at once |
 | `creepersSeekHemp` | switch | `true` | — | Whether creepers now and then wander into grown, open-sky hemp fields and lurk there. `false` makes them ordinary creepers again | `/hempdustry reload`, at once — on creepers already in the world too |
-| `mildew` | switch | `true` | — | *Minecraft 26.2 only.* Whether hemp under a roof can catch [powdery mildew](Minecraft-26.2#powdery-mildew). `false`: no plant catches it, and a plant that has it is clean again on its next random tick | `/hempdustry reload`, at once |
+| `mildew` | switch | `true` | — | *Minecraft 26.2 and 26.3 only.* Whether hemp under a roof can catch [powdery mildew](Minecraft-26.x#powdery-mildew). `false`: no plant catches it, and a plant that has it is clean again on its next random tick | `/hempdustry reload`, at once |
 
 > **Note:** with `machineSpeedMultiplier` changed on a server, a player's game still uses **its own** file for two cosmetic things: the rhythm of the Hemp Press's moving screw, and the times printed on the JEI and REI pages. What the machines actually do, and their progress bars, follow the server.
 

@@ -152,6 +152,8 @@ A hash spliff is a plain crafting recipe whose result carries both strains. This
 }
 ```
 
+**Minecraft 26.2 and 26.3** take the 1.21.11 file as it is. (The mod's own recipes there leave out `category` and `count`, which default to `misc` and 1.)
+
 **Minecraft 1.21.1** writes ingredients as objects; everything else is the same:
 
 ```json
@@ -198,6 +200,8 @@ The rebalanced Lemon Haze from step 1 would sit beside it at `data/hempdustry/he
 }
 ```
 
+**On Minecraft 26.2** the data pack format is **107**, and **on 26.3 121**: the same file with those numbers in `min_format` and `max_format`.
+
 **`pack.mcmeta` for Minecraft 1.21.1** (data pack format 48):
 
 ```json
@@ -209,7 +213,7 @@ The rebalanced Lemon Haze from step 1 would sit beside it at `data/hempdustry/he
 }
 ```
 
-A pack for both versions is simplest as two packs: the recipe's ingredient syntax differs anyway. The strain file itself is the same on both.
+A pack for several versions is simplest as one pack each: the format numbers differ, and on 1.21.1 the recipe's ingredient syntax too. The strain file itself is the same on all of them.
 
 ## 4. Test it in game
 

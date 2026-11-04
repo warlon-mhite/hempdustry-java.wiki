@@ -4,7 +4,7 @@ How to grow hemp in the open: planting, how fast it grows, harvesting, trimming 
 
 **On this page:** [Quick start](#quick-start) · [Planting](#planting) · [How fast it grows](#how-fast-it-grows) · [Headroom](#headroom) · [Harvesting](#harvesting) · [Trimming](#trimming) · [Rubbing a ripe plant for charas](#rubbing-a-ripe-plant-for-charas) · [Stress and schwag in a field](#stress-and-schwag-in-a-field) · [Bees and animals](#bees-and-animals) · [Creepers](#creepers) · [The smell of a ripe plant](#the-smell-of-a-ripe-plant) · [Wild plants and flower pots](#wild-plants-and-flower-pots) · [Composting](#composting)
 
-Everything here is the same on Minecraft 1.21.11 and 1.21.1, on Fabric and on NeoForge. Times and odds are the mod's defaults; a server can speed growth up or slow it down ([Configuration](Configuration)).
+Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge, except what is marked *Minecraft 26.2 and 26.3*. Times and odds are the mod's defaults; a server can speed growth up or slow it down ([Configuration](Configuration)).
 
 ![A homestead field: Purple Kush on the left and Lemon Haze on the right, each watered by a channel down the middle](images/screens/homestead-field.webp)
 
@@ -134,7 +134,7 @@ At stages 6–7 the shears do something else. They snip one small, resin-caked s
 
 On average that is about four plants for a pinch, and nine pinches roll into a **Charas Ball**. What to do with it is on [Hash and Concentrates](Hash-and-Concentrates).
 
-*Minecraft 26.2:* a plant under a roof can also catch powdery mildew, which turns a quarter of its buds to schwag; a field plant never does. See [Indoor Growing](Indoor-Growing#powdery-mildew).
+*Minecraft 26.2 and 26.3:* a plant under a roof can also catch powdery mildew, which turns a quarter of its buds to schwag; a field plant never does. See [Indoor Growing](Indoor-Growing#powdery-mildew).
 
 ## Stress and schwag in a field
 

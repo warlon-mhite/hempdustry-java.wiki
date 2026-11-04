@@ -42,7 +42,7 @@ The words a player meets in Hempdustry: real-world terms from the hemp trade and
 
 **Fan leaf** · the big, many-bladed leaves cannabis is drawn with. In the game, the **Hemp Leaf**, which goes to the Decarboxylator or the Sifting Box. → [Growing Hemp](Growing-Hemp)
 
-**Footbag** · a small bag kicked back and forth between friends; invented in Oregon in 1972. In the game, a large sulfur cube that swallows a **Hemp Bale** (Minecraft 26.2). → [Minecraft 26.2](Minecraft-26.2#the-footbag)
+**Footbag** · a small bag kicked back and forth between friends; invented in Oregon in 1972. In the game, a large sulfur cube that swallows a **Hemp Bale** (Minecraft 26.2 and 26.3). → [Minecraft 26.x](Minecraft-26.x#the-footbag)
 
 **Green-out** · real slang for feeling sick, dizzy and pale after too much cannabis. In the game, a big dose carries a chance of losing the hit and spending a while nauseous instead; at a dose of three it also ends the high you had and keeps you from smoking for a minute. A single bud never does it, and the Redstone Vaporizer never does. → [Smoking](Smoking)
 
@@ -88,7 +88,7 @@ The words a player meets in Hempdustry: real-world terms from the hemp trade and
 
 ## S
 
-**Powdery mildew** · a white fungal coating that cannabis grown indoors in still air catches. In the game, hemp under a roof can catch it (Minecraft 26.2); shears or sulfur gas clear it. → [Minecraft 26.2](Minecraft-26.2#powdery-mildew)
+**Powdery mildew** · a white fungal coating that cannabis grown indoors in still air catches. In the game, hemp under a roof can catch it (Minecraft 26.2 and 26.3); shears or sulfur gas clear it. → [Minecraft 26.x](Minecraft-26.x#powdery-mildew)
 
 **Schwag** · slang for low-grade cannabis: seedy, stemmy, weak. In the game, **Schwag** is a bud gone wrong, rare from a healthy plant and common from a stressed one. Smoking it mostly just poisons you. → [Growing Hemp](Growing-Hemp)
 

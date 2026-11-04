@@ -13,7 +13,7 @@ Re-reads `config/hempdustry.json` without a restart.
 | **Permission** | level 2 — operators, command blocks, functions and the server console. The same bar vanilla puts on `/reload` and `/gamerule`. Players below it do not see `/hempdustry` at all, not even in tab completion |
 | **Success** | *Hempdustry config reloaded.* — shown to whoever ran it, sent to the other operators online and written to the server log, the way vanilla announces a `/gamerule` change |
 | **Failure** | *Could not read config/hempdustry.json, so nothing changed — the server log says why.* The file is left exactly as it is, and the settings already running stay |
-| **Loaders** | the same on Fabric and NeoForge, Minecraft 1.21.11 and 1.21.1 |
+| **Loaders** | the same on Fabric and NeoForge, Minecraft 26.3, 26.2, 1.21.11 and 1.21.1 |
 
 ```
 /hempdustry reload
@@ -90,13 +90,13 @@ Strain ids are `hempdustry:indica`, `hempdustry:sativa`, `hempdustry:beldia`, an
 
 ## The time marker
 
-*Minecraft 26.2 only.* Minecraft 26.x lets `/time set` take named markers, and Hempdustry adds one beside `day`, `noon`, `night` and `midnight`:
+*Minecraft 26.2 and 26.3 only.* Minecraft 26.x lets `/time set` take named markers, and Hempdustry adds one beside `day`, `noon`, `night` and `midnight`:
 
 ```
 /time set hempdustry:four_twenty
 ```
 
-It puts the Overworld at 4:20 in the afternoon (tick 10333). It tab-completes, needs the same permission level as any `/time set`, and does nothing unless you type it. More: [Minecraft 26.2](Minecraft-26.2#420-on-the-clock).
+It puts the Overworld at 4:20 in the afternoon (tick 10333). It tab-completes, needs the same permission level as any `/time set`, and does nothing unless you type it. More: [Minecraft 26.x](Minecraft-26.x#420-on-the-clock).
 
 ## Other vanilla commands
 

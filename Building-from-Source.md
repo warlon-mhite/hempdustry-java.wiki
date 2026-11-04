@@ -5,7 +5,7 @@ How to build Hempdustry yourself, run it in a development client, regenerate its
 **On this page**
 
 - [What you need](#what-you-need)
-- [The two Minecraft versions](#the-two-minecraft-versions)
+- [The Minecraft versions](#the-minecraft-versions)
 - [The Gradle tasks](#the-gradle-tasks)
 - [The project layout](#the-project-layout)
 - [Generated and hand-written resources](#generated-and-hand-written-resources)
@@ -16,7 +16,7 @@ How to build Hempdustry yourself, run it in a development client, regenerate its
 
 ## What you need
 
-- **JDK 21.** The build asks Gradle for a Java 21 toolchain and compiles to Java 21.
+- **JDK 21.** The build asks Gradle for a Java 21 toolchain and compiles to Java 21. **On the 26.x lines, JDK 25 as well**: the mod compiles to Java 25 there, and NeoForge's build tools still run on 21. Gradle finds installed JDKs itself; if it does not, list them in `org.gradle.java.installations.paths` in `~/.gradle/gradle.properties`.
 - **Git**, to clone the repository (and the gates use it).
 - **Python 3**, only for the checking scripts in `scripts/`. They use the standard library alone; CI runs them on Python 3.12.
 - Nothing else: Gradle comes with the repository (`./gradlew`, or `gradlew.bat` on Windows) and downloads Minecraft, the loaders and the recipe viewers itself.
@@ -29,21 +29,22 @@ cd hempdustry-fabric
 
 The first build takes a while: it downloads and decompiles Minecraft for both loaders. To work in an IDE, open the folder in IntelliJ IDEA (or any IDE that imports Gradle projects) as a Gradle project.
 
-## The two Minecraft versions
+## The Minecraft versions
 
-Hempdustry is built for **Minecraft 1.21.11** and **Minecraft 1.21.1**, each on Fabric and NeoForge. The two Minecraft versions are separate lines of the same repository, each on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub. What differs:
+Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge. Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub. What differs:
 
-| | 1.21.11 line | 1.21.1 line |
-|---|---|---|
-| Fabric Loader | 0.18.2 | 0.16.5 |
-| Fabric API | 0.139.4+1.21.11 | 0.105.0+1.21.1 |
-| NeoForge | 21.11.45 | 21.1.209 |
-| Parchment | 1.21.11 · 2025.12.20 | 1.21.1 · 2024.11.17 |
-| Recipe viewers in the dev client | JEI (default), REI | EMI (default), JEI, REI |
-| Content only this line has | the Hemp Shelf and the Hemp Harness | — |
-| How a game test is written | a function plus a `test_instance` file | an `@GameTest` method |
+| | 26.3 line | 26.2 line | 1.21.11 line | 1.21.1 line |
+|---|---|---|---|---|
+| Java | 25 (and 21 for NeoForge's tools) | 25 (and 21 for NeoForge's tools) | 21 | 21 |
+| Fabric Loader | 0.20.1 | 0.20.1 | 0.18.2 | 0.16.5 |
+| Fabric API | 0.165.0+26.3 | 0.161.0+26.2 | 0.139.4+1.21.11 | 0.105.0+1.21.1 |
+| NeoForge | 26.3.0.101 | 26.2.0.93 | 21.11.45 | 21.1.209 |
+| Names | Mojang's, shipped with the game | Mojang's, shipped with the game | Parchment 1.21.11 · 2025.12.20 | Parchment 1.21.1 · 2024.11.17 |
+| Recipe viewers in the dev client | JEI (default), REI | JEI (default), REI on Fabric | JEI (default), REI | EMI (default), JEI, REI |
+| Content only this line has | the [26.x extras](Minecraft-26.x) | the [26.x extras](Minecraft-26.x) | — | — |
+| How a game test is written | a function plus a `test_instance` file | a function plus a `test_instance` file | a function plus a `test_instance` file | an `@GameTest` method |
 
-The loader versions are both what the mod is built against and the oldest it supports; `gradle.properties` holds them all. A change usually belongs on both lines. If you only built and tested one, say so in your pull request.
+The loader versions are both what the mod is built against and the oldest it supports; `gradle.properties` holds them all. A change usually belongs on every line. If you only built and tested one, say so in your pull request.
 
 ## The Gradle tasks
 
@@ -57,7 +58,7 @@ Name the project in every run task: a bare `runClient` starts both loaders, one 
 | `-Pviewer=jei`, `-Pviewer=rei`, `-Pviewer=none` | Added to a `runClient`: which recipe viewer the dev client loads. JEI is the default. On the 1.21.1 line `-Pviewer=emi` too, and EMI is the default there |
 | `./gradlew :fabric:runServer` | A development dedicated server on Fabric (`:neoforge:runServer` on NeoForge) |
 | `./gradlew :fabric:runDatagen` | Regenerates the shared data: models, recipes, loot tables, tags, advancements, worldgen, strains and the balance data |
-| `./gradlew :neoforge:runData` | Regenerates the few files only NeoForge reads: compost chances, furnace fuel and the wild patches' biome modifiers |
+| `./gradlew :neoforge:runData` | Regenerates the few files only NeoForge reads: compost chances, furnace fuel and the wild patches' biome modifiers (on 26.3 only the biome modifiers: compost and fuel are shared data there) |
 | `./gradlew :fabric:runGametest` | Boots a headless server and runs every game test, on Fabric |
 | `./gradlew :neoforge:runGameTestServer` | The same on NeoForge |
 
@@ -108,7 +109,7 @@ What they hold the mod to:
 - **The frozen-surface test** (`the_frozen_surface_holds`). Each public release's ids, block state values, advancement criteria, asset paths and config keys are recorded in `common/src/gametest/resources/frozen/`, and the test fails if a build has lost any of them. This is the [Stability Promise](Stability-Promise) as a test. Additions are free; removing something on purpose means an entry in `frozen/retired.txt` saying how old worlds and packs survive it, and that is a conversation to have first.
 - **Old data still loads** (`old_data_still_loads`): a released build's data files, stacks and machine contents still decode.
 
-**Adding a test** on the 1.21.11 line: a function taking a `GameTestHelper`, one `register(...)` line in `HempdustryGameTests.registerAll()`, and one JSON in `common/src/gametest/resources/data/hempdustry-gametest/test_instance/`. A JSON with no function, or a function with no JSON, stops the test server at start-up rather than silently skipping. On the 1.21.1 line a test is an `@GameTest` method in a class listed in `HempdustryGameTests.CLASSES` (Minecraft changed its test framework in 1.21.5, so tests don't copy between the lines unchanged). Something only one loader can answer goes through `TestPlatform`.
+**Adding a test** on the 1.21.11 and 26.x lines: a function taking a `GameTestHelper`, one `register(...)` line in `HempdustryGameTests.registerAll()`, and one JSON in `common/src/gametest/resources/data/hempdustry-gametest/test_instance/`. A JSON with no function, or a function with no JSON, stops the test server at start-up rather than silently skipping. On the 1.21.1 line a test is an `@GameTest` method in a class listed in `HempdustryGameTests.CLASSES` (Minecraft changed its test framework in 1.21.5, so tests don't copy between the lines unchanged). Something only one loader can answer goes through `TestPlatform`.
 
 > **Tip:** a new test is only finished once you have watched it fail. Break the thing it guards, run it, read the failure message, then put the guard back.
 

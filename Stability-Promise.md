@@ -88,18 +88,18 @@ The rules the mod follows, so the promise survives the mod changing:
 - **`MAJOR.MINOR.PATCH+MINECRAFT`**, following [Semantic Versioning](https://semver.org/): `2.1.0+1.21.11` is release 2.1.0 built for Minecraft 1.21.11. Everything after the `+` only says which game it is for; version comparison ignores it.
 - **A pre-release carries its tag before the `+`:** `2.1.0-beta+1.21.11` sorts *before* `2.1.0+1.21.11`, which is how a player on the beta is told when the release is out.
 - **MINOR** adds things (2.1.0), **PATCH** fixes them (2.0.3), and **MAJOR** is the only place a break could ever go.
-- **Jar names** add the loader: `hempdustry-fabric-2.1.0-beta+1.21.11.jar`, `hempdustry-neoforge-2.1.0-beta+1.21.1.jar` ([Installation](Installation)).
+- **Jar names** add the loader: `hempdustry-fabric-2.1.0+1.21.11.jar`, `hempdustry-neoforge-2.1.0+26.3.jar` ([Installation](Installation)).
 - **Betas are public releases** and live under the same promise. What a beta adds is frozen from that beta: 2.1's ids, formats and NeoForge events froze at 2.1.0-beta, not at 2.1.0.
 
 ## Loaders and Minecraft versions
 
 **Fabric and NeoForge.** Both builds have the same content, the same ids, the same data formats and the same save keys: the mod keeps its own data identical on both. But a Fabric jar and a NeoForge jar are separate builds — an addon is compiled against the one it runs with, and the addon API is frozen per loader. **There is no promise that a world moves from one loader to the other**: Hempdustry's part would come across, but the loader and other mods may not.
 
-**Minecraft 26.2, 1.21.11 and 1.21.1.** Each has its own jars, with the same features, except what needs the newer game: the Hemp Shelf, the Hemp Harness and the canvas bundle recipe (1.21.11 and later only), and, on the other side, what only Minecraft 26.2 has: the footbag, jelly legs, powdery mildew, the 4:20 time marker, *The Munchies* and the hemp outfit on babies ([Minecraft 26.2](Minecraft-26.2)). The promise is about each version of the game: a release for 1.21.1 never breaks a 1.21.1 world, and the same for 1.21.11.
+**Minecraft 26.3, 26.2, 1.21.11 and 1.21.1.** Each has its own jars, with the same features, except what needs the newer game: the Hemp Shelf, the Hemp Harness and the canvas bundle recipe (1.21.11 and later only), and what only Minecraft 26.2 and 26.3 have: the footbag, jelly legs, powdery mildew, the 4:20 time marker, *The Munchies* and the hemp outfit on babies ([Minecraft 26.x](Minecraft-26.x)). The promise is about each version of the game: a release for 1.21.1 never breaks a 1.21.1 world, and the same for each of the others.
 
-- **A world can move up**, from 1.21.1 to 1.21.11, as Minecraft allows: Minecraft upgrades every saved item and entity when a world changes version, and Hempdustry's boats, machines and their contents and names are registered so they go through that upgrade too. Move it with the newest release. **A world never moves down** — Minecraft does not support that, with or without mods.
-- **Datapacks:** the mod's own formats are identical on both versions; vanilla's are not (recipe ingredients, `pack.mcmeta`), so a pack for both is usually two ([Datapacks](Datapacks#differences-on-minecraft-1211)).
-- **Resource packs:** Minecraft changed how items are drawn between the two, so a pack written for one needs rework for the other. That is the game's change, not the mod's; what moved is listed on [Resource Packs](Resource-Packs#differences-on-minecraft-1211).
+- **A world can move up**, from 1.21.1 to 1.21.11, to 26.2 and to 26.3, as Minecraft allows: Minecraft upgrades every saved item and entity when a world changes version, and Hempdustry's boats, machines and their contents and names are registered so they go through that upgrade too. Move it with the newest release. **A world never moves down** — Minecraft does not support that, with or without mods.
+- **Datapacks:** the mod's own formats are identical on every version; vanilla's are not (recipe ingredients, `pack.mcmeta`), so a pack for several is usually one per version ([Datapacks](Datapacks#differences-on-minecraft-1211)).
+- **Resource packs:** Minecraft changed how items are drawn between 1.21.1 and 1.21.11, and how beds and signs are drawn in 26.x, so a pack written for one may need rework for another. That is the game's change, not the mod's; what moved is listed on [Resource Packs](Resource-Packs#differences-on-minecraft-1211).
 
 ## How we got here
 

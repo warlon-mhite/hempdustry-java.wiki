@@ -21,9 +21,9 @@ A report that can be acted on says:
 
 | What | Where to find it |
 |---|---|
-| **Minecraft version** | 1.21.11 or 1.21.1 |
+| **Minecraft version** | 26.3, 26.2, 1.21.11 or 1.21.1 |
 | **Loader and its version** | Fabric Loader *and* Fabric API, or NeoForge, with their version numbers |
-| **Hempdustry version** | the jar's name says it, e.g. `hempdustry-neoforge-2.1.0-beta+1.21.11.jar` |
+| **Hempdustry version** | the jar's name says it, e.g. `hempdustry-neoforge-2.1.0+1.21.11.jar` |
 | **Everything else in your mods folder** | a list is enough; recipe viewers (JEI, REI, EMI) and shader packs count |
 | **The log** | `logs/latest.log` in your game folder, from the run where it happened (the game starts a new one each launch) |
 | **The crash report**, if it crashed | `crash-reports/` in your game folder, the newest file |
@@ -55,7 +55,7 @@ Pull requests are welcome, for fixes especially. For anything bigger than a fix,
 2. **Set up the build**: [Building from Source](Building-from-Source) covers the JDK, the Gradle tasks, the project layout and where new code goes.
 3. **Make the change**, following the conventions below.
 4. **Run the gates** (`python3 scripts/gates.py`, explained in [Building from Source](Building-from-Source#the-gates)) and fix what they find. The same gates run on every pull request in CI.
-5. **Open the pull request**, saying what it changes, why, and how you tested it in game. If it applies to one Minecraft version only, say which; the mod is built for 1.21.11 and 1.21.1 from two lines of the same repository.
+5. **Open the pull request**, saying what it changes, why, and how you tested it in game. If it applies to one Minecraft version only, say which; the mod is built for 26.3, 26.2, 1.21.11 and 1.21.1 from separate lines of the same repository.
 
 ### The conventions, in plain words
 

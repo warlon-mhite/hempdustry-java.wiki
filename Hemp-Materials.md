@@ -141,7 +141,7 @@ Two plain storage blocks: nine in, nine back out, with nothing lost either way.
 
 **The Hemp Bale is not a hay bale.** It is nine whole stalks, not straw: it does not soften a fall, a campfire on it is not a signal fire, and animals do not eat it. It burns, a little less eagerly than hay.
 
-*Minecraft 26.2:* a large sulfur cube that swallows a hemp bale becomes a **footbag**. [How it plays](Minecraft-26.2#the-footbag).
+*Minecraft 26.2 and 26.3:* a large sulfur cube that swallows a hemp bale becomes a **footbag**. [How it plays](Minecraft-26.x#the-footbag).
 
 **The Block of Hemp Leaves** never decays (it is crafted, not grown), keeps hemp's own green in every biome, and drops itself with any tool. Like any leaves, a sapling or a huge mushroom that grows into it takes its place.
 

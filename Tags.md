@@ -4,7 +4,7 @@ Every tag Hempdustry 2 defines, every convention (`c:`) and vanilla tag it adds 
 
 **On this page:** [Editing a tag](#editing-a-tag) · [Tags you can add to](#tags-you-can-add-to) · [Tags the mod fills for others](#tags-the-mod-fills-for-others) · [Vanilla tags it joins](#vanilla-tags-it-joins) · [Tags it reads but does not define](#tags-it-reads-but-does-not-define) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211)
 
-Everything here is the same on Fabric and NeoForge, and on both Minecraft versions except where [the last section](#differences-on-minecraft-1211) says otherwise.
+Everything here is the same on Fabric and NeoForge, and on every Minecraft version except where [the last two sections](#only-on-minecraft-262-and-263) say otherwise.
 
 ## Editing a tag
 
@@ -53,7 +53,7 @@ The three plant tags (`flower`, `resinous`, `trim`) are sifted dry into kief or 
 | `#hempdustry:not_grow_lights` | `#minecraft:campfires`, `#minecraft:fire`, lava, Lava Cauldron | bright, but never a light over a plant. Any other block of light level 15 helps a plant below it: one with a lit state (a redstone lamp, a copper bulb) as a lamp, one without (glowstone, a sea lantern) a little less |
 | `#hempdustry:beldia_soil` | Sand, Red Sand, and `#c:sands` (optional) | where Beldía can be planted outside a Grow Pot or Hydro Tray, and where wild Beldía generates. Not `#minecraft:sand`, which holds suspicious sand |
 
-`#hempdustry:mildew_resistant` *(Minecraft 26.2 only)* is empty. Put a crop block in it and that plant never catches [powdery mildew](Minecraft-26.2#powdery-mildew). Hemp's own three crops are not in it.
+`#hempdustry:mildew_resistant` *(Minecraft 26.2 and 26.3 only)* is empty. Put a crop block in it and that plant never catches [powdery mildew](Minecraft-26.x#powdery-mildew). Hemp's own three crops are not in it.
 
 ### Biome tags
 
@@ -182,12 +182,12 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 | `#minecraft:bee_growables` | vanilla's; reaches hemp through `#minecraft:crops`, and decides whether bees pollinate it. There is no config setting for bees |
 | `#minecraft:can_equip_harness` (entity type) | who can wear the Hemp Harness. *Minecraft 1.21.11 only* |
 
-## Only on Minecraft 26.2
+## Only on Minecraft 26.2 and 26.3
 
 - **`#hempdustry:mildew_resistant`** (block), described [above](#block-tags).
-- **`#hempdustry:sulfur_cube_archetype/footbag`** (item) holds the **Hemp Bale**. A large sulfur cube that swallows anything in it turns into a [footbag](Minecraft-26.2#the-footbag); the behaviour itself is the datapack file `data/hempdustry/sulfur_cube_archetype/footbag.json`.
-- **`#minecraft:supports_crops` and `#minecraft:grows_crops`** are read, not filled: soil another mod puts in them takes hemp too ([Minecraft 26.2](Minecraft-26.2#hemp-on-other-mods-farmland)).
-- **No `#minecraft:dyeable`** (it does not exist on 26.2): the shirt and pants are dyed with a crafting recipe each and washed through `#minecraft:cauldron_can_remove_dye`.
+- **`#hempdustry:sulfur_cube_archetype/footbag`** (item) holds the **Hemp Bale**. A large sulfur cube that swallows anything in it turns into a [footbag](Minecraft-26.x#the-footbag); the behaviour itself is the datapack file `data/hempdustry/sulfur_cube_archetype/footbag.json`.
+- **`#minecraft:supports_crops` and `#minecraft:grows_crops`** are read, not filled: soil another mod puts in them takes hemp too ([Minecraft 26.x](Minecraft-26.x#hemp-on-other-mods-farmland)).
+- **No `#minecraft:dyeable`** (it does not exist on 26.x): the shirt and pants are dyed with a crafting recipe each and washed through `#minecraft:cauldron_can_remove_dye`.
 - **`#minecraft:loom_patterns`** holds the Hemp Leaf, so a loom takes it for a banner pattern.
 
 ## Differences on Minecraft 1.21.1

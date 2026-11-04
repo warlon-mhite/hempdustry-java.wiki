@@ -74,7 +74,7 @@ Because the crafting grid takes one item from each occupied slot, so a stack of 
 
 ### I can't see the recipes in JEI on a server
 
-On Minecraft 1.21.11, a server no longer sends players its recipes (that changed in Minecraft 1.21.2), so JEI shows Hempdustry's crafting recipes only if **JEI is installed on the server too**. The machine and packing pages show either way. On Minecraft 1.21.1 the server still sends them. More: [Installation](Installation#recipe-viewers).
+On Minecraft 1.21.11 and 26.x, a server no longer sends players its recipes (that changed in Minecraft 1.21.2), so JEI shows Hempdustry's crafting recipes only if **JEI is installed on the server too**. The machine and packing pages show either way. On Minecraft 1.21.1 the server still sends them. More: [Installation](Installation#recipe-viewers).
 
 ### The bong won't stand on the table
 
@@ -155,11 +155,11 @@ Usually, yes: a pack decides when the mod updates. Set `updateCheck` to `false` 
 
 ### Is there a version for Bedrock, Forge or an older Minecraft?
 
-No. Hempdustry 2 is for **Minecraft Java Edition 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**. There is nothing for Bedrock or Pocket Edition, for Forge (NeoForge is a different loader), or for Minecraft 1.21.2 to 1.21.10 and anything older. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life and are a different mod from this one. Minecraft 26.2 has its own builds, with a few extras: see [Minecraft 26.2](Minecraft-26.2). Newer Minecraft versions: watch the [Roadmap](Roadmap).
+No. Hempdustry 2 is for **Minecraft Java Edition 26.3, 26.2, 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**. There is nothing for Bedrock or Pocket Edition, for Forge (NeoForge is a different loader), or for Minecraft 26.1, 1.21.2 to 1.21.10 and anything older. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life and are a different mod from this one. The 26.2 and 26.3 builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
 
 ### Is EMI supported?
 
-On Minecraft 1.21.1, yes, on both loaders. On 1.21.11, no: EMI has never been released past 1.21.1. JEI and REI work on both versions ([Installation](Installation#recipe-viewers)).
+On Minecraft 1.21.1, yes, on both loaders. On 1.21.11, 26.2 and 26.3, no: EMI has never been released past 1.21.1. JEI works on every version; REI too, except on NeoForge 26.2 ([Installation](Installation#recipe-viewers)).
 
 ## Reporting a bug
 

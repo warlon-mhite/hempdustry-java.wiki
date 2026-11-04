@@ -16,7 +16,7 @@ Four pieces of clothing woven from hemp fibre: the **Hemp Beanie**, **Hemp Shirt
 | <img src="images/icons/flip_flops.png" width="32" height="32" alt=""> **Flip Flops** | `hempdustry:flip_flops` | 4 | 1 | 65 | — | — | — |
 | **All four** | | **24** | **5** | | | | coughing and nausea half as likely when you smoke |
 
-The whole outfit is 24 **Hemp Fiber** — six Hemp Stems, four if you ret them first, three through the Hemp Press ([Hemp Materials](Hemp-Materials)). No cow, no sheep. It is the same on both Minecraft versions and both loaders.
+The whole outfit is 24 **Hemp Fiber** — six Hemp Stems, four if you ret them first, three through the Hemp Press ([Hemp Materials](Hemp-Materials)). No cow, no sheep. It is the same on every Minecraft version and both loaders.
 
 ## Recipes
 
@@ -111,7 +111,7 @@ An outfit past saving still has a use: each piece composts (50%) or burns in a f
 
 > **For resource packs:** the shirt and pants are drawn in two layers, a grey one that takes the dye under the drawn one; the worn beanie and flip-flops have art files of their own. Details: [Resource Packs](Resource-Packs).
 
-*Minecraft 26.2:* babies wear armour cut to their own size since Minecraft 26.1, and the hemp outfit has a baby-sized version for them. A baby zombie, husk, drowned, zombie villager or piglin that picks up a shirt, harem pants or flip-flops wears it in the dye it came in. The beanie sits on a baby at full size, as vanilla head items do. [More](Minecraft-26.2#the-outfit-on-babies).
+*Minecraft 26.2 and 26.3:* babies wear armour cut to their own size since Minecraft 26.1, and the hemp outfit has a baby-sized version for them. A baby zombie, husk, drowned, zombie villager or piglin that picks up a shirt, harem pants or flip-flops wears it in the dye it came in. The beanie sits on a baby at full size, as vanilla head items do. [More](Minecraft-26.x#the-outfit-on-babies).
 
 ## What changed from 2.0
 

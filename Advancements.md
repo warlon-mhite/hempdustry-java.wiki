@@ -8,7 +8,7 @@ Hempdustry has its own advancement tab, and it is the mod's progression guide: f
 
 - **The tab opens when you pick up your first hemp seed**, which earns its root, *High Hopes*. Until then there is no Hempdustry tab, just as vanilla's tabs wait for their first advancement.
 - **It reveals itself as you go.** Like every tab in Minecraft, it shows what you have earned plus the advancements up to two steps below each one you have earned. The rest stays out of sight until you get closer, which is why this page exists.
-- **42 advancements in all** (43 on Minecraft 26.2, which adds *The Munchies*): 35 tasks, 2 goals (*Activation Energy* and *Top Shelf*, with rounded frames), 1 challenge (*Around the World in 80 Grams*, with a spiked frame), and 4 [hidden ones](#hidden-advancements).
+- **42 advancements in all** (43 on Minecraft 26.2 and 26.3, which add *The Munchies*): 35 tasks, 2 goals (*Activation Energy* and *Top Shelf*, with rounded frames), 1 challenge (*Around the World in 80 Grams*, with a spiked frame), and 4 [hidden ones](#hidden-advancements).
 - **Seventeen of the visible ones are new in 2.1**, marked below. Anything you earned on 2.0.x stays earned.
 - **The layout may shuffle a little** between one start of the game and the next: Minecraft arranges sibling advancements in no fixed order. Nothing is lost when it does.
 
@@ -29,7 +29,7 @@ High Hopes
 │  ├─ Sticky Fingers
 │  └─ Well Done
 ├─ First Contact
-│  ├─ The Munchies (Minecraft 26.2 only)
+│  ├─ The Munchies (Minecraft 26.2 and 26.3 only)
 │  ├─ Pipe Dream
 │  │  ├─ Bong Voyage
 │  │  └─ Burnout
@@ -92,7 +92,7 @@ More: [Growing Hemp](Growing-Hemp), [Hash and Concentrates](Hash-and-Concentrate
 | | Advancement | What to do | Frame | Tip |
 |---|---|---|---|---|
 | <img src="images/icons/spliff.png" width="32" height="32" alt=""> | **First Contact** | Take your first hit, whatever you smoke it in | task | A bud over a sheet of Paper rolls a **Spliff**; hold it and right-click. Any device, any strain. |
-| <img src="images/icons/space_brownie.png" width="32" height="32" alt=""> | **The Munchies** *(Minecraft 26.2 only)* | Eat while high and too hungry to sprint | task | Hunger comes with every smokeable. Eat anything while you are under it and your food bar is at 6 or less, the point where you can no longer sprint. Any Hunger counts, rotten flesh's too. |
+| <img src="images/icons/space_brownie.png" width="32" height="32" alt=""> | **The Munchies** *(Minecraft 26.2 and 26.3 only)* | Eat while high and too hungry to sprint | task | Hunger comes with every smokeable. Eat anything while you are under it and your food bar is at 6 or less, the point where you can no longer sprint. Any Hunger counts, rotten flesh's too. |
 | <img src="images/icons/wooden_pipe.png" width="32" height="32" alt=""> | **Pipe Dream** | Pack a Wooden Pipe and take a hit from it | task | A plank over three sticks. Pack it in the crafting grid with a bud in its own slot. |
 | <img src="images/icons/bong.png" width="32" height="32" alt=""> | **Bong Voyage** | Take a hit from a packed Bong | task | Any of the eighteen bongs counts: clear, tinted or stained. Hold right-click; the hit lands when the draw is done. |
 | *Anvil* | **Burnout** | Smoke a Wooden Pipe or a Bong down to its last hit | task | The hit that wears it out is the one that counts, and the device breaks with it. A Wooden Pipe lasts eight hits, a Bong twenty-four. The Vaporizer does not count. |

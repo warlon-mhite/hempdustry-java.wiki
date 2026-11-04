@@ -757,7 +757,7 @@ A `components` match is exact, so for "a bong loaded with Beldía" the smoke tri
 
 > **NeoForge only.** On Fabric these numbers and features are set in code, and the files below do not exist.
 
-NeoForge keeps compost chances, furnace fuel and features added to biomes as data, so the mod ships them as data there:
+NeoForge keeps compost chances, furnace fuel and features added to biomes as data, so the mod ships them as data there (on Minecraft 26.3 compost and fuel are datapack entries on both loaders instead: [below](#differences-on-minecraft-262-and-263)):
 
 | What | File | A datapack can… |
 |---|---|---|
@@ -778,9 +778,18 @@ NeoForge keeps compost chances, furnace fuel and features added to biomes as dat
 
 The biome modifiers read the same biome tags Fabric does, so a datapack that edits the tags behaves the same on both loaders.
 
+## Differences on Minecraft 26.2 and 26.3
+
+The mod's own formats and numbers are the same as on 1.21.11. What differs:
+
+- **`pack.mcmeta`:** `"min_format"`/`"max_format"` **107** on 26.2, **121** on 26.3.
+- **Recipes** are written as on 1.21.11, ingredients included.
+- **Compost and fuel on 26.3:** Minecraft 26.3 made them part of each item, so the NeoForge data maps above are gone there, on both loaders. Hempdustry's numbers are entries of the `context_int_provider` registry, one per value: `data/hempdustry/context_int_provider/cooking/time_<ticks>.json` (a burn time) and `compostable/chance_<percent>.json` (a compost chance). Override one and every Hempdustry item with that value changes; vanilla's items do not.
+- **Only on 26.x:** the footbag's sulfur cube archetype (`data/hempdustry/sulfur_cube_archetype/footbag.json`) and the 4:20 time marker (`data/hempdustry/timeline/four_twenty.json`) ([Minecraft 26.x](Minecraft-26.x#for-servers-and-pack-makers)).
+
 ## Differences on Minecraft 1.21.1
 
-The mod's own formats — strains, devices, edibles, green-out, the recipe types' fields, the spoiling entry, the placement modifier, the triggers, the components — are identical on both Minecraft versions, and so are the shipped numbers. What differs is vanilla's:
+The mod's own formats — strains, devices, edibles, green-out, the recipe types' fields, the spoiling entry, the placement modifier, the triggers, the components — are identical on every Minecraft version, and so are the shipped numbers. What differs is vanilla's:
 
 - **`pack.mcmeta`:** `"pack_format": 48` on 1.21.1; `"min_format"`/`"max_format"` 94 on 1.21.11 ([Custom Strains](Custom-Strains#3-the-example-datapack)).
 - **Ingredients** in every recipe, the mod's types included, are objects on 1.21.1 — `{"item": "hempdustry:kief"}`, `{"tag": "hempdustry:milk_buckets"}` — where 1.21.11 writes `"hempdustry:kief"` and `"#hempdustry:milk_buckets"`.

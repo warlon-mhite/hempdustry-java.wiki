@@ -151,11 +151,13 @@ Usually, yes: a pack decides when the mod updates. Set `updateCheck` to `false` 
 
 **GanjaCraft** was Warlon Mhite's original mod, for Forge 1.16, built with MCreator. NotTyzo later rewrote it in Java, with Warlon's permission; when CurseForge objected to "ganja" in the name, that version became Hempdustry and soon after **Hemp-Craft**, which is still maintained as a separate mod. **Hempdustry 2** is Warlon's own from-scratch rewrite, and its name is a nod to that in-between version. Hemp-Craft and Hempdustry 2 share roots and some textures, but they are different projects today. The whole story: [About](About).
 
+A GanjaCraft world from Minecraft 1.16.5 can be kept: Hempdustry 2's 1.16.5 build opens it and converts it ([Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)).
+
 ## Other versions
 
 ### Is there a version for Bedrock, Forge or an older Minecraft?
 
-No. Hempdustry 2 is for **Minecraft Java Edition 26.3, 26.2, 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**. There is nothing for Bedrock or Pocket Edition, for Forge (NeoForge is a different loader), or for Minecraft 26.1, 1.21.2 to 1.21.10 and anything older. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life and are a different mod from this one. The 26.2 and 26.3 builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
+Hempdustry 2 is for **Minecraft Java Edition 26.3, 26.2, 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**, and for **Minecraft 1.16.5** on **Forge**. The 1.16.5 build is there so a GanjaCraft world can be kept: [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft). There is nothing for Bedrock or Pocket Edition, for Forge on any other version (NeoForge is a different loader), or for Minecraft 26.1, 1.21.2 to 1.21.10, 1.17 to 1.20, and anything older than 1.16.5. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life: they are GanjaCraft, a different mod from this one. The 26.2 and 26.3 builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
 
 ### Is EMI supported?
 

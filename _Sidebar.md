@@ -5,6 +5,7 @@
 * [Getting Started](Getting-Started)
 * [FAQ](FAQ)
 * [Minecraft 26.2 and 26.3](Minecraft-26.x)
+* [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)
 
 **Growing**
 * [Strains](Strains)

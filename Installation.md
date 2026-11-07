@@ -6,7 +6,7 @@ Which file to download, what else you need, and how to update, move or remove th
 
 ## Which file?
 
-Pick the file for your Minecraft version and your mod loader. The eight Fabric and NeoForge files have the same features, with the exceptions in the notes below. Minecraft 1.16.5 has a Forge file of its own, under the table.
+Pick the file for your Minecraft version and your mod loader. The eight Fabric and NeoForge files have the same features, with the exceptions in the notes below. Minecraft 1.18.2 and 1.16.5 each have a Forge file of their own, under the table.
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
@@ -16,6 +16,8 @@ Pick the file for your Minecraft version and your mod loader. The eight Fabric a
 | **1.21.1** | `hempdustry-fabric-2.1.0+1.21.1.jar` | `hempdustry-neoforge-2.1.0+1.21.1.jar` |
 
 A file name reads `hempdustry-<loader>-<mod version>+<Minecraft version>.jar`.
+
+> **Minecraft 1.18.2, on Forge:** `hempdustry-forge-2.1.0+1.18.2.jar`. It is made so a Hemp-Craft or GanjaCraft world can be kept: it opens one and converts it. It runs on Java 17 and goes without the few things Minecraft 1.18.2 cannot hold. Everything about it: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft).
 
 > **Minecraft 1.16.5, on Forge:** `hempdustry-forge-2.1.0+1.16.5.jar`. It is the one Forge build, made so a GanjaCraft world can be kept: it opens one and converts it. It runs on Java 8 and goes without the few things Minecraft 1.16.5 cannot hold. Everything about it: [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft).
 
@@ -33,10 +35,11 @@ Each jar loads only on its own Minecraft version: the 1.21.11 file will not star
 | **Minecraft 26.2** | 25 or newer | Fabric Loader 0.20.1 or newer, and Fabric API 0.161.0+26.2 or newer | NeoForge 26.2.0.93 or newer |
 | **Minecraft 1.21.11** | 21 or newer | Fabric Loader 0.18.2 or newer, and Fabric API 0.139.4+1.21.11 or newer | NeoForge 21.11.45 or newer |
 | **Minecraft 1.21.1** | 21 or newer | Fabric Loader 0.16.5 or newer, and Fabric API 0.105.0+1.21.1 or newer | NeoForge 21.1.209 or newer |
+| **Minecraft 1.18.2** | 17 or newer | no Fabric build | no NeoForge on 1.18.2: **Forge** 40.3.12 or newer |
 | **Minecraft 1.16.5** | 8 or newer | no Fabric build | no NeoForge on 1.16.5: **Forge** 36.2.39 or newer |
 
 - **On NeoForge the mod needs nothing else.** On Fabric it needs [Fabric API](https://modrinth.com/mod/fabric-api), which is a separate download.
-- **Java 21** is what Minecraft 1.21 runs on anyway, **Java 25** what 26.x runs on, and **Java 8** what 1.16.5 runs on. The official launcher, and most others, bring their own; you only need to think about it on a server you set up by hand.
+- **Java 21** is what Minecraft 1.21 runs on anyway, **Java 25** what 26.x runs on, **Java 17** what 1.18.2 runs on, and **Java 8** what 1.16.5 runs on. The official launcher, and most others, bring their own; you only need to think about it on a server you set up by hand.
 - **Install it on both sides.** In single player, your game is both, so one copy in your `mods` folder is all it takes. On a server, the server needs it and so does every player who joins.
 
 If your loader or Fabric API is too old, the loader says so when the game starts, naming the version it wants.
@@ -54,7 +57,7 @@ The [website](https://warlon-mhite.github.io/hempdustry-github-page/) and the [s
 
 ## Installing
 
-1. Install **Fabric Loader** or **NeoForge** (**Forge** on 1.16.5) for your Minecraft version, using its own installer or your launcher's.
+1. Install **Fabric Loader** or **NeoForge** (**Forge** on 1.18.2 and 1.16.5) for your Minecraft version, using its own installer or your launcher's.
 2. **On Fabric**, put the Fabric API jar in your `mods` folder.
 3. Put the Hempdustry jar for your loader and version in the same `mods` folder.
 4. Start the game. A Hempdustry tab in the creative inventory is the quickest sign that it loaded. (Its advancement tab appears only once you pick up your first hemp seed, the way vanilla's tabs wait for their first advancement.)
@@ -70,6 +73,8 @@ Optional, but they are the easiest way to learn the mod. Install one alongside i
 | **JEI** | yes, both loaders | yes, both loaders | yes, both loaders | yes, both loaders | yes (JEI 7) |
 | **REI** | yes, both loaders (on NeoForge with Architectury API 22.0.5 or newer) | Fabric only: REI does not run on NeoForge 26.2 | yes, both loaders | yes, both loaders | no |
 | **EMI** | no | no | no: EMI has never been released past 1.21.1 | yes, both loaders | no |
+
+On **Minecraft 1.18.2** the viewers are JEI 10 and REI 8 (REI needs Architectury and Cloth Config beside it); there is no EMI.
 
 With a viewer you get more than the crafting recipes. Hempdustry adds pages for its machines (the Decarboxylator, the Infuser, the Hemp Press and the Sifting Box), for packing a pipe or a bong, for the cauldron steps, and an **In the World** page for the things that have no recipe at all: trimming a plant, rubbing it for charas, cutting a hash bar, and so on. The Grow Pot, Hydro Tray, Grow Lamp and every bong get an information page. None of this is in the vanilla recipe book.
 

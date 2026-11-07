@@ -1,7 +1,7 @@
 ![A hemp homestead: a cottage of hemp planks and bricks behind a field of Purple Kush and Lemon Haze](images/screens/homestead-cottage.webp)
 
 **Hempdustry 2** is a hemp and cannabis mod for Minecraft Java Edition, on **Fabric** and
-**NeoForge**, for **Minecraft 26.3, 26.2, 1.21.11 and 1.21.1**, and on **Forge** for **Minecraft 1.16.5**. *Minecraft for stoners and hemprepreneurs.*
+**NeoForge**, for **Minecraft 26.3, 26.2, 1.21.11 and 1.21.1**, and on **Forge** for **Minecraft 1.18.2 and 1.16.5**. *Minecraft for stoners and hemprepreneurs.*
 
 Grow it, harvest it, smoke it, cook with it or build with it, because that is most of what hemp has
 actually been for over the last five thousand years. Three strains to grow in fields or under lamps,
@@ -10,6 +10,8 @@ what's left over. It aims to feel like something Mojang could have shipped: vani
 vanilla's numbers, and a few jokes.
 
 > **Minecraft 26.2 and 26.3** have their own builds, with a few things the older versions cannot have: a footbag, jelly legs, powdery mildew and more. [What is different there](Minecraft-26.x).
+
+> **Minecraft 1.18.2, on Forge**, has a build of its own so a **Hemp-Craft** (or GanjaCraft) world can be kept. [How it works](Minecraft-1.18.2-and-Hemp-Craft).
 
 > **Minecraft 1.16.5, on Forge**, has a build of its own so a **GanjaCraft** world can be kept: it opens the world and turns GanjaCraft's things into Hempdustry's. [How it works](Minecraft-1.16.5-and-GanjaCraft).
 

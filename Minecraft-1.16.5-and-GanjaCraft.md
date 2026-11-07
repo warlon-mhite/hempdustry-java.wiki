@@ -28,7 +28,7 @@ The two families saved almost entirely different ids, and Hempdustry knows all o
 
 **Not covered:**
 
-- **Hemp-Craft**, the mod the rewrite later became, under its new name and id, is a different mod. Its worlds are not read.
+- **Hemp-Craft**, the mod the rewrite later became, under its new name and id, is a Minecraft 1.18 mod: its worlds open on the [1.18.2 build](Minecraft-1.18.2-and-Hemp-Craft), not on this one.
 - GanjaCraft for any Minecraft other than 1.16.5, such as the 1.18 builds on the old CurseForge page.
 
 **One thing nobody can bring back:** when GanjaCraft itself went from v0.5.1 to 1.0.0, Forge deleted every block and item the new version no longer had (the old crops, the old hemp bale, the old planks, and so on) the first time the world was opened. A world that made that jump has already lost them, and Hempdustry converts only what is still there.

@@ -2,12 +2,14 @@
 
 Every setting in `config/hempdustry.json`: what it does, its default and range, and when a change takes effect. For server owners and pack makers. Ready-made presets and what a broken file does are on [Server Guide](Server-Guide); the balance *data* the settings sit on top of is on [Datapacks](Datapacks).
 
+> **Tip:** rather click than type? The **[config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder)** on the website has every key on this page with its range, the presets from Server Guide, and a file that holds just what you changed, ready to copy or download. Paste your current file into it to pick up where you left off.
+
 **On this page:** [The file](#the-file) · [Three kinds of setting](#three-kinds-of-setting) · [client](#client) · [effects](#effects) · [world](#world) · [infuser](#infuser) · [loot](#loot) · [The config and the datapack data](#the-config-and-the-datapack-data) · [The default file](#the-default-file)
 
 ## The file
 
 - **Where:** `config/hempdustry.json`, in the server's folder — or, in single player, in the game's own `config/` folder, where it applies to every world.
-- **When it is read:** once when the game or server starts, and again by [`/hempdustry reload`](Commands) (permission level 2). It is the same file and the same keys on Fabric and NeoForge, Minecraft 26.3, 26.2, 1.21.11 and 1.21.1.
+- **When it is read:** once when the game or server starts, and again by [`/hempdustry reload`](Commands) (permission level 2). It is the same file and the same keys on every loader and every Minecraft version, from 26.3 down to 1.16.5; `world.mildew` only does something on 26.2 and 26.3.
 - **It is rewritten every time it is read successfully**: complete, every key present, the keys in alphabetical order with a `_comment` line first in each section. A setting added in a later version appears in your file at its default; there is never a migration step. Your own comments and unknown keys are dropped when it is rewritten.
 - **Server-side, except `client`.** A player's own `effects`, `world`, `infuser` and `loot` sections do nothing on someone else's server, and the machine screens are sent the server's timings, so their progress bars are always right.
 - **Values out of range are pulled into range** and logged as a warning (`Config effects.maxLevel was 99, clamped to 10`), and the corrected value is written back. A file the mod cannot read at all — broken JSON, a word where a number goes — is left untouched and nothing in it is applied; see [Server Guide](Server-Guide#the-config-file).

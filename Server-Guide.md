@@ -70,6 +70,8 @@ It has five sections: `client` (each player's own, on their own computer), `effe
 
 Each block below is a **complete** `config/hempdustry.json`: anything it does not mention stays at its default, and the mod fills in the rest when it rewrites the file. Paste one over your file, or merge sections by hand to combine two, then run `/hempdustry reload`. Every key is explained on [Configuration](Configuration).
 
+The website's **[config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder)** has these presets as buttons: press two and it writes the combined file for you, and every other key is there to fine-tune.
+
 ### Hemp only, no drug effects
 
 ```json

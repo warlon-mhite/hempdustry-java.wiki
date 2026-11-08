@@ -20,7 +20,7 @@ Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the 
 - **One jar, on the client and on the server.** It is required on both; a player without it cannot join.
 - **Java 21, or 25 on 26.x.** On NeoForge the mod needs nothing else; on Fabric only Fabric API.
 - **The builds have the same features**, bar two blocks 1.21.1 has no place for, the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6), and the few things only 26.2 and 26.3 have ([Minecraft 26.x](Minecraft-26.x)).
-- **Ship a config with `"updateCheck": false`** in its `client` section. Otherwise each player's game asks once on start-up whether a newer Hempdustry exists and says so in chat — an update your players cannot take until you ship it. A file holding just that is enough; the mod fills in the rest:
+- **Ship a config with `"updateCheck": false`** in its `client` section. Otherwise each player's game asks once on start-up whether a newer Hempdustry exists and says so in chat — an update your players cannot take until you ship it. A file holding just that is enough; the mod fills in the rest (the **For a modpack** preset on the [config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder) writes it, along with anything else you want to change):
 
 ```json
 {

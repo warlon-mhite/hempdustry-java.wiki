@@ -23,7 +23,7 @@ vanilla's numbers, and a few jokes.
 | I want to… | Start here | Then |
 |---|---|---|
 | **play** | [Installation](Installation) → [Getting Started](Getting-Started) | the pages under Growing, Smoking, Hash, Kitchen and Building in the sidebar; [FAQ](FAQ) when stuck |
-| **run a server** | [Server Guide](Server-Guide) | [Configuration](Configuration) · [Commands](Commands) |
+| **run a server** | [Server Guide](Server-Guide) | [Configuration](Configuration) · [Commands](Commands) · [Config builder ↗](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder) |
 | **put it in a modpack** | [Modpack Guide](Modpack-Guide) | [Tags](Tags) · [Datapacks](Datapacks) · [Custom Strains](Custom-Strains) |
 | **write an addon, a datapack or a resource pack** | [Addon Development](Addon-Development) · [Datapacks](Datapacks) · [Resource Packs](Resource-Packs) | [Stability Promise](Stability-Promise) |
 | **help make the mod** | [Contributing](Contributing) | [Building from Source](Building-from-Source) · [Translating](Translating) |

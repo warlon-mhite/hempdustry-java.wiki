@@ -105,7 +105,7 @@ On the **server and on every player's game**: the same jar on both, there is no 
 
 ### How do I turn the effects off?
 
-In the server's `config/hempdustry.json`, in the `effects` section, set **both** `"enabled": false` and `"greenOut": false`, then run `/hempdustry reload`. `enabled` alone removes every effect but not the green-out roll, so a three-bud hit could still end other effects, empty a player's saturation and lock them out of smoking for a minute. Farming, building and food are untouched either way. Finer switches (nausea, the munchies, debuffs, the level caps) are on [Configuration](Configuration).
+In the server's `config/hempdustry.json`, in the `effects` section, set **both** `"enabled": false` and `"greenOut": false`, then run `/hempdustry reload`. `enabled` alone removes every effect but not the green-out roll, so a three-bud hit could still end other effects, empty a player's saturation and lock them out of smoking for a minute. Farming, building and food are untouched either way. Finer switches (nausea, the munchies, debuffs, the level caps) are on [Configuration](Configuration). The **Hemp only** preset on the website's [config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder) writes this file for you.
 
 ### Do I need `/reload`, `/hempdustry reload` or a restart?
 

@@ -244,7 +244,7 @@ Instead of the hit's effects: **Nausea** for 20 s, and **Slowness II**, **Weakne
 
 ### Jelly legs
 
-*Minecraft 26.2 and 26.3 only.* While a green-out slows you, either kind, your footing goes soft: you **slide a little** when you stop, as on slightly icy ground, and a hit **sends you further**. A squelch and a puff of slime say when it starts. Standing still is safe; a fight or a cliff edge is not. Milk firms your legs up again, and a Slowness potion on its own does not soften them. On NeoForge only the sliding is felt. Details: [Minecraft 26.x](Minecraft-26.x#jelly-legs).
+*Minecraft 26.2 and 26.3 only.* While a green-out slows you, either kind, your footing goes soft: you **slide a little** when you stop, as on slightly icy ground, and a hit **sends you further**. A squelch and a puff of slime say when it starts. Standing still is safe; a fight or a cliff edge is not. Milk firms your legs up again, and a Slowness potion on its own does not soften them. On NeoForge for Minecraft 26.2 only the sliding is felt; on 26.3 both loaders send you further too. Details: [Minecraft 26.x](Minecraft-26.x#jelly-legs).
 
 ### Over a whole bowl
 
@@ -271,7 +271,7 @@ Yes — in whole or in part, server-side, in the `effects` section of `config/he
 
 | Key | Default | What it does |
 |---|---|---|
-| `enabled` | `true` | `false`: smoking and edibles give no effects — a "hemp only" server, together with `greenOut` (see the tip below) |
+| `enabled` | `true` | `false`: smoking and edibles give no effects, and nobody greens out — a "hemp only" server |
 | `greenOut` | `true` | `false`: no green-outs |
 | `greenOutChanceMultiplier` | `1.0` | 2.0 doubles the chance, 0.5 halves it, 0 turns green-outs off (0–100) |
 | `nausea` | `true` | `false`: no Nausea from anything — an accessibility switch; a green-out keeps its other effects |
@@ -282,7 +282,7 @@ Yes — in whole or in part, server-side, in the `effects` section of `config/he
 | `durationMultiplier` | `1.0` | scales how long every effect lasts (0.05–10) |
 | `cooldownMultiplier` | `1.0` | scales every cooldown and the green-out lockout; 0 means none (0–10) |
 
-> **Tip:** for a server with no smoking effects at all, set both `enabled` and `greenOut` to `false`. With `enabled` alone, a three-bud hit can still roll a full green-out: no effects arrive, but the high you had ends, your saturation empties and smoking is locked for a minute.
+> **Tip:** for a server with no smoking effects at all, `enabled` set to `false` is enough: no effects arrive and no hit can green you out, so a hit never takes a player's potion effects or saturation and never locks smoking out. Setting `greenOut` to `false` as well does no harm. To keep the highs and lose only the green-outs, turn off `greenOut` alone.
 
 To silence the coughing on your own screen, turn down **Players** in Music & Sounds; every smoking sound plays there. The strains, the device numbers and the green-out odds are datapack files rather than settings — see [Datapacks](Datapacks) and [Custom Strains](Custom-Strains). Those are read when the world opens, so a change needs a restart.
 

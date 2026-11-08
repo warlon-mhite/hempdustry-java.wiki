@@ -17,7 +17,9 @@ Running Hempdustry 2 on a multiplayer server: installing it, the config file, ap
 
 Both sides need **Java 21**, or **Java 25** on 26.x. NeoForge needs nothing else; Fabric needs [Fabric API](https://modrinth.com/mod/fabric-api).
 
-1. Set up a [Fabric](https://fabricmc.net/use/server/) or [NeoForge](https://neoforged.net/) server for your Minecraft version.
+**Minecraft 1.18.2 and 1.16.5** run on **Forge** instead: `hempdustry-forge-2.1.0+1.18.2.jar` on Forge 40.3.12 or newer with Java 17, and `hempdustry-forge-2.1.0+1.16.5.jar` on Forge 36.2.39 or newer with Java 8. Their own pages are [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft); the config file and the command are the same there.
+
+1. Set up a [Fabric](https://fabricmc.net/use/server/) or [NeoForge](https://neoforged.net/) server (Forge on 1.18.2 and 1.16.5) for your Minecraft version.
 2. Put the Hempdustry jar in the server's `mods/` folder, and on Fabric the Fabric API jar beside it.
 3. Start the server once. It writes `config/hempdustry.json` with every setting at its default.
 4. Give your players the same jar — same loader, same Minecraft version, same Hempdustry version — through a modpack or a download list.
@@ -31,7 +33,7 @@ The mod adds blocks and items, and four data registries — the strains and the 
 ## Dedicated-server notes
 
 - **A clean boot is quiet.** The mod logs a few info lines as it registers its content and no warnings. A warning or error naming `hempdustry` means something is off — most often a value in the config file, or a datapack — and the line says what.
-- **JEI on Minecraft 1.21.11 and 26.x:** since Minecraft 1.21.2 a server no longer sends its recipes to players, so JEI shows Hempdustry's crafting recipes on a dedicated server only if JEI is installed on the server as well. The machine pages and the packing rows show either way, because the mod sends those itself. On 1.21.1 the server sends every recipe and none of this applies.
+- **JEI on Minecraft 1.21.11 and 26.x:** since Minecraft 1.21.2 a server no longer sends its recipes to players, so JEI shows Hempdustry's crafting recipes on a dedicated server only if JEI is installed on the server as well. The machine pages and the packing rows show either way, because the mod sends those itself. On 1.21.1 and older the server sends every recipe and none of this applies.
 - **The update checker never runs on a server.** It is a client feature (`client.updateCheck`).
 - **The `client` section** of the config file is written on the server too, and ignored there.
 - **An empty server stands still.** On Minecraft 1.21.11 and 26.x a dedicated server that has had nobody on it for `pause-when-empty-seconds` (60 by default, in `server.properties`) pauses itself, and nothing grows or simmers while it is paused. And on every version, crops and machines only work in loaded chunks: an Infuser in a far-off outpost waits, and loses nothing, until someone comes back.
@@ -70,7 +72,7 @@ It has five sections: `client` (each player's own, on their own computer), `effe
 
 Each block below is a **complete** `config/hempdustry.json`: anything it does not mention stays at its default, and the mod fills in the rest when it rewrites the file. Paste one over your file, or merge sections by hand to combine two, then run `/hempdustry reload`. Every key is explained on [Configuration](Configuration).
 
-The website's **[config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder)** has these presets as buttons: press two and it writes the combined file for you, and every other key is there to fine-tune.
+The website's **[config builder](https://hempdustry.fun/#config-builder)** has these presets as buttons: press two and it writes the combined file for you, and every other key is there to fine-tune.
 
 ### Hemp only, no drug effects
 
@@ -83,7 +85,7 @@ The website's **[config builder](https://warlon-mhite.github.io/hempdustry-githu
 }
 ```
 
-Smoking and edibles give no effects at all; the building blocks, cloth, hemp-seed food and everything else work as usual. Smoking gear can still be crafted and used — a hit still makes its sound and puff, takes its cooldown and wears the device — and an edible is just food. **Turn `greenOut` off as well**: `enabled: false` empties every effect, but a full green-out costs more than effects — it ends the player's helpful effects and empties their saturation — and it has its own switch.
+Smoking and edibles give no effects at all, and nobody greens out; the building blocks, cloth, hemp-seed food and everything else work as usual. Smoking gear can still be crafted and used — a hit still makes its sound and puff, takes its cooldown and wears the device — and an edible is just food. `enabled: false` on its own already stops green-outs too; the `greenOut: false` beside it changes nothing more, and is what the config builder's preset writes.
 
 ### No green-outs
 
@@ -179,7 +181,7 @@ What the mod costs a server, as far as the code shows:
 
 - **2.0.x to 2.1:** drop the new jar in, on the server and for every player. The world opens as it was. A few things play differently, and are worth telling your players: creepers now and then wander into grown fields, plants in a field can stress and give schwag, three hemp wool over three planks now makes a **Hemp Bed** rather than a white bed, and the **Hemp Harem Pants** are undyed hemp now. The [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) has the full list.
   > **Note:** the first time a player who had the old white-bed recipe in their recipe book joins, the log may show a line about the unrecognised recipe `hempdustry:white_bed`. The game drops it from their book; it is harmless.
-- **To a newer Minecraft** (1.21.1 to 1.21.11, 1.21.11 to 26.2, 26.2 to 26.3): open the world with the newer version's build of the same Hempdustry version or a later one, on the same loader. Machine contents come through with their enchantments and other data, and machines keep their anvil names. One step at a time is the tested route ([Installation](Installation#moving-a-world-to-a-newer-minecraft)). Minecraft does not support moving a world back down.
+- **To a newer Minecraft** (1.21.1 to 1.21.11, 1.21.11 to 26.2, 26.2 to 26.3): open the world with the newer version's build of the same Hempdustry version or a later one, on the same loader. Machine contents come through with their enchantments and other data, and machines keep their anvil names. One step at a time is the tested route ([Installation](Installation#moving-a-world-to-a-newer-minecraft)). A 1.16.5 world moves up to NeoForge 1.21.1 or newer ([Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft#moving-on-to-a-newer-minecraft)). Minecraft does not support moving a world back down.
 - **Fabric to NeoForge, or back:** not promised. Hempdustry keeps its own data the same on both, but the loader and your other mods may not.
 - **Betas** are held to the same promise as full releases.
 
@@ -192,7 +194,7 @@ Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issu
 - `logs/latest.log`, and the crash report if there is one;
 - your `config/hempdustry.json` and any datapacks, if you changed either.
 
-Two known issues in 2.1.0: German and Russian may show some of 2.1's new text in English, and a hash spliff's name reads one level low (two buds and a pinch says II and gives III).
+Known issues in 2.1.0: Russian may show some of 2.1's new text in English; a hash spliff's name reads one level low (two buds and a pinch says II and gives III); a Redstone Vaporizer on a full inventory loses the Scorched Hemp its bowl leaves; and on Minecraft 1.21.1 a standing bong shows only its outline ([FAQ](FAQ#is-anything-known-to-be-wrong-in-210)).
 
 ---
 

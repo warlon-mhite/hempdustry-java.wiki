@@ -1,8 +1,8 @@
 [Home](Home) › Servers & modpacks › Resource Packs
 
-Where Hempdustry 2 keeps its art, models, block states and sounds, and the rules a replacement has to keep so it draws right. For resource pack artists. The paths are the same on Fabric and NeoForge; where Minecraft 1.21.1 differs, [the last section](#differences-on-minecraft-1211) says how.
+Where Hempdustry 2 keeps its art, models, block states and sounds, and the rules a replacement has to keep so it draws right. For resource pack artists. The paths are the same on Fabric and NeoForge; where Minecraft 26.2 and 26.3 or 1.21.1 differ, [the last two sections](#differences-on-minecraft-262-and-263) say how.
 
-**On this page:** [Basics](#basics) · [Items](#items) · [Blocks](#blocks) · [Crops](#crops) · [The smoking gear's tint](#the-smoking-gears-tint) · [Per-strain art](#per-strain-art) · [The bong](#the-bong) · [The hemp outfit](#the-hemp-outfit) · [The Grow Lamp under shaders](#the-grow-lamp-under-shaders) · [The banner pattern](#the-banner-pattern) · [Paintings](#paintings) · [Sounds and music](#sounds-and-music) · [Everything else](#everything-else) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211)
+**On this page:** [Basics](#basics) · [Items](#items) · [Blocks](#blocks) · [Crops](#crops) · [The smoking gear's tint](#the-smoking-gears-tint) · [Per-strain art](#per-strain-art) · [The bong](#the-bong) · [The hemp outfit](#the-hemp-outfit) · [The Grow Lamp under shaders](#the-grow-lamp-under-shaders) · [The banner pattern](#the-banner-pattern) · [Paintings](#paintings) · [Sounds and music](#sounds-and-music) · [Everything else](#everything-else) · [Differences on Minecraft 26.2 and 26.3](#differences-on-minecraft-262-and-263) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211)
 
 ## Basics
 
@@ -65,7 +65,7 @@ The three crops' block states are **multipart** (`blockstates/indica_crop.json`,
 | `rubbed` | `true`, `false` | all three (rubbed for charas) |
 | `mildew` | `clean`, `mildewed`, `sulfured` | all three, *Minecraft 26.2 and 26.3 only* ([powdery mildew](Minecraft-26.x#powdery-mildew)) |
 
-**The shipped block states key on `age`, `half` or `segment`, and `condition` — `stressed` or not — only.** A pack may key on any property above (a rubbed plant, a lamp-grown one), but in a multipart file every possible state must match at least one part, or that plant draws nothing. A pack that replaced a whole crop block state file for 2.0 still works; it simply shows no stressed art.
+**The shipped block states key on `age`, `half` or `segment`, and `condition` — `stressed` or not — only** (and on 26.2 and 26.3 on `mildew` too). A pack may key on any property above (a rubbed plant, a lamp-grown one), but in a multipart file every possible state must match at least one part, or that plant draws nothing. A pack that replaced a whole crop block state file for 2.0 still works; it simply shows no stressed art.
 
 **Purple Kush and Beldía**, `textures/block/indica_crop_stage<N>.png` and `beldia_crop_stage<N>.png`:
 
@@ -142,12 +142,14 @@ Only the **Spliff** has art per strain. On 1.21.11, `items/spliff.json` is a `mi
 |---|---|---|
 | `1.0` | `item/spliff_indica` | `item/indica_spliff` |
 | `2.0` | `item/spliff_sativa` | `item/sativa_spliff` |
+| `3.0` | `item/spliff_tinted` | `item/indica_spliff` + the tinted `item/spliff_load` |
 | `7.0` | `item/spliff_beldia` | `item/beldia_spliff` |
+| `8.0` | `item/spliff_tinted` | `item/indica_spliff` + the tinted `item/spliff_load` |
 | fallback (`0`, or anything below 1) | `item/spliff_tinted` | `item/indica_spliff` + the tinted `item/spliff_load` |
 
-A range dispatch picks **the highest threshold at or below the value**. So a strain at an index with no entry of its own does not fall back: index 3–6 wears Lemon Haze's spliff, 8 and above Beldía's. Strains a datapack adds use 0 and get the fallback.
+A range dispatch picks **the highest threshold at or below the value**, so the entries at 3 and 8 are there to send every index with no art of its own back to the tinted spliff: 3–6 and 8 and above draw like 0. Strains a datapack adds use 0 and get the fallback.
 
-**To draw a spliff for another strain** — a mod's, at `model_index` 100 or more (1–99 belong to Hempdustry): add the texture and a model, and add an entry at that threshold to your copy of `items/spliff.json`, keeping the mod's three. Every number below 100 is the mod's to use.
+**To draw a spliff for another strain** — a mod's, at `model_index` 100 or more (1–99 belong to Hempdustry): add the texture and a model, and add an entry at that threshold to your copy of `items/spliff.json`, keeping the mod's five, plus one just above yours back to `item/spliff_tinted` (as the mod does at 3 and 8), or every higher index wears your art too. Every number below 100 is the mod's to use.
 
 **Per-strain art for a loaded device** works the same way: the property answers on every smoking item, so a pack can replace `on_true` in a device's definition with a range dispatch on `hempdustry:strain`, keeping the tinted model as the fallback. The mod ships none.
 
@@ -162,7 +164,7 @@ Eighteen bongs: `bong` (clear glass), `tinted_bong` and `<colour>_bong` for the 
 | `textures/item/<id>.png` | the flat icon: in the inventory, on the ground, in a frame and on a shelf; loaded, with `item/packed_bong_load` over it |
 | `textures/block/<id>.png` | the 3D bong: standing on a table, in the hand and on the head |
 
-**The 3D shape is one hand-written model, `models/block/bong_template.json`.** Every glass's block model is that template with `#bong` set to its own sheet. Edit the template and every bong changes. Its bowl uses vanilla's `block/iron_block` (`#metal`). The loaded and mid-draw variants — `models/item/bong_template_packed.json` and `bong_template_draw_1` to `_3` (the chamber filling with smoke) — are the template plus elements, made from it; if you change the shape, change them to match. In the loaded ones, the load in the bowl is vanilla's white wool on tint index 1.
+**The 3D shape is one hand-written model, `models/block/bong_template.json`.** Every glass's block model is that template with `#bong` set to its own sheet. Edit the template and every bong changes. Its bowl uses vanilla's `block/iron_block` (`#metal`). The loaded and mid-draw variants — `models/item/bong_template_packed.json` and `bong_template_draw_1` to `_3` (the chamber filling with smoke) — are the template plus elements, made from it; if you change the shape, change them to match. In the loaded ones, the load in the bowl is vanilla's white wool on tint index 1, and the smoke filling the chamber in the mid-draw ones is vanilla's white stained glass.
 
 **The block sheet** is 16×16, and the template reads these regions (x × y, in pixels):
 
@@ -226,13 +228,14 @@ Two things vanilla's own patterns do that a redraw should copy: **no row of the 
 
 ## Paintings
 
-Six paintings, each `textures/painting/<id>.png` at 16 pixels per block (a pack may draw them larger, as with vanilla's):
+Seven paintings, each `textures/painting/<id>.png` at 16 pixels per block (a pack may draw them larger, as with vanilla's):
 
 | Id | Size (blocks) | Texture |
 |---|---|---|
 | `b_rappaz` | 4×4 | 64×64 |
 | `brownie_mary` | 4×4 | 64×64 |
 | `hendrix` | 2×2 | 32×32 |
+| `marley` | 2×2 | 32×32 |
 | `pineapple_express` | 2×3 | 32×48 |
 | `snoop` | 3×3 | 48×48 |
 | `rihanna` | 1×2 | 16×32 |
@@ -267,8 +270,8 @@ Titles and authors are the lang keys `painting.hempdustry.<id>.title` and `.auth
 | Hemp boats | `textures/entity/boat/hemp.png`, `textures/entity/chest_boat/hemp.png` (vanilla's layouts) | |
 | Hemp signs | `textures/entity/signs/hemp.png`, `textures/entity/signs/hanging/hemp.png`, `textures/gui/hanging_signs/hemp.png`; items `item/hemp_planks_sign`, `item/hemp_planks_hanging_sign` | |
 | Hemp carpet on a llama | `textures/entity/equipment/llama_body/hemp.png` (128×64), declared in `equipment/hemp_carpet.json` | |
-| **Hemp Harness** on a happy ghast | `textures/entity/equipment/happy_ghast_body/hemp_harness.png` (128×128), `equipment/hemp_harness.json`; item `item/hemp_harness` | *Minecraft 1.21.11 only.* |
-| **Hemp Shelf** | `textures/block/hemp_planks_shelf.png` (32×32, vanilla's shelf layout) | *Minecraft 1.21.11 only.* |
+| **Hemp Harness** on a happy ghast | `textures/entity/equipment/happy_ghast_body/hemp_harness.png` (128×128), `equipment/hemp_harness.json`; item `item/hemp_harness` | *Not on Minecraft 1.21.1.* |
+| **Hemp Shelf** | `textures/block/hemp_planks_shelf.png` (32×32, vanilla's shelf layout) | *Not on Minecraft 1.21.1.* |
 | The mod's icon | `assets/hempdustry/icon.png` | shown in the loader's mod list |
 
 ## Differences on Minecraft 26.2 and 26.3

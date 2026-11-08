@@ -15,7 +15,7 @@ vanilla's numbers, and a few jokes.
 
 > **Minecraft 1.16.5, on Forge**, has a build of its own so a **GanjaCraft** world can be kept: it opens the world and turns GanjaCraft's things into Hempdustry's. [How it works](Minecraft-1.16.5-and-GanjaCraft).
 
-> **This wiki documents Hempdustry 2.1.0**, first released as **2.1.0-beta**. Anything marked
+> **This wiki documents Hempdustry 2.1.0.** Anything marked
 > *New in 2.1* is not in 2.0.x. If you are still on 2.0.3, everything else applies to you as well.
 
 ## Find your way
@@ -23,7 +23,7 @@ vanilla's numbers, and a few jokes.
 | I want to… | Start here | Then |
 |---|---|---|
 | **play** | [Installation](Installation) → [Getting Started](Getting-Started) | the pages under Growing, Smoking, Hash, Kitchen and Building in the sidebar; [FAQ](FAQ) when stuck |
-| **run a server** | [Server Guide](Server-Guide) | [Configuration](Configuration) · [Commands](Commands) · [Config builder ↗](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder) |
+| **run a server** | [Server Guide](Server-Guide) | [Configuration](Configuration) · [Commands](Commands) · [Config builder ↗](https://hempdustry.fun/#config-builder) |
 | **put it in a modpack** | [Modpack Guide](Modpack-Guide) | [Tags](Tags) · [Datapacks](Datapacks) · [Custom Strains](Custom-Strains) |
 | **write an addon, a datapack or a resource pack** | [Addon Development](Addon-Development) · [Datapacks](Datapacks) · [Resource Packs](Resource-Packs) | [Stability Promise](Stability-Promise) |
 | **help make the mod** | [Contributing](Contributing) | [Building from Source](Building-from-Source) · [Translating](Translating) |
@@ -38,16 +38,16 @@ vanilla's numbers, and a few jokes.
 | <img src="images/icons/hashish.png" width="32" height="32" alt=""> | **Hash** *(new in 2.1)* | Sift kief, wash bubble hash with ice, press it hot into hashish and rosin, rub charas off a living plant, roll moon rocks. [Hash and Concentrates](Hash-and-Concentrates) |
 | <img src="images/icons/space_brownie.png" width="32" height="32" alt=""> | **Cook** | Cannabutter the long way: [Decarboxylator, a rinse, the Infuser](Cannabutter). Then [six edibles](Edibles) that take their time to hit, and [hemp food](Hemp-Food) with nothing in it but seeds. |
 | <img src="images/icons/hemp_bricks_block.png" width="32" height="32" alt=""> | **Build** | The [cloth chain](Hemp-Materials) replaces leather and wool; [fireproof hemp planks, bricks and hempcrete](Building-Blocks); a [bed that burns, a ghast harness, paintings and two original music discs](Furniture-and-Decoration); and [an outfit](Hemp-Outfit) that is not good armour. |
-| <img src="images/icons/grow_lamp.png" width="32" height="32" alt=""> | **Progress** | [Forty-two advancements](Advancements) that double as the mod's guide — a few of them hidden. |
+| <img src="images/icons/grow_lamp.png" width="32" height="32" alt=""> | **Progress** | [Forty-two advancements](Advancements) (forty-three on 26.x) that double as the mod's guide — a few of them hidden. |
 
 ## Get it
 
 | | |
 |---|---|
 | **Download** | [GitHub releases](https://github.com/warlon-mhite/hempdustry-fabric/releases) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) · [NexusMods](https://www.nexusmods.com/minecraft/mods/218) · Modrinth (coming) |
-| **Needs** | Java 21 (Java 25 on 26.x). Fabric Loader and Fabric API, or NeoForge alone. On both the client and the server. [Which file?](Installation) |
-| **Optional** | JEI or REI (and EMI on 1.21.1) for recipe pages, including the machines and the cauldron steps |
-| **Talk** | [Discord](https://discord.gg/2UBEb8PzD3) · [Issues](https://github.com/warlon-mhite/hempdustry-fabric/issues) · [Website](https://warlon-mhite.github.io/hempdustry-github-page/) |
+| **Needs** | Java 21 (Java 25 on 26.x, Java 17 on 1.18.2, Java 8 on 1.16.5). Fabric Loader and Fabric API, or NeoForge alone; Forge alone on 1.18.2 and 1.16.5. On both the client and the server. [Which file?](Installation) |
+| **Optional** | JEI or REI (and EMI on 1.21.1; JEI only on 1.16.5) for recipe pages, including the machines and the cauldron steps |
+| **Talk** | [Discord](https://discord.gg/2UBEb8PzD3) · [Issues](https://github.com/warlon-mhite/hempdustry-fabric/issues) · [Website](https://hempdustry.fun/) |
 | **Changes** | [Changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) · [Roadmap](Roadmap) |
 
 ## Stable means your worlds are safe
@@ -60,6 +60,6 @@ working. The details, for players and for authors: [Stability Promise](Stability
 
 Hempdustry is a comedy (but serious) mod about a plant. Nobody here is trying to teach you how to
 roll anything in real life, and nothing in this mod or this wiki is medical advice. It's blocks,
-items, and a couple of dumb jokes about the munchies. Don't want the drugs at all? Two settings in the
-config turn every effect off and leave the farming, building and food — see
+items, and a couple of dumb jokes about the munchies. Don't want the drugs at all? One setting in the
+config turns every effect off and leaves the farming, building and food — see
 [Configuration](Configuration).

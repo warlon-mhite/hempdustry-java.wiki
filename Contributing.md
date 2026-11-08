@@ -15,14 +15,14 @@ Hempdustry is mostly one person's work, and help is welcome: a bug report, an id
 
 Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues), or post in the [Discord](https://discord.gg/2UBEb8PzD3), which the website calls "the easiest place to report a bug, suggest a feature, or tell me the Lemon Haze grow time is too slow". Either is fine.
 
-Before you do, look at the known issues in the [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) and the [FAQ](FAQ): in 2.1.0, German and Russian still show some text in English, and a hash spliff's name reads one level lower than the high it gives.
+Before you do, look at the known issues in the [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) and the [FAQ](FAQ): in 2.1.0, Russian still shows much of 2.1's text in English, and a hash spliff's name reads one level lower than the high it gives.
 
 A report that can be acted on says:
 
 | What | Where to find it |
 |---|---|
-| **Minecraft version** | 26.3, 26.2, 1.21.11 or 1.21.1 |
-| **Loader and its version** | Fabric Loader *and* Fabric API, or NeoForge, with their version numbers |
+| **Minecraft version** | 26.3, 26.2, 1.21.11, 1.21.1, 1.18.2 or 1.16.5 |
+| **Loader and its version** | Fabric Loader *and* Fabric API, NeoForge, or Forge, with their version numbers |
 | **Hempdustry version** | the jar's name says it, e.g. `hempdustry-neoforge-2.1.0+1.21.11.jar` |
 | **Everything else in your mods folder** | a list is enough; recipe viewers (JEI, REI, EMI) and shader packs count |
 | **The log** | `logs/latest.log` in your game folder, from the run where it happened (the game starts a new one each launch) |
@@ -55,7 +55,7 @@ Pull requests are welcome, for fixes especially. For anything bigger than a fix,
 2. **Set up the build**: [Building from Source](Building-from-Source) covers the JDK, the Gradle tasks, the project layout and where new code goes.
 3. **Make the change**, following the conventions below.
 4. **Run the gates** (`python3 scripts/gates.py`, explained in [Building from Source](Building-from-Source#the-gates)) and fix what they find. The same gates run on every pull request in CI.
-5. **Open the pull request**, saying what it changes, why, and how you tested it in game. If it applies to one Minecraft version only, say which; the mod is built for 26.3, 26.2, 1.21.11 and 1.21.1 from separate lines of the same repository.
+5. **Open the pull request**, saying what it changes, why, and how you tested it in game. If it applies to one Minecraft version only, say which; the mod is built for 26.3, 26.2, 1.21.11 and 1.21.1, and on Forge for 1.18.2 and 1.16.5, from separate lines of the same repository.
 
 ### The conventions, in plain words
 
@@ -82,7 +82,7 @@ Resource pack authors who want to retexture the mod rather than contribute to it
 
 ## Translations
 
-The mod ships in twelve locales, and German and Russian are catching up with 2.1. [Translating](Translating) lists each locale's status, where the files are and the house style, and says how to send your work.
+The mod ships in twelve locales, and Russian is catching up with 2.1. [Translating](Translating) lists each locale's status, where the files are and the house style, and says how to send your work.
 
 ## What the mod will not take
 

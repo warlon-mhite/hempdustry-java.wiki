@@ -1,6 +1,6 @@
 [Home](Home) › Building › Furniture and Decoration
 
-The things that make a hemp house a home: the Hemp Bed, the Hemp Harness for a happy ghast, hemp carpet for llamas, the cannabis leaf banner pattern, six paintings and two music discs — plus pointers to the smoking gear and food you can set out on display.
+The things that make a hemp house a home: the Hemp Bed, the Hemp Harness for a happy ghast, hemp carpet for llamas, the cannabis leaf banner pattern, seven paintings and two music discs — plus pointers to the smoking gear and food you can set out on display.
 
 **On this page:** [Hemp Bed](#hemp-bed) · [Hemp Harness](#hemp-harness) · [Hemp Carpet on llamas](#hemp-carpet-on-llamas) · [Cannabis leaf banner pattern](#cannabis-leaf-banner-pattern) · [Paintings](#paintings) · [Music discs](#music-discs) · [More to put on display](#more-to-put-on-display)
 
@@ -32,7 +32,7 @@ Three Hemp Wool are six Hemp Stems ([Hemp Materials](Hemp-Materials)), so a bed 
 
 *New in 2.1.*
 
-> **Minecraft 1.21.11 only.** The happy ghast arrived in Minecraft 1.21.6, so the 1.21.1 downloads have no harness.
+> **Minecraft 1.21.11 and 26.x only.** The happy ghast arrived in Minecraft 1.21.6, so the 1.21.1 downloads have no harness.
 
 <img src="images/icons/hemp_harness.png" width="32" height="32" alt=""> A happy ghast's harness in undyed hemp cloth, made like vanilla's sixteen with Hemp Wool in place of the coloured wool:
 
@@ -69,9 +69,9 @@ The layer is named after its colour (*Green Cannabis Leaf*, *Black Cannabis Leaf
 
 ## Paintings
 
-Six paintings by Warlon Mhite hang among vanilla's. There is no special item: craft a vanilla Painting — 8 Sticks around any wool, or around **Hemp Wool** — and hang it.
+Seven paintings by Warlon Mhite hang among vanilla's. There is no special item: craft a vanilla Painting — 8 Sticks around any wool, or around **Hemp Wool** — and hang it.
 
-![The six paintings on a gallery wall](images/screens/wall.webp)
+![Six of the paintings on a gallery wall](images/screens/wall.webp)
 
 | Title | Artist | Size (wide × high) | ID |
 |---|---|---|---|
@@ -80,6 +80,7 @@ Six paintings by Warlon Mhite hang among vanilla's. There is no special item: cr
 | Snoop | Warlon Mhite | 3 × 3 | `hempdustry:snoop` |
 | Pineapple Express | Warlon Mhite | 2 × 3 | `hempdustry:pineapple_express` |
 | Hendrix | Warlon Mhite | 2 × 2 | `hempdustry:hendrix` |
+| Marley *(new in 2.1)* | Warlon Mhite | 2 × 2 | `hempdustry:marley` |
 | Rihanna | Warlon Mhite | 1 × 2 | `hempdustry:rihanna` |
 
 > **Tip:** when you hang a painting, the game picks at random among the **largest** paintings that fit the space — vanilla's and these alike. To get a particular size, frame off a patch of wall exactly that size before you hang it; break it and try again for another of the same size.
@@ -108,10 +109,10 @@ The music is Nefuß's, licensed CC BY-NC-SA 4.0; the game shows the artist and t
 
 ## More to put on display
 
-- **Bongs stand up.** Right-click with an empty bong to stand it on a surface; sneak and right-click to put down a packed one. Break it and it comes back exactly as it went down. [Smoking Gear](Smoking-Gear).
+- **Bongs stand up.** Right-click with an empty bong to stand it on a surface; sneak and right-click to put down a packed one. Break it and it comes back exactly as it went down. On Minecraft 1.21.1, 2.1.0 shows a standing bong as its outline only, a known issue ([Smoking Gear](Smoking-Gear#bong)).
 - **A hashish bar is a block.** Set it down and cut pieces off it with a sword or a knife, and watch it shrink. [Hash and Concentrates](Hash-and-Concentrates).
 - **Space Cake** is placed and eaten a slice at a time, like vanilla's cake — every bite dosed. [Edibles](Edibles).
-- **The Hemp Shelf** shows whatever you put on it (Minecraft 1.21.11). [Building Blocks](Building-Blocks#hemp-shelf).
+- **The Hemp Shelf** shows whatever you put on it (Minecraft 1.21.11 and 26.x). [Building Blocks](Building-Blocks#hemp-shelf).
 - **Floors and rugs:** Hemp Parquet and Hemp Carpet. [Building Blocks](Building-Blocks#hemp-parquet).
 
 ---

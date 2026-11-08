@@ -153,18 +153,19 @@ Some of Hempdustry 2 is built on things Minecraft added after 1.16.5, so the 1.1
 | A Lava Cauldron as a heat source | lava cauldrons came with 1.17; lava and magma blocks still heat |
 | Hemp in archaeology finds | archaeology came with 1.20 |
 | Armour trims on the hemp outfit | trims came with 1.20 |
+| The Hemp Beanie keeping you from freezing in powder snow | powder snow came with 1.17 |
 | The Hemp Press's hot plate and the Hydro Tray's light drawn glowing | 1.16.5 cannot draw part of a block glowing; they work the same, they only look unlit |
 | REI and EMI pages | JEI only on this version |
 
 **Two recipes change** because their ingredient does not exist yet: anything asking for a **copper ingot takes an iron ingot**, and the Grow Lamp takes **purple stained glass** in place of amethyst.
 
-Everything else is there and plays the same: both strains, trimming, indoor growing, the smoking gear, the hash family and the extraction bench, the Redstone Vaporizer, cannabutter and edibles, hemp food, the building sets, the outfit, the bed, the paintings and discs, and the advancements.
+Everything else is there and plays the same: all three strains, trimming, indoor growing, the smoking gear, the hash family and the extraction bench, the Redstone Vaporizer, cannabutter and edibles, hemp food, the building sets, the outfit, the bed, the paintings and discs, and the advancements.
 
 ## Moving on to a newer Minecraft
 
 A 1.16.5 world, a converted GanjaCraft world included, can be taken to a newer Minecraft like any other ([Installation](Installation#moving-a-world-to-a-newer-minecraft)). Back it up first. Every route has been tried with a full GanjaCraft 1.0.6 world: straight to NeoForge 1.21.1, 1.21.11, 26.2 or 26.3, or one version at a time. Everything came through.
 
-> **Use Hempdustry 2.1.1 or newer on the newer Minecraft.** 2.1.0 opens the world but does not read what a packed spliff, bong or pipe saved on 1.16.5, so those come out empty.
+> **Wait for Hempdustry 2.1.1 on the newer Minecraft**, the coming patch ([Roadmap](Roadmap)). 2.1.0 opens the world but does not read what a packed spliff, bong or pipe saved on 1.16.5, so those come out empty.
 
 ## For servers and pack makers
 
@@ -173,7 +174,7 @@ A 1.16.5 world, a converted GanjaCraft world included, can be taken to a newer M
 | **Needs** | Minecraft 1.16.5, Forge **36.2.39** or newer, Java 8. JEI 7 is optional |
 | **`pack.mcmeta`** | `pack_format` **6**, for data packs and resource packs alike |
 | **Config** | the same file and the same keys as on every other version ([Configuration](Configuration)) |
-| **Ids** | the same `hempdustry:` ids as on the newer versions, so a datapack or a world moves between versions unchanged, apart from the things listed [above](#what-1165-does-not-have) |
+| **Ids** | the same `hempdustry:` ids as on the newer versions, so a world moves up with everything it holds, apart from the things listed [above](#what-1165-does-not-have). A datapack does not move unchanged: 1.16.5's folders, recipes and loot are written the old way ([Datapacks](Datapacks#minecraft-1165-and-1182)) |
 | **GanjaCraft** | nothing to set up. Take the GanjaCraft jar out of the server's `mods` folder and start the server. Players' inventories convert when each player first joins |
 
 See also: [Installation](Installation) · [About](About) · [FAQ](FAQ) · [Stability Promise](Stability-Promise)

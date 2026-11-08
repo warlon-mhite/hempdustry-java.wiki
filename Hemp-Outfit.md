@@ -16,7 +16,7 @@ Four pieces of clothing woven from hemp fibre: the **Hemp Beanie**, **Hemp Shirt
 | <img src="images/icons/flip_flops.png" width="32" height="32" alt=""> **Flip Flops** | `hempdustry:flip_flops` | 4 | 1 | 65 | — | — | — |
 | **All four** | | **24** | **5** | | | | coughing and nausea half as likely when you smoke |
 
-The whole outfit is 24 **Hemp Fiber** — six Hemp Stems, four if you ret them first, three through the Hemp Press ([Hemp Materials](Hemp-Materials)). No cow, no sheep. It is the same on every Minecraft version and both loaders.
+The whole outfit is 24 **Hemp Fiber** — six Hemp Stems, four if you ret them first, three through the Hemp Press ([Hemp Materials](Hemp-Materials)). No cow, no sheep. The recipes and numbers are the same on every Minecraft version and loader.
 
 ## Recipes
 
@@ -95,7 +95,7 @@ Having all four pieces in your inventory at once earns the advancement ***The Ch
 
 - **Repair** any piece on an anvil with **Hemp Fiber**, or combine two worn pieces in the grid as with any armour.
 - **Enchanting:** each piece takes the enchantments its leather counterpart takes — Protection, Unbreaking, Mending and the rest, plus Respiration and Aqua Affinity on the beanie and Feather Falling, Depth Strider and the other boot enchantments on the flip-flops — at enchantability 20.
-- **Armour trims:** the **Hemp Shirt** and **Hemp Harem Pants** take trims at a smithing table. The beanie and flip-flops do not *(changed in 2.1)*; a trim already on one from 2.0 stays on the item but is not drawn.
+- **Armour trims:** the **Hemp Shirt** and **Hemp Harem Pants** take trims at a smithing table. The beanie and flip-flops do not *(changed in 2.1)*; a trim already on one from 2.0 stays on the item but is not drawn. Minecraft 1.18.2 and 1.16.5 have no armour trims at all.
 
 An outfit past saving still has a use: each piece composts (50%) or burns in a furnace — the beanie for 1¼ items, the shirt 2, the harem pants 1¾, the flip-flops 1.
 

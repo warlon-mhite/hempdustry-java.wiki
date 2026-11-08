@@ -4,7 +4,7 @@ Hempdustry 2 has three plants you can grow: **Purple Kush**, **Lemon Haze** and 
 
 **On this page:** [At a glance](#at-a-glance) · [Purple Kush](#purple-kush) · [Lemon Haze](#lemon-haze) · [Beldía](#beldía) · [The harvest, side by side](#the-harvest-side-by-side) · [Smoked](#smoked) · [Strains with no plant](#strains-with-no-plant) · [IDs](#ids)
 
-Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge.
+Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge, except what is marked *Minecraft 26.2 and 26.3*.
 
 ## At a glance
 
@@ -80,6 +80,7 @@ What moves those numbers — all explained on [Growing Hemp](Growing-Hemp) and [
 - **Light**: a Grow Lamp overhead the whole way gives +2 buds and +1 leaf; other bright lamps +1 bud and +1 leaf; glowstone and the like an even chance of +1 bud.
 - **Stress**: one bud fewer, two extra seeds, and buds that can spoil into **Schwag**.
 - **An unripe plant**, broken, gives back one seed.
+- *Minecraft 26.2 and 26.3:* **powdery mildew**, which a plant under a roof can catch, gives each bud a 1 in 4 chance of coming off as **Schwag** ([Indoor Growing](Indoor-Growing#powdery-mildew)).
 
 <details><summary>The exact formula, for the curious</summary>
 
@@ -153,6 +154,7 @@ Every plant drops the same `hempdustry:hemp_leaf` and `hempdustry:hemp_stem`. Th
 | `trimmed_early`, `trimmed_late` | `true`, `false` | the two trims (kept on the bottom block) |
 | `rubbed` | `true`, `false` | already rubbed for charas (new in 2.1) |
 | `condition` | `natural`, `ambient`, `lamp`, `grow_lamp`, `stressed` | the light the plant grew under, or that it was stressed (new in 2.1; [Indoor Growing](Indoor-Growing#the-light-record)) |
+| `mildew` | `clean`, `sulfured`, `mildewed` | *Minecraft 26.2 and 26.3 only:* powdery mildew, or the sulfur gas that reached a flowering plant ([Minecraft 26.x](Minecraft-26.x#powdery-mildew)) |
 
 `/setblock` places only the block you name; a grown plant sprouts its upper blocks on its next random tick. [Resource Packs](Resource-Packs) has the models and textures, including the stressed art.
 

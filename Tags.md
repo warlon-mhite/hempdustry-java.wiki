@@ -2,9 +2,9 @@
 
 Every tag Hempdustry 2 defines, every convention (`c:`) and vanilla tag it adds entries to, and every tag it reads without defining — each with what it holds in 2.1.0 and what reads it. For pack makers and datapack authors; how to use them in a pack is on [Modpack Guide](Modpack-Guide).
 
-**On this page:** [Editing a tag](#editing-a-tag) · [Tags you can add to](#tags-you-can-add-to) · [Tags the mod fills for others](#tags-the-mod-fills-for-others) · [Vanilla tags it joins](#vanilla-tags-it-joins) · [Tags it reads but does not define](#tags-it-reads-but-does-not-define) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211)
+**On this page:** [Editing a tag](#editing-a-tag) · [Tags you can add to](#tags-you-can-add-to) · [Tags the mod fills for others](#tags-the-mod-fills-for-others) · [Vanilla tags it joins](#vanilla-tags-it-joins) · [Tags it reads but does not define](#tags-it-reads-but-does-not-define) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211) · [On the Forge builds](#on-the-forge-builds-for-minecraft-1182-and-1165)
 
-Everything here is the same on Fabric and NeoForge, and on every Minecraft version except where [the last two sections](#only-on-minecraft-262-and-263) say otherwise.
+Everything here is the same on Fabric and NeoForge, and on every Minecraft version except where [the last three sections](#only-on-minecraft-262-and-263) say otherwise.
 
 ## Editing a tag
 
@@ -34,7 +34,7 @@ The mod's own tags. Each one is an integration hook: put an item or block in it 
 | `#hempdustry:milk_buckets` | Milk Bucket, **Bucket of Hemp Milk**, and `#c:buckets/milk` (optional) | the Infuser's recipe (`container`): what can be poured into the tub. The **Bucket of Bhang** and **Space Cake** recipes | Milk Buckets |
 | `#hempdustry:edibles` | **Cannabutter Toast**, **Space Cookie**, **Space Brownie**, **Bucket of Bhang**, **Dawamesk** | the advancement *Give It an Hour*. Space Cake is left out because a slice is eaten from the placed cake, not as an item | Edibles |
 | `#hempdustry:hemp_seed_foods` | **Toasted Hemp Seeds**, **Hemp Seed Bar**, **Siemieniotka** | the advancement *Hemp Hearts* | Hemp Seed Foods |
-| `#hempdustry:hemp_armor_repair` | **Hemp Fiber** | what repairs the hemp outfit on an anvil. *Minecraft 1.21.11 only* | Hemp Armor Repair Materials |
+| `#hempdustry:hemp_armor_repair` | **Hemp Fiber** | what repairs the hemp outfit on an anvil. *Not on Minecraft 1.21.1* | Hemp Armor Repair Materials |
 | `#hempdustry:siftable/flower` | **Purple Kush Buds**, **Lemon Haze Buds** | the **Sifting Box**: one level each, so seven fill it | Siftable Flower |
 | `#hempdustry:siftable/resinous` | **Beldía Buds** | the Sifting Box: two levels each, so four fill it | Resinous Siftable Flower |
 | `#hempdustry:siftable/trim` | **Hemp Leaf** | the Sifting Box: a 15% chance of a level each, about 47 to fill it | Siftable Trim |
@@ -127,19 +127,18 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 | Tag | Holds | What it does |
 |---|---|---|
 | `#minecraft:planks` (block and item) | **Block of Hemp Planks** | any recipe that takes planks takes it |
-| `#minecraft:wooden_slabs` (block and item) | **Hemp Planks Slab** | and through it `#minecraft:slabs` |
-| `#minecraft:slabs`, `#minecraft:stairs` (block and item) | **Hemp Parquet Slab**, **Hemp Parquet Stairs** | |
-| `#minecraft:wooden_fences`, `#minecraft:fence_gates`, `#minecraft:wooden_doors`, `#minecraft:wooden_trapdoors` (block) | the hemp plank fence, fence gate, door and trapdoor | they connect and behave as wooden ones — a hemp fence joins an oak fence |
-| `#minecraft:walls` (block) | **Hemp Bricks Wall** | connects as a wall |
+| `#minecraft:wooden_slabs`, `#minecraft:wooden_stairs` (block and item) | **Hemp Planks Slab**, **Hemp Planks Stairs** | and through them `#minecraft:slabs` and `#minecraft:stairs` |
+| `#minecraft:slabs`, `#minecraft:stairs` (block and item) | **Hemp Parquet Slab**, **Hemp Parquet Stairs**, **Hemp Bricks Slab**, **Hemp Bricks Stairs** | |
+| `#minecraft:wooden_fences`, `#minecraft:fence_gates`, `#minecraft:wooden_doors`, `#minecraft:wooden_trapdoors` (block and item) | the hemp plank fence, fence gate, door and trapdoor | they connect and behave as wooden ones — a hemp fence joins an oak fence |
+| `#minecraft:wooden_buttons`, `#minecraft:wooden_pressure_plates` (block and item) | **Hemp Planks Button**, **Hemp Planks Pressure Plate** | and through them `#minecraft:buttons` and `#minecraft:pressure_plates` |
+| `#minecraft:walls` (block and item) | **Hemp Bricks Wall** | connects as a wall |
 | `#minecraft:signs`, `standing_signs`, `wall_signs`, `all_signs`, `ceiling_hanging_signs`, `wall_hanging_signs`, `all_hanging_signs` (block); `#minecraft:signs`, `#minecraft:hanging_signs` (item) | the hemp plank sign and hanging sign | they work as vanilla signs |
-| `#minecraft:wooden_shelves` (block and item) | **Hemp Shelf** | *Minecraft 1.21.11 only* |
+| `#minecraft:wooden_shelves` (block and item) | **Hemp Shelf** | *Not on Minecraft 1.21.1* |
 | `#minecraft:non_flammable_wood` (item) | the whole hemp plank set, the Hemp Shelf and the Hemp Parquet set | never furnace fuel, like crimson and warped — on both loaders |
 | `#minecraft:concrete_powder` (block) | **Block of Hempcrete Powder** | joins vanilla's concrete powders |
 | `#minecraft:wool_carpets` (block and item) | **Hemp Carpet** | counts as a wool carpet |
 | `#minecraft:dampens_vibrations` (block and item), `#minecraft:occludes_vibration_signals` (block) | **Hemp Wool** | muffles sculk, as wool does. Hemp Wool is deliberately not in `#minecraft:wool`: that would let it stand in for wool in vanilla's painting recipe and undercut the canvas one |
 | `#minecraft:beds` (block and item) | **Hemp Bed** | it is a bed to everything that asks |
-
-> **Note:** **Hemp Planks Stairs**, **Hemp Bricks Stairs** and **Hemp Bricks Slab** are in no stairs or slab tag. A recipe or mod that asks for `#minecraft:stairs` or `#minecraft:slabs` will not take them.
 
 ### The outfit, the gear and the rest
 
@@ -152,9 +151,9 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 | `#minecraft:enchantable/durability` | Hemp Beanie, Flip Flops, **Wooden Pipe**, every bong, **Redstone Vaporizer** | Unbreaking, Mending and Curse of Vanishing |
 | `#minecraft:freeze_immune_wearables` | Hemp Beanie | no freezing in powder snow |
 | `#minecraft:dyeable` | Hemp Shirt, Hemp Harem Pants | dyed in the crafting grid, washed in a cauldron |
-| `#minecraft:harnesses` | **Hemp Harness** | a happy ghast wears it, ropes and all. *Minecraft 1.21.11 only* |
+| `#minecraft:harnesses` | **Hemp Harness** | a happy ghast wears it, ropes and all. *Not on Minecraft 1.21.1* |
 | `#minecraft:creeper_drop_music_discs` | both music discs | a creeper killed by a skeleton can drop one, as it can vanilla's discs. This, not the loot injection, is where creeper drops come from, and `loot.enabled` does not change it |
-| `#minecraft:placeable` (painting variant) | the six paintings | they can come up when you hang a painting |
+| `#minecraft:placeable` (painting variant) | the seven paintings | they can come up when you hang a painting |
 
 ## Tags it reads but does not define
 
@@ -177,10 +176,10 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 | `#minecraft:dirt` | the **Grow Pot** recipe |
 | `#minecraft:swords` | through `#hempdustry:hash_cutters` |
 | `#minecraft:campfires`, `#minecraft:fire` | through `#hempdustry:heat_sources` and `#hempdustry:not_grow_lights` |
-| `#minecraft:dry_vegetation_may_place_on` (1.21.11) · `#minecraft:dead_bush_may_place_on` (1.21.1) | what Wild Lemon Haze can stand on besides dirt and farmland — sand and terracotta, the badlands' ground |
+| `#minecraft:supports_dry_vegetation` (26.x) · `#minecraft:dry_vegetation_may_place_on` (1.21.11) · `#minecraft:dead_bush_may_place_on` (1.21.1) | what Wild Lemon Haze can stand on besides dirt and farmland — sand and terracotta, the badlands' ground |
 | `#minecraft:water` (fluid) | the water within reach that Beldía's sand needs |
 | `#minecraft:bee_growables` | vanilla's; reaches hemp through `#minecraft:crops`, and decides whether bees pollinate it. There is no config setting for bees |
-| `#minecraft:can_equip_harness` (entity type) | who can wear the Hemp Harness. *Minecraft 1.21.11 only* |
+| `#minecraft:can_equip_harness` (entity type) | who can wear the Hemp Harness. *Not on Minecraft 1.21.1* |
 
 ## Only on Minecraft 26.2 and 26.3
 
@@ -189,6 +188,7 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 - **`#minecraft:supports_crops` and `#minecraft:grows_crops`** are read, not filled: soil another mod puts in them takes hemp too ([Minecraft 26.x](Minecraft-26.x#hemp-on-other-mods-farmland)).
 - **No `#minecraft:dyeable`** (it does not exist on 26.x): the shirt and pants are dyed with a crafting recipe each and washed through `#minecraft:cauldron_can_remove_dye`.
 - **`#minecraft:loom_patterns`** holds the Hemp Leaf, so a loom takes it for a banner pattern.
+- **Wild Lemon Haze reads `#minecraft:supports_dry_vegetation`**, 26.x's name for `#minecraft:dry_vegetation_may_place_on`.
 
 ## Differences on Minecraft 1.21.1
 
@@ -197,6 +197,18 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 - **No Hemp Shelf and no Hemp Harness**, so no `#minecraft:wooden_shelves`, `#minecraft:harnesses` or `#minecraft:can_equip_harness` entries, and no shelf in `#minecraft:non_flammable_wood`.
 - **Wild Lemon Haze reads `#minecraft:dead_bush_may_place_on`**, the older name of the same idea.
 - **Fabric API 0.105.0 has no `#c:sands` and no `#c:is_lush`.** Beldía still grows on Sand and Red Sand, which `#hempdustry:beldia_soil` names directly, and wild Purple Kush still finds the lush caves, which its cave tag names directly. A newer Fabric API, NeoForge, or a mod that defines the tag brings the rest in.
+
+## On the Forge builds for Minecraft 1.18.2 and 1.16.5
+
+The mod's own tags keep their ids, and the `c:` tags it fills are filled the same way. What differs:
+
+- **The folders are `tags/blocks/` and `tags/items/`**, the names those versions use.
+- **No biome tags.** The wild plants are placed in code, by biome, so the six biome tags above do not exist and editing biome tags does not move them.
+- **Two tags of the mod's own take the place of loader tags:** `#hempdustry:shears` (Shears, and `#c:tools/shear`, `#c:shears` and `#forge:shears`, all optional) is what trims a plant and rubs charas off it, and `#hempdustry:fertilizers` (Bone Meal, and `#c:fertilizers` and `#forge:fertilizers`) is what feeds a Grow Pot or Hydro Tray. Add another mod's shears or fertiliser to either.
+- **`#hempdustry:hash_cutters`** names the six vanilla swords one by one, and the knife tags `#c:tools/knife`, `#c:tools/knives` and `#forge:tools/knives`. **`#hempdustry:milk_buckets`** also reads `#c:milk_buckets`, which the Bucket of Hemp Milk joins.
+- **Forge's own convention tags are filled too:** `#forge:string` (Hemp Fiber), `#forge:leather` (Hemp Canvas), `#forge:crops/hemp` (in `#forge:crops`), `#forge:storage_blocks/hemp` (in `#forge:storage_blocks`) and `#forge:armors`.
+- **These vanilla tags are not joined there**, most of them because those versions do not have them: `chicken_food`, `parrot_food`, `goat_food`, `dyeable`, the `enchantable/` tags, `chest_armor`, `leg_armor`, `trimmable_armor`, `all_signs` and the hanging-sign tags, the item tag `fence_gates`, `concrete_powder`, `dampens_vibrations`, `maintains_farmland`, `sword_efficient` and the painting tag, nor `#hempdustry:hemp_armor_repair` and the banner pattern tag. Feeding hemp seeds to chickens and parrots, and the Hemp Leaf to goats on 1.18.2, is done in code there. The Hemp Carpet is in `#minecraft:carpets`, the older name of `wool_carpets`.
+- **On 1.16.5 also:** no `mineable/` tags (Minecraft 1.16.5 sets each block's tool in code), no `occludes_vibration_signals` or `freeze_immune_wearables`, and no Lava Cauldron in `#hempdustry:heat_sources` or `#hempdustry:not_grow_lights`.
 
 ---
 

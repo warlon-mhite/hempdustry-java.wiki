@@ -19,7 +19,7 @@ A strain is a small JSON file: a name, a colour, the item that packs, and the ef
 
 What needs a mod: anything that is not data — a new plant with its own seeds and growth stages, a new item to smoke, a new effect. A mod (or a scripting mod that can register items) supplies the item; the strain file can then live in that mod's jar or in your datapack, and point at it. For mod authors: [Addon Development](Addon-Development).
 
-**How a datapack strain looks.** It has no art of its own, so it wears the shared art with its `color` painted on the load: the bowl of a pipe, bong or vaporizer, the coat of a moon rock, the tip of the shared spliff. Tinting multiplies the drawn colour, so pick the *brightest* shade you want, not the middle of the range. Leave `model_index` at `0`: it is the number that picks bespoke spliff art, 1–99 belong to the mod, and an index with no art behind it borrows the spliff art of the nearest shipped strain at or below it ([Datapacks](Datapacks#model_index)).
+**How a datapack strain looks.** It has no art of its own, so it wears the shared art with its `color` painted on the load: the bowl of a pipe, bong or vaporizer, the coat of a moon rock, the tip of the shared spliff. Tinting multiplies the drawn colour, so pick the *brightest* shade you want, not the middle of the range. Leave `model_index` at `0`: it is the number that picks bespoke spliff art, 1–99 belong to the mod, and an index with no art behind it wears the shared tinted spliff, as `0` does ([Datapacks](Datapacks#model_index)).
 
 ## 1. Rebalance a shipped strain
 
@@ -97,7 +97,7 @@ The example below is **Honeycomb**, after the waxy concentrate of that name, pac
 |---|---|
 | `translation_key` | A datapack cannot add a name, so this borrows the item's own: loaded devices read "Honeycomb Pipe", "Honeycomb Bong", "Honeycomb Vaporizer". |
 | `color` | `0xF2B33D`, a honey orange, written in decimal. Convert any `RRGGBB` hex colour to decimal. |
-| `buds` | The item that packs. Pick one **no other strain packs**: with two strains on one item, a packed device can come out as either. |
+| `buds` | The item that packs. Pick one **no other strain packs**: with two strains on one item, packing always gives the mod's own strain, or else the one with the lowest id, so yours may never come out of the grid. |
 | no `seeds`, no `flower` | A resin: it is not grown, its seeds do not turn up in grass, and it is never rolled into a spliff on its own. |
 | no `model_index` | `0`, the shared tinted art. |
 | `cough_factor` | `2.0`: half the coughs of whatever it is smoked from. |
@@ -213,7 +213,7 @@ The rebalanced Lemon Haze from step 1 would sit beside it at `data/hempdustry/he
 }
 ```
 
-A pack for several versions is simplest as one pack each: the format numbers differ, and on 1.21.1 the recipe's ingredient syntax too. The strain file itself is the same on all of them.
+A pack for several versions is simplest as one pack each: the format numbers differ, and on 1.21.1 the recipe's ingredient syntax too. The strain file itself is the same on all of them. Minecraft 1.16.5 and 1.18.2 read the same strain file too, but their pack format, folders and recipes are older, and `/reload` re-reads strains there ([Datapacks](Datapacks#minecraft-1165-and-1182)).
 
 ## 4. Test it in game
 
@@ -234,8 +234,8 @@ To take the strain out again, remove the file and restart. Anything already load
 ## Going further
 
 - **A proper name.** A resource pack can add a lang line (`assets/examplepack/lang/en_us.json`: `"strain.examplepack.honeycomb": "Honeycomb Wax"`) and the strain can name that key. Players without the resource pack see the raw key, so ship it as the server's resource pack. See [Resource Packs](Resource-Packs) and [Translating](Translating).
-- **Its own spliff art.** A resource pack can draw a spliff for a strain with a `model_index` of 100 or more and add an entry for it to the spliff's item definition ([Resource Packs](Resource-Packs)). Without that entry, an index of 100 wears Beldía's spliff.
-- **A plant of its own** — seeds that grow, a crop, a wild plant — needs a mod. A datapack strain *can* name the seeds and flower of an existing plant, but then two strains share one plant's seeds and buds, and which one a harvest or a packed bowl turns out to be is not yours to choose.
+- **Its own spliff art.** A resource pack can draw a spliff for a strain with a `model_index` of 100 or more and add an entry for it to the spliff's item definition ([Resource Packs](Resource-Packs)). Without that entry, an index of 100 wears the shared tinted spliff.
+- **A plant of its own** — seeds that grow, a crop, a wild plant — needs a mod. A datapack strain *can* name the seeds and flower of an existing plant, but then two strains share one plant's seeds and buds, and a packed bowl of those buds always comes out as the mod's own strain.
 - **The rest of the balance** — each device's time, cooldown and odds, the edibles, the green-out — is data too: [Datapacks](Datapacks).
 
 **See also:** [Datapacks](Datapacks) · [Strains](Strains) · [Smoking](Smoking) · [Modpack Guide](Modpack-Guide)

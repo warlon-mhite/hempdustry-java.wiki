@@ -1,6 +1,6 @@
 [Home](Home) › Kitchen › Cannabutter
 
-Every edible in Hempdustry is made from **Cannabutter**, and cannabutter is a four-step job: an
+Every edible in Hempdustry but one is made from **Cannabutter**, and cannabutter is a four-step job: an
 oven, a rinse, a slow simmer, then the butter. This page walks through each step with its exact
 numbers, so your very first batch can be the best one there is. What you cook with the butter
 afterwards is on [Edibles](Edibles).
@@ -47,10 +47,11 @@ why each step is the way it is, and what you can trade away.
 ## Why an oven at all?
 
 Raw hemp does nothing in your stomach — the living plant makes an inactive acid, and only heat turns
-it into the stuff that works — so everything you eat has been through the oven first, and smoking
-needs no oven because burning *is* the heat. That is why no bud, leaf or flower is ever edible in
-the mod. (The Infuser solves a second, separate problem: the active part dissolves in fat, not in
-water — hence butter, and not tea.) More on the rules the mod runs on: [Design Notes](Design-Notes).
+it into the stuff that works — so everything you eat has been heated first, in the Decarboxylator
+or, as [Scorched Hemp](#scorched-hemp), in a furnace, and smoking needs no oven because burning *is*
+the heat. That is why no bud, leaf or flower is ever edible in the mod. (The Infuser solves a
+second, separate problem: the active part dissolves in fat, not in water — hence butter, and not
+tea.) More on the rules the mod runs on: [Design Notes](Design-Notes).
 
 ## 1. Decarboxylator
 
@@ -395,7 +396,12 @@ The creative inventory's search tab lists cannabutter at every tier and grade. W
 /give @s hempdustry:cannabutter[hempdustry:strength=24,hempdustry:quality="perfect"]
 ```
 
-`quality` is one of `rough`, `standard`, `clean`, `perfect`.
+`quality` is one of `rough`, `standard`, `clean`, `perfect`. On Minecraft 1.16.5 and 1.18.2 the same
+values go in the item's tag instead:
+
+```
+/give @s hempdustry:cannabutter{"hempdustry:strength":24,"hempdustry:quality":"perfect"}
+```
 
 </details>
 

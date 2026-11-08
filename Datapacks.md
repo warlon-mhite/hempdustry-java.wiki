@@ -2,7 +2,7 @@
 
 Every shape of data Hempdustry 2 reads from a datapack, field by field: strains, the smoking devices, the edibles, the green-out, the recipe types, a loot entry, a worldgen filter, two advancement triggers and the item components you can match. For datapack authors and pack makers. A step-by-step walk-through of adding a strain is on [Custom Strains](Custom-Strains); the tags are on [Tags](Tags).
 
-**On this page:** [Before you start](#before-you-start) · [Strains](#strains) · [Devices](#devices) · [Edibles](#edibles) · [Green-outs](#green-outs) · [Recipe types](#recipe-types) · [Loot tables](#loot-tables) · [World generation](#world-generation) · [Advancement triggers](#advancement-triggers) · [Data components](#data-components) · [NeoForge-only data](#neoforge-only-data) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211)
+**On this page:** [Before you start](#before-you-start) · [Strains](#strains) · [Devices](#devices) · [Edibles](#edibles) · [Green-outs](#green-outs) · [Recipe types](#recipe-types) · [Loot tables](#loot-tables) · [World generation](#world-generation) · [Advancement triggers](#advancement-triggers) · [Data components](#data-components) · [NeoForge-only data](#neoforge-only-data) · [Differences on Minecraft 26.2 and 26.3](#differences-on-minecraft-262-and-263) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211) · [Minecraft 1.16.5 and 1.18.2](#minecraft-1165-and-1182)
 
 ## Before you start
 
@@ -27,7 +27,7 @@ So the mod's own Purple Kush is `data/hempdustry/hempdustry/strain/indica.json` 
 
 | What | Re-read by `/reload`? |
 |---|---|
-| Strains, devices, edibles, green-out | **No.** They are read once, when the world opens. Restart the server, or leave a single-player world and open it again. |
+| Strains, devices, edibles, green-out | **No.** They are read once, when the world opens. Restart the server, or leave a single-player world and open it again. (Minecraft 1.16.5 and 1.18.2 re-read them: [below](#minecraft-1165-and-1182).) |
 | Worldgen (placed and configured features, biome tags for generation) | No — restart, and only chunks generated afterwards change |
 | Recipes, loot tables, advancements, item and block tags | Yes |
 
@@ -39,7 +39,7 @@ So the mod's own Purple Kush is `data/hempdustry/hempdustry/strain/indica.json` 
 
 ### Who needs the datapack
 
-Only the server. Strains, devices, edibles and green-outs are sent to every player who joins, so players install nothing extra. Everything on this page works the same on Fabric and NeoForge; [the last section](#differences-on-minecraft-1211) lists what is different on Minecraft 1.21.1.
+Only the server. Strains, devices, edibles and green-outs are sent to every player who joins, so players install nothing extra. Everything on this page works the same on Fabric and NeoForge; the last sections list what is different on [Minecraft 26.2 and 26.3](#differences-on-minecraft-262-and-263), [1.21.1](#differences-on-minecraft-1211), and [1.16.5 and 1.18.2](#minecraft-1165-and-1182).
 
 ### The server config has the last word
 
@@ -104,11 +104,11 @@ Packing into a pipe, bong or vaporizer works for **every** strain: the packing r
 
 ### model_index
 
-Only the **Spliff** has per-strain art; every pipe, bong, vaporizer and moon rock is the shared art tinted with `color`. The spliff's look is chosen by the strain's `model_index`: the mod's art sits at 1 (Purple Kush), 2 (Lemon Haze) and 7 (Beldía), and **an index picks the highest entry at or below it**. So:
+Only the **Spliff** has per-strain art; every pipe, bong, vaporizer and moon rock is the shared art tinted with `color`. The spliff's look is chosen by the strain's `model_index`: the mod's art sits at 1 (Purple Kush), 2 (Lemon Haze) and 7 (Beldía), and **every other index wears the shared tinted spliff**. So:
 
 - **`0` — use this for any strain you add.** The shared tinted spliff.
-- **1–99 are reserved for the mod.** A strain from another namespace in that range gets a warning in the log, and wears the art of whichever shipped entry is at or below its number.
-- **100 and up are for a mod or resource pack that ships art.** Without an entry of its own in `assets/hempdustry/items/spliff.json`, a strain at 100 wears Beldía's spliff. See [Resource Packs](Resource-Packs). Two strains with the same non-zero index get a warning too.
+- **1–99 are reserved for the mod.** A strain from another namespace in that range gets a warning in the log; at 1, 2 or 7 it wears that shipped strain's spliff, anywhere else the tinted one.
+- **100 and up are for a mod or resource pack that ships art.** Without an entry of its own in `assets/hempdustry/items/spliff.json`, a strain at 100 wears the tinted spliff. See [Resource Packs](Resource-Packs#per-strain-art). Two strains with the same non-zero index get a warning too.
 
 ### The shipped strains
 
@@ -184,7 +184,7 @@ Rosin's file adds `"dose_per_item": 3` and `"green_out_factor": 2.0` to the same
 ### Caveats
 
 - **Overriding a shipped strain replaces the whole file.** Copy it complete and change what you want; leave out `seeds` and `flower` and Purple Kush stops being a plant.
-- **Give each strain its own `buds` item.** Two strains may name the same item (the creative tab copes), but a device packed with it may come out as either one, and you cannot choose which.
+- **Give each strain its own `buds` item.** Two strains may name the same item (the creative tab copes), but packing it always gives the same one of them: the mod's own strain if one is, otherwise the one with the lowest id (namespace first, then path). The other never comes out of a packing grid.
 - **`seeds` puts those seeds into the loot.** Every strain's seeds share the hemp-seed roll in grass and chests at equal weight, so a strain naming another strain's seeds doubles that seed's share, and one naming `minecraft:wheat_seeds` puts wheat seeds into it.
 - **Avoid a shipped strain's path in your own namespace** (`yourpack:indica`): recipe viewers build their packing pages from the path.
 - **Removing a strain is safe for items.** A spliff, pipe or bong loaded with a strain the world no longer has keeps its other contents, or comes back empty (a spliff becomes an inert one), with a warning in the log; nothing is deleted.
@@ -700,7 +700,7 @@ Fires when a player breaks a ripe hemp plant — Purple Kush, Lemon Haze or Beld
 | `player` | entity predicate | As in any vanilla trigger. |
 | `cuts` | integer, or `{min, max}` | How many of the plant's two trimming windows it was cut in: 0, 1 or 2. |
 | `condition` | `natural`, `ambient`, `lamp`, `grow_lamp` or `stressed` | The record the plant kept of how it grew — read off the plant, so it cannot be changed at the last moment ([Indoor Growing](Indoor-Growing)). |
-| `bed` | block predicate | Tested against the block under the plant's lowest block, in the same words as vanilla's `minecraft:location`: `blocks`, `tag`, `state`, `nbt`. |
+| `bed` | block predicate | Tested against the block under the plant's lowest block, in the same words as vanilla's `minecraft:location`: `blocks` (an id, a list or a `#tag`), `state`, `nbt`. |
 
 **Example** — the shipped "Top Shelf", `data/hempdustry/advancement/top_shelf.json`: a plant trimmed twice, grown under a Grow Lamp, in a Hydro Tray:
 
@@ -784,16 +784,49 @@ The mod's own formats and numbers are the same as on 1.21.11. What differs:
 
 - **`pack.mcmeta`:** `"min_format"`/`"max_format"` **107** on 26.2, **121** on 26.3.
 - **Recipes** are written as on 1.21.11, ingredients included.
+- **Configured features on 26.3:** Minecraft 26.3 renamed vanilla's folder, so the wild plants' configured features are `data/hempdustry/worldgen/feature/<id>.json` there (`worldgen/feature/beldia.json` holds the [Beldía filter](#the-beldía-biome-filter)); placed features stay in `worldgen/placed_feature/`.
 - **Compost and fuel on 26.3:** Minecraft 26.3 made them part of each item, so the NeoForge data maps above are gone there, on both loaders. Hempdustry's numbers are entries of the `context_int_provider` registry, one per value: `data/hempdustry/context_int_provider/cooking/time_<ticks>.json` (a burn time) and `compostable/chance_<percent>.json` (a compost chance). Override one and every Hempdustry item with that value changes; vanilla's items do not.
 - **Only on 26.x:** the footbag's sulfur cube archetype (`data/hempdustry/sulfur_cube_archetype/footbag.json`) and the 4:20 time marker (`data/hempdustry/timeline/four_twenty.json`) ([Minecraft 26.x](Minecraft-26.x#for-servers-and-pack-makers)).
 
 ## Differences on Minecraft 1.21.1
 
-The mod's own formats — strains, devices, edibles, green-out, the recipe types' fields, the spoiling entry, the placement modifier, the triggers, the components — are identical on every Minecraft version, and so are the shipped numbers. What differs is vanilla's:
+The mod's own formats — strains, devices, edibles, green-out, the recipe types' fields, the spoiling entry, the placement modifier, the triggers, the components — are identical on 1.21.1, 1.21.11 and 26.x, and so are the shipped numbers. What differs is vanilla's:
 
 - **`pack.mcmeta`:** `"pack_format": 48` on 1.21.1; `"min_format"`/`"max_format"` 94 on 1.21.11 ([Custom Strains](Custom-Strains#3-the-example-datapack)).
 - **Ingredients** in every recipe, the mod's types included, are objects on 1.21.1 — `{"item": "hempdustry:kief"}`, `{"tag": "hempdustry:milk_buckets"}` — where 1.21.11 writes `"hempdustry:kief"` and `"#hempdustry:milk_buckets"`.
 - **An advancement's `background`** is a full texture path on 1.21.1 (`"hempdustry:textures/block/hempcrete_powder_block.png"`), a sprite id on 1.21.11 (`"hempdustry:block/hempcrete_powder_block"`).
 - No Hemp Shelf and no Hemp Harness on 1.21.1, so no recipes or loot for them.
+
+## Minecraft 1.16.5 and 1.18.2
+
+*Forge only.* The strain, device, edible and green-out files are the same files, in the same `hempdustry/` folders, with the same fields and the same shipped numbers. Around them, much is older:
+
+- **`pack.mcmeta`:** `"pack_format": 6` on 1.16.5, `9` on 1.18.2.
+- **Strains, devices, edibles and the green-out are re-read by `/reload`** there, and sent to every player again. A broken file does not stop the world: the log says `Could not read hempdustry:strain yourpack:whatever: …` and that one entry is left out.
+- **Vanilla's folders have their old plural names:** `recipes/`, `loot_tables/`, `advancements/`, `tags/items/`, `tags/blocks/`.
+- **Recipes are written the old way:** ingredients as objects, a result as `item` and `count`. Items carry NBT, not components, so a recipe whose result carries a load is the mod's own `hempdustry:crafting_shaped`, with the load as an `nbt` string — the shipped `recipes/spliff_indica_1.json`:
+
+```json
+{
+  "type": "hempdustry:crafting_shaped",
+  "group": "spliff",
+  "key": {
+    "B": { "item": "hempdustry:indica_buds" },
+    "P": { "item": "minecraft:paper" }
+  },
+  "pattern": [
+    "B",
+    "P"
+  ],
+  "result": {
+    "item": "hempdustry:spliff",
+    "nbt": "{\"hempdustry:smoke_contents\":{entries:[{count:1,strain:\"hempdustry:indica\"}]}}"
+  }
+}
+```
+
+- **Wild plants are placed in code**, so there are no worldgen files or worldgen biome tags to change there.
+
+Copy anything else from that version's own jar rather than from this page.
 
 **See also:** [Custom Strains](Custom-Strains) · [Tags](Tags) · [Configuration](Configuration) · [Stability Promise](Stability-Promise)

@@ -17,10 +17,12 @@ Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the 
 | **Minecraft 1.21.11** | `hempdustry-fabric-2.1.0+1.21.11.jar` — Fabric Loader 0.18.2+, Fabric API 0.139.4+1.21.11 or newer | `hempdustry-neoforge-2.1.0+1.21.11.jar` — NeoForge 21.11.45+ |
 | **Minecraft 1.21.1** | `hempdustry-fabric-2.1.0+1.21.1.jar` — Fabric Loader 0.16.5+, Fabric API 0.105.0+1.21.1 or newer | `hempdustry-neoforge-2.1.0+1.21.1.jar` — NeoForge 21.1.209+ |
 
+On **Forge**: `hempdustry-forge-2.1.0+1.18.2.jar` (Minecraft 1.18.2, Forge 40.3.12+) and `hempdustry-forge-2.1.0+1.16.5.jar` (Minecraft 1.16.5, Forge 36.2.39+), made above all to keep Hemp-Craft and GanjaCraft worlds ([Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)). This page is written for the newer builds; what differs on those two is under [Caveats](#caveats).
+
 - **One jar, on the client and on the server.** It is required on both; a player without it cannot join.
-- **Java 21, or 25 on 26.x.** On NeoForge the mod needs nothing else; on Fabric only Fabric API.
-- **The builds have the same features**, bar two blocks 1.21.1 has no place for, the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6), and the few things only 26.2 and 26.3 have ([Minecraft 26.x](Minecraft-26.x)).
-- **Ship a config with `"updateCheck": false`** in its `client` section. Otherwise each player's game asks once on start-up whether a newer Hempdustry exists and says so in chat — an update your players cannot take until you ship it. A file holding just that is enough; the mod fills in the rest (the **For a modpack** preset on the [config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder) writes it, along with anything else you want to change):
+- **Java 21, or 25 on 26.x** (17 on 1.18.2, 8 on 1.16.5). On NeoForge and Forge the mod needs nothing else; on Fabric only Fabric API.
+- **The builds have the same features**, bar two blocks 1.21.1 has no place for, the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6), the few things only 26.2 and 26.3 have ([Minecraft 26.x](Minecraft-26.x)), and what Minecraft 1.18.2 and 1.16.5 cannot hold (listed on their pages).
+- **Ship a config with `"updateCheck": false`** in its `client` section. Otherwise each player's game asks once on start-up whether a newer Hempdustry exists and says so in chat — an update your players cannot take until you ship it. A file holding just that is enough; the mod fills in the rest (the **For a modpack** preset on the [config builder](https://hempdustry.fun/#config-builder) writes it, along with anything else you want to change):
 
 ```json
 {
@@ -40,6 +42,8 @@ Optional, and the mod loads none of its viewer code unless the viewer is there.
 | Minecraft 26.2 | yes | Fabric only | — |
 | Minecraft 1.21.11 | yes | yes | — (EMI has never been released past 1.21.1) |
 | Minecraft 1.21.1 | yes | yes | yes |
+| Minecraft 1.18.2 | yes (JEI 10) | yes (REI 8, with Architectury and Cloth Config) | — |
+| Minecraft 1.16.5 | yes (JEI 7) | — | — |
 
 Each shows pages for the Decarboxylator, the Infuser, the cauldron steps (retting and washing), the Hemp Press, dry sifting and the ice-water wash, plus an **In the World** page for what has no recipe behind it (trimming a plant, rubbing charas, cutting a hash bar, the vaporizer's scorched hemp, schwag), information pages for the Grow Pot, Hydro Tray and Grow Lamp, and every packing combination in the ordinary crafting tab.
 
@@ -176,7 +180,7 @@ The numbers are the same on both loaders and every version. The hemp wood set �
 
 **Compost:** Hemp Brick 5% · the seeds of every strain, Hemp Fiber, Hempcrete, Hemp Leaf, Scorched Hemp 30% · Hemp Canvas, Hemp Stem, Retted Hemp Stem, the buds of every strain, Schwag, Decarboxylated Hemp, Washed Decarboxylated Hemp, the four outfit pieces, Block of Hemp Leaves 50% · Wild Purple Kush, Wild Lemon Haze 65% · Hemp Bale, Block of Hempcrete Powder 85%.
 
-**Fuel** (ticks; 200 smelts one item): Hemp Stem and Retted Hemp Stem 50 · Hemp Wool 100 · Hempcrete 200 · the outfit, head to foot, 250 · 400 · 350 · 200 · Hemp Bale 450 · Block of Hempcrete Powder 1800.
+**Fuel** (ticks; 200 smelts one item): Hemp Stem, Retted Hemp Stem and Hempcrete 50 · Hemp Wool 100 · the outfit, head to foot, 250 · 400 · 350 · 200 · Hemp Bale 450. The Block of Hempcrete Powder is no fuel, like vanilla's concrete powder.
 
 </details>
 
@@ -194,7 +198,8 @@ The numbers are the same on both loaders and every version. The hemp wood set �
 - **Fabric on Minecraft 1.21.1:** the oldest supported Fabric API there (0.105.0) has no `#c:sands`. Beldía then grows on sand and red sand, which its own tag names directly, and on modded sand only once something defines the tag. NeoForge, and Fabric on 1.21.11, have it.
 - **Milk cannot go into the Infuser by pipe** — use a dispenser, as above. The Sifting Box takes no automation at all.
 - **JEI on a 1.21.11 dedicated server** needs to be on the server as well (see [Recipe viewers](#recipe-viewers)).
-- **The tab's language:** German and Russian may show some of 2.1's new text in English.
+- **The tab's language:** Russian may show some of 2.1's new text in English.
+- **On the Forge builds for 1.18.2 and 1.16.5** the data folders keep those versions' older names (`recipes/`, `loot_tables/`, `advancements/`, `tags/items/`, `tags/blocks/`); wild hemp is placed in code, by biome, so no biome tag or biome modifier changes where it grows; compost and fuel are set in code; and a few tags differ ([Tags](Tags#on-the-forge-builds-for-minecraft-1182-and-1165)).
 
 ## Stability
 

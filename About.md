@@ -21,7 +21,7 @@ Hempdustry 2 is by **Warlon Mhite**, who has played Minecraft since Beta 1.7.4 a
 
 **Hemp-Craft.** In the meantime **NotTyzo** rewrote GanjaCraft properly in Java for the Reforged Network server: starting on 1.16 and soon bringing it up to newer versions like 1.18, with Warlon's permission, and even working with Warlon on some details. Around then the mod was banned from CurseForge for having "ganja" in its name, so it was renamed **Hempdustry**, and shortly after became **Hemp-Craft**, which is still maintained for various loaders.
 
-**Hempdustry 2.** In 2025 Warlon started a from-scratch rewrite for Fabric on 1.21, mostly to relearn real Java modding, and after another long gap decided to finish it properly. That rewrite is Hempdustry 2: the name is a small nod to the version that came after GanjaCraft and didn't make it. It now runs on Fabric and NeoForge, on Minecraft 1.21.11 and 1.21.1.
+**Hempdustry 2.** In 2025 Warlon started a from-scratch rewrite for Fabric on 1.21, mostly to relearn real Java modding, and after another long gap decided to finish it properly. That rewrite is Hempdustry 2: the name is a small nod to the version that came after GanjaCraft and didn't make it. It now runs on Fabric and NeoForge, on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, and on Forge for Minecraft 1.18.2 and 1.16.5, where it opens Hemp-Craft and GanjaCraft worlds.
 
 Hemp-Craft and Hempdustry 2 share some mechanics and textures, but they are completely different projects now. NotTyzo worked hard to reimplement the original ideas without MCreator, and had Warlon's authorisation to use the textures and the original CurseForge page and branding; Hemp-Craft is not published under a free software licence. Hempdustry 2 changed a lot along the way, reworking some mechanics and adding new ones to make the mod more complete and closer to real-world use and science. It is still a Minecraft mod, though, so it's nowhere near realistic.
 
@@ -61,7 +61,7 @@ You may say your pack, video or server includes Hempdustry; that is ordinary des
 
 | | |
 |---|---|
-| Website | https://warlon-mhite.github.io/hempdustry-github-page/ |
+| Website | https://hempdustry.fun/ |
 | Discord | https://discord.gg/2UBEb8PzD3 |
 | Source | https://github.com/warlon-mhite/hempdustry-fabric |
 | Changelog | https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md |

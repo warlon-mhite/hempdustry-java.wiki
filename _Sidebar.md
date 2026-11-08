@@ -41,7 +41,7 @@
 **Servers & modpacks**
 * [Server Guide](Server-Guide)
 * [Configuration](Configuration)
-* [Config builder ↗](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder)
+* [Config builder ↗](https://hempdustry.fun/#config-builder)
 * [Commands](Commands)
 * [Modpack Guide](Modpack-Guide)
 * [Tags](Tags)

@@ -52,7 +52,7 @@ More on: [Smoking Gear](Smoking-Gear) · [Smoking](Smoking)
 | <img src="images/icons/spliff.png" width="32" height="32" alt=""> | **Spliff** | `hempdustry:spliff` | what it holds (strain, buds, hash) is data on the item |
 | <img src="images/icons/wooden_pipe.png" width="32" height="32" alt=""> | **Wooden Pipe** | `hempdustry:wooden_pipe` |  |
 | <img src="images/icons/bong.png" width="32" height="32" alt=""> | **Bong** | `hempdustry:bong` |  |
-| <img src="images/icons/tinted_bong.png" width="32" height="32" alt=""> | **Tinted Bong** | `hempdustry:tinted_bong` | **new in 2.1** |
+| <img src="images/icons/tinted_bong.png" width="32" height="32" alt=""> | **Tinted Bong** | `hempdustry:tinted_bong` | **new in 2.1**; not on Minecraft 1.16.5 |
 | <img src="images/icons/white_bong.png" width="32" height="32" alt=""> | **White Bong** | `hempdustry:white_bong` | **new in 2.1** |
 | <img src="images/icons/light_gray_bong.png" width="32" height="32" alt=""> | **Light Gray Bong** | `hempdustry:light_gray_bong` | **new in 2.1** |
 | <img src="images/icons/gray_bong.png" width="32" height="32" alt=""> | **Gray Bong** | `hempdustry:gray_bong` | **new in 2.1** |
@@ -161,10 +161,10 @@ More on: [Building Blocks](Building-Blocks)
 | <img src="images/icons/hemp_planks_button.png" width="32" height="32" alt=""> | **Hemp Button** | `hempdustry:hemp_planks_button` |  |
 | <img src="images/icons/hemp_planks_pressure_plate.png" width="32" height="32" alt=""> | **Hemp Pressure Plate** | `hempdustry:hemp_planks_pressure_plate` |  |
 | <img src="images/icons/hemp_planks_sign.png" width="32" height="32" alt=""> | **Hemp Sign** | `hempdustry:hemp_planks_sign` |  |
-| <img src="images/icons/hemp_planks_hanging_sign.png" width="32" height="32" alt=""> | **Hemp Hanging Sign** | `hempdustry:hemp_planks_hanging_sign` |  |
-| <img src="images/icons/hemp_planks_shelf.png" width="32" height="32" alt=""> | **Hemp Shelf** | `hempdustry:hemp_planks_shelf` | **new in 2.1**; Minecraft 1.21.11 only |
+| <img src="images/icons/hemp_planks_hanging_sign.png" width="32" height="32" alt=""> | **Hemp Hanging Sign** | `hempdustry:hemp_planks_hanging_sign` | not on Minecraft 1.18.2 or 1.16.5 |
+| <img src="images/icons/hemp_planks_shelf.png" width="32" height="32" alt=""> | **Hemp Shelf** | `hempdustry:hemp_planks_shelf` | **new in 2.1**; Minecraft 1.21.11 and 26.x only |
 | <img src="images/icons/hemp_boat.png" width="32" height="32" alt=""> | **Hemp Boat** | `hempdustry:hemp_boat` |  |
-| <img src="images/icons/hemp_chest_boat.png" width="32" height="32" alt=""> | **Hemp Boat with Chest** | `hempdustry:hemp_chest_boat` |  |
+| <img src="images/icons/hemp_chest_boat.png" width="32" height="32" alt=""> | **Hemp Boat with Chest** | `hempdustry:hemp_chest_boat` | not on Minecraft 1.18.2 or 1.16.5 |
 | <img src="images/icons/hemp_parquet.png" width="32" height="32" alt=""> | **Hemp Parquet** | `hempdustry:hemp_parquet` | **new in 2.1** |
 | <img src="images/icons/hemp_parquet_stairs.png" width="32" height="32" alt=""> | **Hemp Parquet Stairs** | `hempdustry:hemp_parquet_stairs` | **new in 2.1** |
 | <img src="images/icons/hemp_parquet_slab.png" width="32" height="32" alt=""> | **Hemp Parquet Slab** | `hempdustry:hemp_parquet_slab` | **new in 2.1** |
@@ -182,7 +182,7 @@ More on: [Furniture and Decoration](Furniture-and-Decoration)
 | | Item | ID | Notes |
 |---|---|---|---|
 | <img src="images/icons/hemp_bed.png" width="32" height="32" alt=""> | **Hemp Bed** | `hempdustry:hemp_bed` | **new in 2.1** |
-| <img src="images/icons/hemp_harness.png" width="32" height="32" alt=""> | **Hemp Harness** | `hempdustry:hemp_harness` | **new in 2.1**; Minecraft 1.21.11 only |
+| <img src="images/icons/hemp_harness.png" width="32" height="32" alt=""> | **Hemp Harness** | `hempdustry:hemp_harness` | **new in 2.1**; Minecraft 1.21.11 and 26.x only |
 | <img src="images/icons/music_disc_moonlight.png" width="32" height="32" alt=""> | **Music Disc (Moonlight)** | `hempdustry:music_disc_moonlight` | Nefuß — *Moonlight* |
 | <img src="images/icons/music_disc_robadob.png" width="32" height="32" alt=""> | **Music Disc (Robadob)** | `hempdustry:music_disc_robadob` | Nefuß — *Robadob* |
 
@@ -196,6 +196,7 @@ More on: [Hemp Outfit](Hemp-Outfit)
 | <img src="images/icons/hemp_shirt.png" width="32" height="32" alt=""> | **Hemp Shirt** | `hempdustry:hemp_shirt` |  |
 | <img src="images/icons/hemp_harem_pants.png" width="32" height="32" alt=""> | **Hemp Harem Pants** | `hempdustry:hemp_harem_pants` |  |
 | <img src="images/icons/flip_flops.png" width="32" height="32" alt=""> | **Flip Flops** | `hempdustry:flip_flops` |  |
+
 ## Blocks with no item
 
 A few blocks exist only in the world. You never hold them, but you will meet their IDs in commands,

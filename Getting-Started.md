@@ -89,7 +89,7 @@ That is the first hour: you can grow it, trim it and smoke it. The rest of the m
 
 ### Don't want the drugs?
 
-> **Hemp without the high.** In `config/hempdustry.json`, in the `effects` section, set both `"enabled": false` and `"greenOut": false`, then run `/hempdustry reload` or restart. Smoking and edibles then give nobody any effects (edibles still fill you up), and the farming, the building, the cloth and the hemp-seed food all stay. Set `greenOut` as well because `enabled` on its own removes the effects but not the green-out roll: a three-bud hit could still roll a green-out, which ends other effects, empties your saturation and locks you out of smoking for a minute. On a server, the server's file decides. See [Configuration](Configuration).
+> **Hemp without the high.** In `config/hempdustry.json`, in the `effects` section, set `"enabled": false`, then run `/hempdustry reload` or restart. Smoking and edibles then give nobody any effects (edibles still fill you up), no hit can green anyone out, and the farming, the building, the cloth and the hemp-seed food all stay. On a server, the server's file decides. See [Configuration](Configuration).
 
 *Hempdustry is a comedy (but serious) mod about a plant: the game mirrors real processes, and nothing in it or in this wiki is advice for real life.*
 
@@ -105,7 +105,7 @@ What your first few harvests pay for.
 |---|---|---|
 | <img src="images/icons/wooden_pipe.png" width="32" height="32" alt=""> **Wooden Pipe** | a plank over three sticks; pack it in the grid with up to two buds, one per slot, for two hits | [Smoking Gear](Smoking-Gear) |
 | **The cloth chain** | Hemp Stem → <img src="images/icons/hemp_fiber.png" width="32" height="32" alt=""> **Hemp Fiber** (four per stem, six if you ret the stem in a water cauldron first) → <img src="images/icons/hemp_canvas.png" width="32" height="32" alt=""> **Hemp Canvas** (four fibre) → <img src="images/icons/hemp_wool.png" width="32" height="32" alt=""> **Hemp Wool** (four canvas make two) → **Hemp Carpet** | [Hemp Materials](Hemp-Materials) |
-| **Canvas instead of leather** | canvas makes books, item frames and (on 1.21.11) bundles; hemp wool makes paintings and a <img src="images/icons/hemp_bed.png" width="32" height="32" alt=""> **Hemp Bed**. No cow, no sheep | [Hemp Materials](Hemp-Materials) · [Furniture and Decoration](Furniture-and-Decoration) |
+| **Canvas instead of leather** | canvas makes books, item frames and (on 1.21.11 and 26.x) bundles; hemp wool makes paintings and a <img src="images/icons/hemp_bed.png" width="32" height="32" alt=""> **Hemp Bed**. No cow, no sheep | [Hemp Materials](Hemp-Materials) · [Furniture and Decoration](Furniture-and-Decoration) |
 | **Hemp food** | smelt seeds into <img src="images/icons/toasted_hemp_seeds.png" width="32" height="32" alt=""> **Toasted Hemp Seeds**. Nothing psychoactive, just food | [Hemp Food](Hemp-Food) |
 
 ### Mid game

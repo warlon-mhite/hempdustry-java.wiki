@@ -2,7 +2,7 @@
 
 ![A hash bench: a Sifting Box, a hot Hemp Press and a table of hash](images/screens/hash-bench.webp)
 
-The resin, taken off the plant three ways — sifted dry, washed in ice water, or rubbed off a living plant with shears — and then pressed into hashish, filtered hashish and rosin. This page walks the whole bench from the first box of kief to a moon rock, with the exact numbers, and tells automation fans what can and cannot be piped. Everything here is new in 2.1, and works the same on Fabric and NeoForge, on Minecraft 1.21.11 and 1.21.1.
+The resin, taken off the plant three ways — sifted dry, washed in ice water, or rubbed off a living plant with shears — and then pressed into hashish, filtered hashish and rosin. This page walks the whole bench from the first box of kief to a moon rock, with the exact numbers, and tells automation fans what can and cannot be piped. Everything here is new in 2.1, and works the same on Fabric and NeoForge, on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1.
 
 > **Note:** hash is for smoking and only for smoking. Nothing in the hash family goes into the Decarboxylator, the Infuser or a furnace, and none of it makes cannabutter. For edibles, see [Cannabutter](Cannabutter).
 
@@ -306,7 +306,7 @@ The **Filtered Hashish Bar** is the same as the brown bar in every way: nine pie
 
 **Charas** is resin rubbed off a living plant. Take shears to a **ripe** plant — its last two growth stages — and you snip one hemp leaf, always, with a **1 in 4** chance of a pinch of charas. It works **once per plant**; the plant keeps growing and harvests as usual, one leaf lighter, and shears on it again say *Already rubbed*. A sticky, honey-like sound means you got some. See [Growing Hemp](Growing-Hemp) for the trim windows.
 
-- Plants grown under any lamp, and plants that were stressed, give it half as often: **1 in 8**. Charas is a field craft ([Indoor Growing](Indoor-Growing)).
+- Plants grown under any light the plant counts — a Grow Lamp, a redstone lamp, even glowstone — and plants that were stressed, give it half as often: **1 in 8**. Charas is a field craft ([Indoor Growing](Indoor-Growing)).
 - It needs no block at all, so it is the hash you can have on day one. And because it is a right-click on one particular plant, no machine will ever do it for you.
 - Smoked, it gives **Slow Falling** with the hash body.
 - Charas is never pressed, so it has no bar. Nine of it roll into a **Charas Ball** instead, and a ball pulls apart into nine charas again in the grid.
@@ -346,7 +346,7 @@ A bud dipped in rosin and rolled in a coat. Any arrangement of:
 
 → **Moon Rock**, named after its bud — "Purple Kush Moon Rock" — with the coat on a line underneath.
 
-**What it does.** A moon rock packs a bong with a full bowl of its bud's strain, three buds' worth, with a pinch of the coat on top. The coat brings its own effect and the hash body, and it lifts the bud's helpful effects **one level past the usual cap**, to level III — the only way a bong gets there. The bud decides everything else, the chance of greening out included, so **a blonde coat is no gentler than a brown one**, and a moon rock sits at the top of the green-out odds. [Smoking](Smoking) has how the levels and the green-out work.
+**What it does.** A moon rock packs a bong with a full bowl of its bud's strain, three buds' worth, with a pinch of the coat on top. The coat brings its own effect and the hash body, and it lifts the bud's helpful effects **one level past the usual cap**, to level III — the only way a bong gets there. The bud decides everything else, the chance of greening out included, so **a blonde coat is no gentler than a brown one**, and a moon rock sits at the top of the green-out odds. Its third bud buys the level, not time: a moon rock lasts a bong's plain 50 seconds, where a bong of three loose buds lasts 75. Beldía's Invisibility has no level to raise, so a Beldía moon rock is a shorter Beldía bowl with the coat's effects on top. [Smoking](Smoking) has how the levels and the green-out work.
 
 - **Bong only**, one moon rock to a bowl, and not together with loose buds.
 - There is no moon-rock spliff, and schwag doesn't make one.
@@ -382,7 +382,7 @@ What one piece of each gives, before the device and the dose have their say:
 
 Where each one goes:
 
-| | Spliff | Wooden Pipe (bowl of 2) | Bong (bowl of 3) | Redstone Vaporizer (bowl of 1) |
+| | Spliff | Wooden Pipe (takes 2) | Bong (takes 3) | Redstone Vaporizer (takes 1) |
 |---|---|---|---|---|
 | Hashish, Filtered Hashish, Charas | a pinch, with 1 or 2 buds | 1 or 2 pieces | 1 to 3 pieces | 1 piece |
 | Rosin | no | no | **1 piece** | no |
@@ -422,7 +422,7 @@ Real-world "wax", "shatter" and "budder" are mostly made with butane, and solven
   { "type": "hempdustry:pressing", "ingredient": "hempdustry:kief", "result": { "count": 1, "id": "hempdustry:hashish" } }
   ```
 
-  On 1.21.1 the ingredient is `{ "item": "hempdustry:kief" }`. The result's count may be more than one (stems give 8).
+  26.2 and 26.3 write it the same way (a count of 1 may be left out). On 1.21.1 the ingredient is `{ "item": "hempdustry:kief" }`. The result's count may be more than one (stems give 8).
 - **`#hempdustry:siftable/flower`, `/resinous`, `/trim` and `/kief`** decide what the Sifting Box takes. The rates belong to the tags, not the items, and are fixed: one level, two levels, 15% and 25%. Add an item to a tag and it sifts at that tag's rate.
 - **`#hempdustry:heat_sources`** (block tag) is what heats the press and the Infuser. A block with a `lit` state counts only while lit.
 - **`#hempdustry:hash_cutters`** is what cuts a bar: `#minecraft:swords` and `#c:tools/knife`, both optional entries.

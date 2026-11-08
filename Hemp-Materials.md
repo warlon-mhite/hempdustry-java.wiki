@@ -86,7 +86,7 @@ Hemp fibre also turns up in shipwreck supply chests and, now and then, on a fish
 | Item Frame | 8 Sticks around Leather | 8 Sticks around **Hemp Canvas** (glow item frames follow as usual) |
 | Bundle | String over Leather | String over **Hemp Canvas** *(new in 2.1)* |
 
-> **Minecraft 1.21.11 only:** the canvas bundle. On 1.21.1 the bundle is still behind a vanilla experiment, so there is no recipe for it.
+> **Minecraft 1.21.11 and 26.x only:** the canvas bundle. On 1.21.1 the bundle is still behind a vanilla experiment, so there is no recipe for it.
 
 With fibre making the paper, a book can be hemp all the way through — so can the bookshelves for an enchanting table, without a cow.
 
@@ -100,7 +100,7 @@ Canvas does **not** replace leather in leather armour (hemp has its own outfit),
 |---|---|---|
 | Painting | 8 Sticks around any wool | 8 Sticks around **Hemp Wool** |
 | Bed | 3 White Wool over 3 planks | 3 **Hemp Wool** over 3 planks makes the **Hemp Bed** *(new in 2.1)* — dye it for any vanilla bed |
-| Harness | 3 Leather, 2 Glass and a wool | **Hemp Harness** *(new in 2.1, Minecraft 1.21.11 only)* |
+| Harness | 3 Leather, 2 Glass and a wool | **Hemp Harness** *(new in 2.1, Minecraft 1.21.11 and 26.x only)* |
 | Carpet | 2 wool side by side → 3 | 2 **Hemp Wool** → 3 **Hemp Carpet** |
 
 The bed and the harness are on [Furniture and Decoration](Furniture-and-Decoration).
@@ -195,9 +195,9 @@ Fuel and compost, for everything on this page:
 | Hemp Carpet | — | ⅓ item |
 | Hemp Bale | 85% | 2¼ items |
 | Block of Hemp Leaves | 50% | — |
-| Hempcrete | 30% | 1 item |
+| Hempcrete | 30% | ¼ item |
 | Hemp Brick | 5% | — |
-| Block of Hempcrete Powder | 85% | 9 items |
+| Block of Hempcrete Powder | 85% | — |
 
 *(One item = 10 seconds of furnace time. A dash means it does not go in.)*
 

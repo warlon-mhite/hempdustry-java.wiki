@@ -13,7 +13,7 @@ Re-reads `config/hempdustry.json` without a restart.
 | **Permission** | level 2 — operators, command blocks, functions and the server console. The same bar vanilla puts on `/reload` and `/gamerule`. Players below it do not see `/hempdustry` at all, not even in tab completion |
 | **Success** | *Hempdustry config reloaded.* — shown to whoever ran it, sent to the other operators online and written to the server log, the way vanilla announces a `/gamerule` change |
 | **Failure** | *Could not read config/hempdustry.json, so nothing changed — the server log says why.* The file is left exactly as it is, and the settings already running stay |
-| **Loaders** | the same on Fabric and NeoForge, Minecraft 26.3, 26.2, 1.21.11 and 1.21.1 |
+| **Loaders** | the same on Fabric and NeoForge, Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, and on Forge, Minecraft 1.18.2 and 1.16.5 |
 
 ```
 /hempdustry reload
@@ -86,6 +86,8 @@ Strain ids are `hempdustry:indica`, `hempdustry:sativa`, `hempdustry:beldia`, an
 /give @s hempdustry:cannabutter[hempdustry:strength=24,hempdustry:quality="perfect"]
 ```
 
+> **Minecraft 1.18.2 and 1.16.5** have no item components. The same values are kept in the item's NBT, each under its component's id and in the same shape, so `/give` takes them in braces, with the ids quoted: `/give @s hempdustry:bong{"hempdustry:smoke_contents":{entries:[{strain:"hempdustry:indica",count:3}]},"hempdustry:charges":4}`.
+
 > **Tip:** keep loads to what a device can really hold — a pipe takes 2 buds, a bong 3, the vaporizer 1, a spliff 3 — and charges to its bowl's hits: pipe 2, bong 4, vaporizer 2. The mod never makes anything bigger, so nothing is balanced for it. The numbers are the shipped device data; a datapack can change them ([Datapacks](Datapacks)).
 
 ## The time marker
@@ -103,7 +105,7 @@ It puts the Overworld at 4:20 in the afternoon (tick 10333). It tab-completes, n
 | Command | Use with Hempdustry |
 |---|---|
 | `/reload` | re-reads recipes, tags, loot tables and advancements, and puts the mod's loot additions back in with the current config. **Not** strains or the device, edible and green-out data: those need a restart |
-| `/locate biome #hempdustry:indica_flower_gen` | the nearest biome where wild Purple Kush grows. There is no structure to `/locate`; a biome tag is the closest you can get. The others: `#hempdustry:indica_flower_gen_cave` (Purple Kush in lush caves), `#hempdustry:sativa_flower_gen`, `#hempdustry:sativa_flower_gen_sparse` and `#hempdustry:sativa_flower_gen_rare` (Lemon Haze, from common to rare), `#hempdustry:beldia_gen` (Beldía) |
+| `/locate biome #hempdustry:indica_flower_gen` | the nearest biome where wild Purple Kush grows. There is no structure to `/locate`; a biome tag is the closest you can get. The others: `#hempdustry:indica_flower_gen_cave` (Purple Kush in lush caves), `#hempdustry:sativa_flower_gen`, `#hempdustry:sativa_flower_gen_sparse` and `#hempdustry:sativa_flower_gen_rare` (Lemon Haze, from common to rare), `#hempdustry:beldia_gen` (Beldía). On 1.18.2 and 1.16.5 these tags do not exist (the wild plants are placed by biome in code there) and the command is `/locatebiome` with a single biome |
 | `/loot give @s loot minecraft:chests/desert_pyramid` | rolls a chest's loot table into your inventory — a quick way to check what the mod adds, and that `loot.enabled` or `loot.chanceMultiplier` did what you meant. Any vanilla table works: `chests/shipwreck_supply`, `chests/simple_dungeon`, `chests/village/village_plains_house`… |
 | `/advancement revoke @s from hempdustry:hempdustry` | resets the whole Hempdustry tab for a player. Its root is `hempdustry:hempdustry` (*High Hopes*); `grant` instead of `revoke` gives the whole tab, hidden advancements included. Single ones are `only hempdustry:<id>` — see [Advancements](Advancements) |
 | `/datapack list enabled` | checks that a datapack with your own strain or balance files is switched on |

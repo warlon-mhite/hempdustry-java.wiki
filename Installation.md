@@ -19,9 +19,9 @@ A file name reads `hempdustry-<loader>-<mod version>+<Minecraft version>.jar`.
 
 > **Minecraft 1.18.2, on Forge:** `hempdustry-forge-2.1.0+1.18.2.jar`. It is made so a Hemp-Craft or GanjaCraft world can be kept: it opens one and converts it. It runs on Java 17 and goes without the few things Minecraft 1.18.2 cannot hold. Everything about it: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft).
 
-> **Minecraft 1.16.5, on Forge:** `hempdustry-forge-2.1.0+1.16.5.jar`. It is the one Forge build, made so a GanjaCraft world can be kept: it opens one and converts it. It runs on Java 8 and goes without the few things Minecraft 1.16.5 cannot hold. Everything about it: [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft).
+> **Minecraft 1.16.5, on Forge:** `hempdustry-forge-2.1.0+1.16.5.jar`. It is made so a GanjaCraft world can be kept: it opens one and converts it. It runs on Java 8 and goes without the few things Minecraft 1.16.5 cannot hold. Everything about it: [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft).
 
-Each jar loads only on its own Minecraft version: the 1.21.11 file will not start on 1.21.10 or 1.21.12, nor the 26.2 file on 26.3, and there is no build for 26.1, for 1.21.2 to 1.21.10, for 1.17 to 1.20, for 1.16.4 or older, for Forge on any version but 1.16.5, or for Bedrock. If you are on one of those, see the [FAQ](FAQ#is-there-a-version-for-bedrock-forge-or-an-older-minecraft).
+Each jar loads only on its own Minecraft version: the 1.21.11 file will not start on 1.21.10 or 1.21.12, nor the 26.2 file on 26.3, and there is no build for 26.1, for 1.21.2 to 1.21.10, for 1.17 to 1.18.1, for 1.19 to 1.20, for 1.16.4 or older, for Forge on any version but 1.18.2 and 1.16.5, or for Bedrock. If you are on one of those, see the [FAQ](FAQ#is-there-a-version-for-bedrock-forge-or-an-older-minecraft).
 
 > **Minecraft 26.2 and 26.3.** The 26.x builds run on Java 25 and have a few things the older versions cannot: a footbag, jelly legs, powdery mildew and more. Both have all of them. [What is different there](Minecraft-26.x).
 
@@ -53,7 +53,7 @@ The same files are posted everywhere:
 - [NexusMods](https://www.nexusmods.com/minecraft/mods/218)
 - Modrinth: [the listing](https://modrinth.com/mod/hempdustry) is still in review, so it is coming but not there yet.
 
-The [website](https://warlon-mhite.github.io/hempdustry-github-page/) and the [source code](https://github.com/warlon-mhite/hempdustry-fabric) are public too.
+The [website](https://hempdustry.fun/) and the [source code](https://github.com/warlon-mhite/hempdustry-fabric) are public too.
 
 ## Installing
 
@@ -78,7 +78,7 @@ On **Minecraft 1.18.2** the viewers are JEI 10 and REI 8 (REI needs Architectury
 
 With a viewer you get more than the crafting recipes. Hempdustry adds pages for its machines (the Decarboxylator, the Infuser, the Hemp Press and the Sifting Box), for packing a pipe or a bong, for the cauldron steps, and an **In the World** page for the things that have no recipe at all: trimming a plant, rubbing it for charas, cutting a hash bar, and so on. The Grow Pot, Hydro Tray, Grow Lamp and every bong get an information page. None of this is in the vanilla recipe book.
 
-> **On a dedicated server (Minecraft 1.21.11 and 26.x):** since Minecraft 1.21.2 a server no longer sends players its recipes, so JEI shows Hempdustry's crafting recipes only if JEI is installed **on the server too**. The machine and packing pages show either way. On Minecraft 1.21.1 the server still sends its recipes, so this does not come up.
+> **On a dedicated server (Minecraft 1.21.11 and 26.x):** since Minecraft 1.21.2 a server no longer sends players its recipes, so JEI shows Hempdustry's crafting recipes only if JEI is installed **on the server too**. The machine and packing pages show either way. On Minecraft 1.21.1 and older the server still sends its recipes, so this does not come up.
 
 ## The update notice
 
@@ -111,7 +111,7 @@ It takes effect the next time you start the game. Modpacks usually want this off
 
 2.1 is mostly new things: hash and the extraction bench, the Redstone Vaporizer, Beldía, indoor growing, bongs in every colour of glass, schwag, the Hemp Bed and more, and eighteen new advancements. A few things you already know now behave differently. **Three hemp wool over three planks makes a Hemp Bed, not a white bed** (dye it white for the white bed). **A bong hit is drawn**: hold right-click instead of clicking. Level III effects are back, but only when a bud is smoked with a concentrate. Creepers now and then wander into a grown hemp field under open sky. A flowering plant on bone-dry farmland can stress, and now and then a ripe plant gives one of its buds as schwag. The **Hemp Harem Pants** are undyed hemp now (dye them with green and light grey dye together for the old olive), the **Hemp Beanie** and **Flip Flops** no longer take armour trims (a trim already on one stays on the item but is not drawn), and the outfit lasts as long as leather armour. When an edible kicks in depends more on how good the butter was, and Purple Kush is a brighter violet. Everything is in the [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md).
 
-> **Known issues in 2.1.0:** German and Russian show some of 2.1's new text in English for now. A hash spliff's name reads one level low: a spliff of two buds and a pinch of hash says II and gives III.
+> **Known issues in 2.1.0:** Russian shows some of 2.1's new text in English for now. A hash spliff's name reads one level low: a spliff of two buds and a pinch of hash says II and gives III. A Redstone Vaporizer on a full inventory loses the Scorched Hemp its bowl leaves, and on Minecraft 1.21.1 a standing bong shows only its outline ([FAQ](FAQ#is-anything-known-to-be-wrong-in-210)).
 
 ## Moving a world to a newer Minecraft
 

@@ -74,7 +74,7 @@ Because the crafting grid takes one item from each occupied slot, so a stack of 
 
 ### I can't see the recipes in JEI on a server
 
-On Minecraft 1.21.11 and 26.x, a server no longer sends players its recipes (that changed in Minecraft 1.21.2), so JEI shows Hempdustry's crafting recipes only if **JEI is installed on the server too**. The machine and packing pages show either way. On Minecraft 1.21.1 the server still sends them. More: [Installation](Installation#recipe-viewers).
+On Minecraft 1.21.11 and 26.x, a server no longer sends players its recipes (that changed in Minecraft 1.21.2), so JEI shows Hempdustry's crafting recipes only if **JEI is installed on the server too**. The machine and packing pages show either way. On Minecraft 1.21.1 and older the server still sends them. More: [Installation](Installation#recipe-viewers).
 
 ### The bong won't stand on the table
 
@@ -95,7 +95,7 @@ Wall and light a big field, or grow under glass. A server owner can turn it off 
 
 ### Is anything known to be wrong in 2.1.0?
 
-Two things. **A hash spliff's name reads one level low**: two buds and a pinch of hash say II and give III. And **German and Russian are not finished**: some of 2.1's new text shows in English there for now ([Translating](Translating)).
+Four things. **A hash spliff's name reads one level low**: two buds and a pinch of hash say II and give III. **Russian is not finished**: most of 2.1's new text shows in English there for now ([Translating](Translating)). **A Redstone Vaporizer on a full inventory** loses the Scorched Hemp its bowl leaves, instead of dropping it at your feet: keep a slot free. And **on Minecraft 1.21.1 a standing bong is invisible** but for its outline; it is still there and drops as it went down ([Smoking Gear](Smoking-Gear#bong)).
 
 ## Servers
 
@@ -105,7 +105,7 @@ On the **server and on every player's game**: the same jar on both, there is no 
 
 ### How do I turn the effects off?
 
-In the server's `config/hempdustry.json`, in the `effects` section, set **both** `"enabled": false` and `"greenOut": false`, then run `/hempdustry reload`. `enabled` alone removes every effect but not the green-out roll, so a three-bud hit could still end other effects, empty a player's saturation and lock them out of smoking for a minute. Farming, building and food are untouched either way. Finer switches (nausea, the munchies, debuffs, the level caps) are on [Configuration](Configuration). The **Hemp only** preset on the website's [config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder) writes this file for you.
+In the server's `config/hempdustry.json`, in the `effects` section, set `"enabled": false`, then run `/hempdustry reload`. That one switch removes every effect and the green-outs with them: no hit can end other effects, empty a player's saturation or lock them out of smoking. Farming, building and food are untouched. Finer switches (nausea, the munchies, debuffs, the level caps) are on [Configuration](Configuration). The **Hemp only** preset on the website's [config builder](https://hempdustry.fun/#config-builder) writes this file for you.
 
 ### Do I need `/reload`, `/hempdustry reload` or a restart?
 
@@ -157,15 +157,15 @@ A GanjaCraft world from Minecraft 1.16.5 can be kept: Hempdustry 2's 1.16.5 buil
 
 ### Is there a version for Bedrock, Forge or an older Minecraft?
 
-Hempdustry 2 is for **Minecraft Java Edition 26.3, 26.2, 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**, and for **Minecraft 1.18.2 and 1.16.5** on **Forge**. Those two builds are there so a Hemp-Craft or GanjaCraft world can be kept: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft). There is nothing for Bedrock or Pocket Edition, for Forge on any other version (NeoForge is a different loader), or for Minecraft 26.1, 1.21.2 to 1.21.10, 1.17, 1.18.1, 1.19, 1.20, and anything older than 1.16.5. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life: they are GanjaCraft, a different mod from this one. The 26.2 and 26.3 builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
+Hempdustry 2 is for **Minecraft Java Edition 26.3, 26.2, 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**, and for **Minecraft 1.18.2 and 1.16.5** on **Forge**. Those two builds are there so a Hemp-Craft or GanjaCraft world can be kept: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft). There is nothing for Bedrock or Pocket Edition, for Forge on any other version (NeoForge is a different loader), or for Minecraft 26.1, 1.21.2 to 1.21.10, 1.17, 1.18.1, 1.19, 1.20, and anything older than 1.16.5. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life: they are GanjaCraft and Hemp-Craft, different mods from this one. The 26.2 and 26.3 builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
 
 ### Is EMI supported?
 
-On Minecraft 1.21.1, yes, on both loaders. On 1.21.11, 26.2 and 26.3, no: EMI has never been released past 1.21.1. JEI works on every version; REI too, except on NeoForge 26.2 ([Installation](Installation#recipe-viewers)).
+On Minecraft 1.21.1, yes, on both loaders. On 1.21.11, 26.2 and 26.3, no: EMI has never been released past 1.21.1. Nor on the Forge builds for 1.18.2 and 1.16.5. JEI works on every version; REI too, except on NeoForge 26.2 and on 1.16.5 ([Installation](Installation#recipe-viewers)).
 
 ## Reporting a bug
 
-[Open an issue on GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues) or ask on [Discord](https://discord.gg/2UBEb8PzD3). The three things that help most: your **Minecraft version**, your **loader and its version** (Fabric Loader or NeoForge), and **everything else in your `mods` folder**. A crash report or a log, if there is one, is gold. To help in other ways: [Contributing](Contributing).
+[Open an issue on GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues) or ask on [Discord](https://discord.gg/2UBEb8PzD3). The three things that help most: your **Minecraft version**, your **loader and its version** (Fabric Loader, NeoForge or Forge), and **everything else in your `mods` folder**. A crash report or a log, if there is one, is gold. To help in other ways: [Contributing](Contributing).
 
 ---
 

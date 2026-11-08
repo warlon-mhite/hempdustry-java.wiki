@@ -4,7 +4,7 @@ Every way to smoke in Hempdustry 2, one by one: the recipe, how many hits it las
 
 **On this page:** [At a glance](#at-a-glance) · [What goes in which device](#what-goes-in-which-device) · [Spliff](#spliff) · [Wooden Pipe](#wooden-pipe) · [Bong](#bong) · [Redstone Vaporizer](#redstone-vaporizer) · [Enchanting and repairing](#enchanting-and-repairing)
 
-Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge. JEI or REI (and EMI on 1.21.1) show every recipe and every way to pack a device in game.
+Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge, except where a note says otherwise. JEI or REI (and EMI on 1.21.1) show every recipe and every way to pack a device in game.
 
 ## At a glance
 
@@ -148,6 +148,8 @@ The pipe, the vaporizer and the spliff still hit on a single click.
 - It **breaks in one hit**, with anything, and always drops exactly as it went down: packed, worn, enchanted or named. A piston knocks it loose the same way.
 - **It is for show.** Clicking a standing bong does nothing; to smoke it, break it and pick it up. A standing packed bong shows its load in one dried-bud green, whatever the strain.
 
+> **Known issue on Minecraft 1.21.1 in 2.1.0:** a bong set down is invisible — you see its outline when you look at it, and nothing else. It is still there: break it and it drops as it went down. Every glass colour does the same; the other Minecraft versions draw it.
+
 > **Watch out:** an explosion can destroy a standing bong outright, load, enchantments and all. Keep your good glass away from creepers.
 
 ![Bongs standing on a jetty railing](images/screens/bong-jetty.webp)
@@ -169,7 +171,9 @@ I = **Iron Ingot** · R = **Redstone Dust** · P = **Block of Hemp Planks** → 
 
 **Numbers:** 32 hits — 16 bowls of 2 · one bud · effects 40 s · cooldown 3 s · cough 1 in 50 · nausea 1 in 200 · never a green-out. Your exhale is a white cloud, not smoke.
 
-**The spent bud.** At the end of every bowl of buds or schwag you get **one Scorched Hemp** — straight into your inventory, or at your feet if it is full, even on the hit that wears the vaporizer out. A bowl of hash or of Scorched Hemp leaves nothing. Scorched Hemp vapes once more, for Slowness I and Hunger I only; in the Infuser four of it count as one **Decarboxylated Hemp** and drag the butter's grade down; and it composts ([Cannabutter](Cannabutter)).
+**The spent bud.** At the end of every bowl of buds or schwag you get **one Scorched Hemp** — straight into your inventory, even on the hit that wears the vaporizer out. A bowl of hash or of Scorched Hemp leaves nothing. Scorched Hemp vapes once more, for Slowness I and Hunger I only; in the Infuser four of it count as one **Decarboxylated Hemp** and drag the butter's grade down; and it composts ([Cannabutter](Cannabutter)).
+
+> **Known issue in 2.1.0:** with no room in your inventory, the Scorched Hemp is lost rather than dropped at your feet. Keep a slot free, or a stack of Scorched Hemp with room on it, while you vape.
 
 **What will not go in:** two of anything, **Rosin** or a **Moon Rock** (each counts as three), leaves, kief or bubble hash. A pinch of Hashish, Filtered Hashish or Charas vapes at level I.
 
@@ -201,7 +205,7 @@ Enchantability decides how good the table's offers are: pipe 15, bong 10, vapori
 
 Two of the same device can also be combined on an anvil, as tools can; the result keeps the left one's load, and whatever was packed in the right one is lost.
 
-> **Watch out:** a device breaks the moment its last point goes, even halfway through a bowl, and the rest of that bowl goes with it. A new device always runs out on the last hit of a bowl, but Unbreaking, Mending and some repairs (a Glass mends a bong 6 hits, against its bowl of 4) can put it out of step — glance at the bar before packing a fresh bowl.
+> **Good to know:** a device never breaks with hits left in its bowl. A new one runs out on the last hit of its last bowl, but Unbreaking, Mending and some repairs (a Glass mends a bong 6 hits, against its bowl of 4) can put the bar out of step with the bowl. When that happens the device holds at its last point until the bowl is smoked out, and breaks on the bowl's last hit — so a device down to one point still smokes one whole bowl, and that bowl is its last.
 
 In Creative mode a hit spends no charge and no durability, and a spliff is not used up.
 

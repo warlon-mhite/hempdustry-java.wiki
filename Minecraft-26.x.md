@@ -1,6 +1,6 @@
 [Home](Home) › Getting started › Minecraft 26.x
 
-What the Minecraft 26.2 and 26.3 builds do that the 1.21.11 and 1.21.1 builds cannot. Everything else in the mod is the same on all four; this page is only the difference. On this wiki, **26.x** means 26.2 and 26.3: there is no build for 26.1.
+What the Minecraft 26.2 and 26.3 builds do that the 1.21.11 and 1.21.1 builds cannot. Everything else in the mod is the same as on 1.21.11 and 1.21.1; this page is only the difference. On this wiki, **26.x** means 26.2 and 26.3: there is no build for 26.1.
 
 **On this page:** [At a glance](#at-a-glance) · [The footbag](#the-footbag) · [4:20 on the clock](#420-on-the-clock) · [The Munchies](#the-munchies) · [Jelly legs](#jelly-legs) · [Powdery mildew](#powdery-mildew) · [Hemp on other mods' farmland](#hemp-on-other-mods-farmland) · [The outfit on babies](#the-outfit-on-babies) · [26.2 or 26.3?](#262-or-263) · [For servers and pack makers](#for-servers-and-pack-makers)
 
@@ -41,7 +41,7 @@ It puts the Overworld at 4:20 in the afternoon (tick 10333) and the clock runs o
 
 ## The Munchies
 
-<img src="images/icons/space_brownie.png" width="32" height="32" alt=""> **The Munchies** is an advancement under *First Contact*: **eat something while you are under Hunger and too hungry to sprint**. Every smokeable gives Hunger ([Smoking](Smoking#the-munchies)), so the way there is a good session and an empty fridge. Any Hunger counts, rotten flesh's too. It brings the visible tab to 43 advancements on 26.2 and 26.3; the other versions have 42 ([Advancements](Advancements)).
+**The Munchies** is an advancement under *First Contact*: **eat something while you are under Hunger and too hungry to sprint**. Every smokeable gives Hunger ([Smoking](Smoking#the-munchies)), so the way there is a good session and an empty fridge. Any Hunger counts, rotten flesh's too. It brings the visible tab to 43 advancements on 26.2 and 26.3; the other versions have 42 ([Advancements](Advancements)).
 
 ## Jelly legs
 

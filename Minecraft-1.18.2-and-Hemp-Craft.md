@@ -2,7 +2,7 @@
 
 Hempdustry 2 on **Minecraft 1.18.2, for Forge**, and how it opens a **Hemp-Craft** world (or a **GanjaCraft** 1.16.5 one) so you can keep playing in it. It is the same mod as on the newer versions, minus the few things Minecraft 1.18.2 itself cannot hold.
 
-**On this page:** [At a glance](#at-a-glance) · [Which worlds open](#which-worlds-open) · [Bringing a world over](#bringing-a-world-over) · [What things become](#what-things-become) · [What 1.18.2 does not have](#what-1182-does-not-have)
+**On this page:** [At a glance](#at-a-glance) · [Which worlds open](#which-worlds-open) · [Bringing a world over](#bringing-a-world-over) · [What things become](#what-things-become) · [What 1.18.2 does not have](#what-1182-does-not-have) · [For servers and pack makers](#for-servers-and-pack-makers)
 
 ## At a glance
 
@@ -37,11 +37,11 @@ Crops keep their stage, blocks keep their shape and the way they face, and packe
 
 Things with no Hempdustry equivalent become the nearest Hempdustry or vanilla item, so nothing you owned vanishes. For example:
 
-- Hemp-Craft's indica and sativa seeds become Hempdustry's seeds, and its sign a vanilla sign with its text.
+- Hemp-Craft's indica and sativa seeds become Hempdustry's seeds, and its sign a Hemp Sign with its text.
 - Packed spliffs, bongs and pipes become Hempdustry's packed devices with their strain, one bud and fresh charges.
-- Gummies become dawamesk, the lighter a flint and steel, and the Afroman disc the RobaDob disc.
+- Gummies become dawamesk, the lighter a flint and steel, and the Afroman disc the *Nefuß - Robadob* music disc.
 - **The Hemp Farmer becomes a vanilla Farmer.** One that had traded keeps its level, experience and the trades it had rolled (the seeds it sells are now Hempdustry's). Hemp bricks are no longer a job site, so a Hemp Farmer that never traded (level 1, no experience) goes back to no profession, as any such villager does, until it finds a workstation.
-- **Stacks keep their count.** Hemp-Craft stacked empty bongs and pipes to 64; Hempdustry's stack to 1 and 16. A converted slot keeps what it held and is used one at a time.
+- **Stacks keep their count.** Hemp-Craft stacked empty bongs and pipes to 64; Hempdustry's bong and pipe stack to 1. A converted slot keeps what it held and is used one at a time.
 
 ## What 1.18.2 does not have
 
@@ -50,3 +50,13 @@ These need things Minecraft added later: the hemp hanging sign (1.20), the boat 
 ## Moving on
 
 Moving a 1.18.2 world on to a newer Minecraft version has not been tried yet. Keep the world's backup until it has.
+
+## For servers and pack makers
+
+| | |
+|---|---|
+| **Needs** | Minecraft 1.18.2, Forge **40.3.12** or newer, Java 17. JEI 10 or REI 8 is optional |
+| **`pack.mcmeta`** | `pack_format` **9** for data packs, **8** for resource packs |
+| **Config** | the same file and the same keys as on every other version ([Configuration](Configuration)) |
+| **Datapacks** | the same `hempdustry:` ids, but 1.18.2's folders, recipes and loot are written the old way ([Datapacks](Datapacks#minecraft-1165-and-1182)) |
+| **Hemp-Craft** | nothing to set up. Take the Hemp-Craft jar out of the server's `mods` folder and start the server |

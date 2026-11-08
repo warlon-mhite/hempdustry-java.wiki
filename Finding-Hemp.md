@@ -101,7 +101,7 @@ The desert temple's chests: 1 − 0.8⁴ ≈ 59% of temples have Beldía in at l
 
 *New in 2.1.*
 
-Now and then a length of <img src="images/icons/hemp_fiber.png" width="32" height="32" alt=""> **Hemp Fiber** comes up on your line among the junk — an old line, a scrap of net. It is 5 in 115 of junk catches (about 4%, as likely as string), which works out to roughly one catch in 230 without Luck of the Sea.
+Now and then a length of <img src="images/icons/hemp_fiber.png" width="32" height="32" alt=""> **Hemp Fiber** comes up on your line among the junk — an old line, a scrap of net. It is 5 in 105 of junk catches (about 5%, as likely as string; 5 in 115 in a jungle, where bamboo joins the junk), which works out to roughly one catch in 200 without Luck of the Sea.
 
 ## Music discs
 

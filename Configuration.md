@@ -2,14 +2,14 @@
 
 Every setting in `config/hempdustry.json`: what it does, its default and range, and when a change takes effect. For server owners and pack makers. Ready-made presets and what a broken file does are on [Server Guide](Server-Guide); the balance *data* the settings sit on top of is on [Datapacks](Datapacks).
 
-> **Tip:** rather click than type? The **[config builder](https://warlon-mhite.github.io/hempdustry-github-page/#config-builder)** on the website has every key on this page with its range, the presets from Server Guide, and a file that holds just what you changed, ready to copy or download. Paste your current file into it to pick up where you left off.
+> **Tip:** rather click than type? The **[config builder](https://hempdustry.fun/#config-builder)** on the website has every key on this page with its range, the presets from Server Guide, and a file that holds just what you changed, ready to copy or download. Paste your current file into it to pick up where you left off.
 
 **On this page:** [The file](#the-file) · [Three kinds of setting](#three-kinds-of-setting) · [client](#client) · [effects](#effects) · [world](#world) · [infuser](#infuser) · [loot](#loot) · [The config and the datapack data](#the-config-and-the-datapack-data) · [The default file](#the-default-file)
 
 ## The file
 
 - **Where:** `config/hempdustry.json`, in the server's folder — or, in single player, in the game's own `config/` folder, where it applies to every world.
-- **When it is read:** once when the game or server starts, and again by [`/hempdustry reload`](Commands) (permission level 2). It is the same file and the same keys on every loader and every Minecraft version, from 26.3 down to 1.16.5; `world.mildew` only does something on 26.2 and 26.3.
+- **When it is read:** once when the game or server starts, and again by [`/hempdustry reload`](Commands) (permission level 2). It is the same file and the same keys on every loader and every Minecraft version, from 26.3 down to 1.16.5, except `world.mildew`, which only 26.2 and 26.3 have.
 - **It is rewritten every time it is read successfully**: complete, every key present, the keys in alphabetical order with a `_comment` line first in each section. A setting added in a later version appears in your file at its default; there is never a migration step. Your own comments and unknown keys are dropped when it is rewritten.
 - **Server-side, except `client`.** A player's own `effects`, `world`, `infuser` and `loot` sections do nothing on someone else's server, and the machine screens are sent the server's timings, so their progress bars are always right.
 - **Values out of range are pulled into range** and logged as a warning (`Config effects.maxLevel was 99, clamped to 10`), and the corrected value is written back. A file the mod cannot read at all — broken JSON, a word where a number goes — is left untouched and nothing in it is applied; see [Server Guide](Server-Guide#the-config-file).
@@ -43,7 +43,7 @@ What smoking and edibles do to a player. All of it applies at once on `/hempdust
 
 | Key | Type | Default | Range | What it does |
 |---|---|---|---|---|
-| `enabled` | switch | `true` | — | The master switch. `false` is "hemp only": smoking and edibles apply no effects at all. **It does not stop green-outs** — set `greenOut` to `false` as well (see the preset on [Server Guide](Server-Guide#presets)) |
+| `enabled` | switch | `true` | — | The master switch. `false` is "hemp only": smoking and edibles apply no effects at all, and there are no green-outs either (see the preset on [Server Guide](Server-Guide#presets)) |
 | `maxLevel` | whole number | `4` | 1–10 | The highest level any effect from the mod can reach, costs included: Weakness, Mining Fatigue, Hunger and Poison as well as the buffs. The PvP setting |
 | `maxBuffLevel` | whole number | `2` | 1–10 | The highest level a **helpful** effect can reach — level II, where a beacon stops. A bud smoked together with a concentrate (a hash spliff, a moon rock) goes one level past it, so III by default. A bud beyond the cap buys time instead: each one adds half the device's duration. Never above `maxLevel`. Raise it for a stronger mod in a kitchen-sink pack |
 | `durationMultiplier` | number | `1.0` | 0.05–10 | Scales how long every effect lasts, smoking and edibles alike |
@@ -102,7 +102,7 @@ The balance has two layers. The **data** — strains, the four device files, the
 |---|---|
 | a device's `duration_ticks`; an edible quality's `duration_ticks` | multiplies it by `durationMultiplier` |
 | a device's `cooldown_ticks`; the green-out's `lockout_ticks` | multiplies it by `cooldownMultiplier` |
-| the green-out's odds per dose; a device's or strain's `green_out_factor` | divides the odds by `greenOutChanceMultiplier`; `greenOut: false` or `debuffs: false` makes them never |
+| the green-out's odds per dose; a device's or strain's `green_out_factor` | divides the odds by `greenOutChanceMultiplier`; `greenOut: false`, `debuffs: false` or `enabled: false` makes them never |
 | a device's `nausea_one_in` | `nausea: false` makes it never |
 | an edible quality's `onset_ticks` | multiplies them by `onsetMultiplier` |
 | any effect's level, from a strain, an edible or a green-out | caps it at `maxLevel`, and a helpful one at `maxBuffLevel` |
@@ -114,7 +114,7 @@ Some numbers are in neither layer's reach: the base growth speed of each strain 
 
 ## The default file
 
-What the mod writes on first start (2.1.0, every line as written):
+What the mod writes on first start (2.1.0 on Minecraft 1.21.11, every line as written):
 
 ```json
 {
@@ -125,7 +125,7 @@ What the mod writes on first start (2.1.0, every line as written):
     "updateCheck": true
   },
   "effects": {
-    "_comment": "enabled=false is 'industrial hemp only': no drug effects anywhere. maxLevel caps every effect the mod applies; maxBuffLevel caps only the helpful ones (Speed, Resistance, Absorption...), so a big dose still costs its full Hunger. Raise maxBuffLevel for a stronger mod in a modded pack. Multipliers are 0.05-10; greenOutChanceMultiplier 0 disables green-outs, as does greenOut=false.",
+    "_comment": "enabled=false is 'industrial hemp only': no drug effects anywhere. maxLevel caps every effect the mod applies; maxBuffLevel caps only the helpful ones (Speed, Resistance, Absorption...), so a big dose still costs its full Hunger. Raise maxBuffLevel for a stronger mod in a modded pack. The multipliers are 0.05-10, except cooldownMultiplier, 0-10 (0 is no cooldown), and greenOutChanceMultiplier, 0-100. greenOutChanceMultiplier 0 disables green-outs, as do greenOut=false and enabled=false.",
     "cooldownMultiplier": 1.0,
     "debuffs": true,
     "durationMultiplier": 1.0,
@@ -142,8 +142,7 @@ What the mod writes on first start (2.1.0, every line as written):
     "_comment": "cropGrowthMultiplier and machineSpeedMultiplier are speeds: 2.0 is twice as fast. machineSpeed drives the Decarboxylator and the Hemp Press; the Infuser has its own section. Whether bees pollinate hemp is the #minecraft:bee_growables tag, not a setting here. creepersSeekHemp=false stops creepers now and then wandering into grown, open-sky hemp fields; the goal is still added to them, it simply never starts, so it takes effect on the next /hempdustry reload.",
     "creepersSeekHemp": true,
     "cropGrowthMultiplier": 1.0,
-    "machineSpeedMultiplier": 1.0,
-    "mildew": true
+    "machineSpeedMultiplier": 1.0
   },
   "infuser": {
     "_comment": "Ticks. minTime is the earliest a batch can be pulled, fullTime a full simmer. 20 ticks = 1 second. Defaults are 5 and 15 minutes; the ceiling is 32000 (about 26 minutes), which is as long a simmer as the screen can be told about.",
@@ -151,12 +150,14 @@ What the mod writes on first start (2.1.0, every line as written):
     "minTimeTicks": 6000
   },
   "loot": {
-    "_comment": "The mod's additions to vanilla loot tables: hemp seeds in grass and chests, music discs, shipwreck fibre. enabled=false removes all of them.",
+    "_comment": "The mod's additions to vanilla loot tables: hemp seeds in grass and chests, music discs in chests, shipwreck fibre. enabled=false removes all of them. Creepers dropping the two discs is the #minecraft:creeper_drop_music_discs tag, not a setting here.",
     "chanceMultiplier": 1.0,
     "enabled": true
   }
 }
 ```
+
+On 26.2 and 26.3 the `world` section also has `"mildew": true`, and its comment one more sentence about it. On 1.21.1 and the Forge builds the five sections come out in another order (`world`, `infuser`, `loot`, `client`, `effects`); the order means nothing, and the keys inside each are the same.
 
 The comments are short on purpose; where they and this page differ in detail (the exact ranges, say), this page follows the mod's code.
 

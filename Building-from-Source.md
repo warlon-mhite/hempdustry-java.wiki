@@ -16,7 +16,7 @@ How to build Hempdustry yourself, run it in a development client, regenerate its
 
 ## What you need
 
-- **JDK 21.** The build asks Gradle for a Java 21 toolchain and compiles to Java 21. **On the 26.x lines, JDK 25 as well**: the mod compiles to Java 25 there, and NeoForge's build tools still run on 21. Gradle finds installed JDKs itself; if it does not, list them in `org.gradle.java.installations.paths` in `~/.gradle/gradle.properties`.
+- **JDK 21.** The build asks Gradle for a Java 21 toolchain and compiles to Java 21. **On the 26.x lines, JDK 25 as well**: the mod compiles to Java 25 there, and NeoForge's build tools still run on 21. **On the Forge lines**, JDK 17 and 21 for 1.18.2 (Gradle runs on 21, the game on 17), and JDK 21, 17 and 8 for 1.16.5 (Gradle runs on 21, it compiles with 17 to Java 8, and its dev runs use Java 8, as 1.16.5 does). Gradle finds installed JDKs itself; if it does not, list them in `org.gradle.java.installations.paths` in `~/.gradle/gradle.properties`.
 - **Git**, to clone the repository (and the gates use it).
 - **Python 3**, only for the checking scripts in `scripts/`. They use the standard library alone; CI runs them on Python 3.12.
 - Nothing else: Gradle comes with the repository (`./gradlew`, or `gradlew.bat` on Windows) and downloads Minecraft, the loaders and the recipe viewers itself.
@@ -31,7 +31,7 @@ The first build takes a while: it downloads and decompiles Minecraft for both lo
 
 ## The Minecraft versions
 
-Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge. Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub. What differs:
+Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge, and for **1.18.2** and **1.16.5** on Forge ([below](#the-forge-lines)). Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub. What differs:
 
 | | 26.3 line | 26.2 line | 1.21.11 line | 1.21.1 line |
 |---|---|---|---|---|
@@ -45,6 +45,19 @@ Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each o
 | How a game test is written | a function plus a `test_instance` file | a function plus a `test_instance` file | a function plus a `test_instance` file | an `@GameTest` method |
 
 The loader versions are both what the mod is built against and the oldest it supports; `gradle.properties` holds them all. A change usually belongs on every line. If you only built and tested one, say so in your pull request.
+
+### The Forge lines
+
+The 1.18.2 and 1.16.5 lines are Forge only, laid out as `common/` and `forge/`, with no Fabric or NeoForge project:
+
+| | 1.18.2 line | 1.16.5 line |
+|---|---|---|
+| Java | 17 (Gradle on 21) | compiled by 17 to Java 8 (Gradle on 21); dev runs on 8 |
+| Forge | 40.3.12 (ModDevGradle's legacy plugin) | 36.2.39 (Architectury Loom) |
+| Names | Parchment 1.18.2 · 2022.11.06 | Parchment 1.16.5 · 2022.03.06 |
+| Recipe viewers in the dev client | JEI (default), REI | JEI |
+
+The tasks take the `forge` project: `./gradlew :forge:runClient` (with the same `-Pviewer`), `:forge:runServer` and `:forge:runGameTestServer`; `./gradlew build` makes `forge/build/libs/hempdustry-forge-<version>+<minecraft>.jar`. These lines have no data generators: their data is converted from a newer line's generated data by `scripts/convert_data_118.py` or `convert_data_116.py` (the docstring says how), so a data change starts on the newer line. `scripts/gates.py` runs the gates that apply there.
 
 ## The Gradle tasks
 
@@ -138,7 +151,7 @@ Each script can also run on its own, e.g. `python3 scripts/recipe_collisions.py 
 
 ## CI
 
-`.github/workflows/gates.yml` runs the gates on **every push and every pull request**, on Linux with Java 21 and Python 3.12: it compiles both loaders, fetches the last release's jars so the API check has something to hold the build to, runs `scripts/gates.py`, and keeps the logs of a failed run as a downloadable artifact. Get a pull request green in CI before asking for a review; running the gates yourself first saves a round trip.
+`.github/workflows/gates.yml` runs the gates on **every push and every pull request**, on Linux with Java 21 (21 and 25 on the 26.x lines, 17 and 21 on 1.18.2, 8, 17 and 21 on 1.16.5) and Python 3.12: it compiles both loaders, fetches the last release's jars so the API check has something to hold the build to, runs `scripts/gates.py`, and keeps the logs of a failed run as a downloadable artifact. Get a pull request green in CI before asking for a review; running the gates yourself first saves a round trip.
 
 ## Where new code goes
 

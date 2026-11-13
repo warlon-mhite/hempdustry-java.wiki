@@ -48,12 +48,12 @@ If your loader or Fabric API is too old, the loader says so when the game starts
 
 The same files are posted everywhere:
 
-- [GitHub releases](https://github.com/warlon-mhite/hempdustry-fabric/releases)
+- [GitHub releases](https://github.com/warlon-mhite/hempdustry-java/releases)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) (the listing still carries the mod's old name in its address)
 - [NexusMods](https://www.nexusmods.com/minecraft/mods/218)
 - Modrinth: [the listing](https://modrinth.com/mod/hempdustry) is still in review, so it is coming but not there yet.
 
-The [website](https://hempdustry.fun/) and the [source code](https://github.com/warlon-mhite/hempdustry-fabric) are public too.
+The [website](https://hempdustry.fun/) and the [source code](https://github.com/warlon-mhite/hempdustry-java) are public too.
 
 ## Installing
 
@@ -109,7 +109,7 @@ It takes effect the next time you start the game. Modpacks usually want this off
 
 **Swap the jar and open your world. There is nothing else to do.** Since 2.0.2, a world made with any version of Hempdustry 2 opens on every later one, betas included, and so do the datapacks and resource packs that worked with it ([Stability Promise](Stability-Promise)). Keeping a backup before any update is still good sense, with this mod or any other. Your `config/hempdustry.json` keeps your settings; new settings appear in it at their defaults the first time 2.1 starts.
 
-2.1 is mostly new things: hash and the extraction bench, the Redstone Vaporizer, Beldía, indoor growing, bongs in every colour of glass, schwag, the Hemp Bed and more, and eighteen new advancements. A few things you already know now behave differently. **Three hemp wool over three planks makes a Hemp Bed, not a white bed** (dye it white for the white bed). **A bong hit is drawn**: hold right-click instead of clicking. Level III effects are back, but only when a bud is smoked with a concentrate. Creepers now and then wander into a grown hemp field under open sky. A flowering plant on bone-dry farmland can stress, and now and then a ripe plant gives one of its buds as schwag. The **Hemp Harem Pants** are undyed hemp now (dye them with green and light grey dye together for the old olive), the **Hemp Beanie** and **Flip Flops** no longer take armour trims (a trim already on one stays on the item but is not drawn), and the outfit lasts as long as leather armour. When an edible kicks in depends more on how good the butter was, and Purple Kush is a brighter violet. Everything is in the [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md).
+2.1 is mostly new things: hash and the extraction bench, the Redstone Vaporizer, Beldía, indoor growing, bongs in every colour of glass, schwag, the Hemp Bed and more, and eighteen new advancements. A few things you already know now behave differently. **Three hemp wool over three planks makes a Hemp Bed, not a white bed** (dye it white for the white bed). **A bong hit is drawn**: hold right-click instead of clicking. Level III effects are back, but only when a bud is smoked with a concentrate. Creepers now and then wander into a grown hemp field under open sky. A flowering plant on bone-dry farmland can stress, and now and then a ripe plant gives one of its buds as schwag. The **Hemp Harem Pants** are undyed hemp now (dye them with green and light grey dye together for the old olive), the **Hemp Beanie** and **Flip Flops** no longer take armour trims (a trim already on one stays on the item but is not drawn), and the outfit lasts as long as leather armour. When an edible kicks in depends more on how good the butter was, and Purple Kush is a brighter violet. Everything is in the [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md).
 
 > **Known issues in 2.1.0:** Russian shows some of 2.1's new text in English for now. A hash spliff's name reads one level low: a spliff of two buds and a pinch of hash says II and gives III. A Redstone Vaporizer on a full inventory loses the Scorched Hemp its bowl leaves, and on Minecraft 1.21.1 a standing bong shows only its outline ([FAQ](FAQ#is-anything-known-to-be-wrong-in-210)).
 

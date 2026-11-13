@@ -4,7 +4,7 @@ What is out now, and what Hempdustry hopes to add after it. Everything past the 
 
 ## Now: 2.1.0
 
-**2.1.0 is the current release**, for Fabric and NeoForge on Minecraft 1.21.11 and 1.21.1 (and since November on 26.2 and 26.3), and for Forge on 1.18.2 and 1.16.5, which open [Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [GanjaCraft](Minecraft-1.16.5-and-GanjaCraft) worlds. It brings hash and the extraction bench (the Sifting Box, the Hemp Press, rosin and moon rocks), the Redstone Vaporizer, indoor growing, Beldía, glass bongs you can set down, schwag and stressed plants, the Hemp Bed, Hemp Parquet and more to build with, an outfit worth wearing, eighteen new advancements, and the NeoForge builds. The [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) has the full list, and [Installation](Installation) says which download you need.
+**2.1.0 is the current release**, for Fabric and NeoForge on Minecraft 1.21.11 and 1.21.1 (and since November on 26.2 and 26.3), and for Forge on 1.18.2 and 1.16.5, which open [Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [GanjaCraft](Minecraft-1.16.5-and-GanjaCraft) worlds. It brings hash and the extraction bench (the Sifting Box, the Hemp Press, rosin and moon rocks), the Redstone Vaporizer, indoor growing, Beldía, glass bongs you can set down, schwag and stressed plants, the Hemp Bed, Hemp Parquet and more to build with, an outfit worth wearing, eighteen new advancements, and the NeoForge builds. The [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md) has the full list, and [Installation](Installation) says which download you need.
 
 On **Minecraft 26.2 and 26.3** the same release comes with a few extras that need the newer game: a [footbag, jelly legs, powdery mildew](Minecraft-26.x) and more.
 
@@ -48,6 +48,6 @@ Bigger ideas, further off:
 
 ## Have an idea?
 
-Bring it to the [Discord](https://discord.gg/2UBEb8PzD3) or open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues). Gameplay design is the author's call, so expect a conversation first; [Contributing](Contributing#suggesting-an-idea) says what makes an idea fit, and [Design Notes](Design-Notes) lists the rules a new idea has to live with.
+Bring it to the [Discord](https://discord.gg/2UBEb8PzD3) or open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-java/issues). Gameplay design is the author's call, so expect a conversation first; [Contributing](Contributing#suggesting-an-idea) says what makes an idea fit, and [Design Notes](Design-Notes) lists the rules a new idea has to live with.
 
 See also: [About](About) · [Contributing](Contributing) · [FAQ](FAQ)

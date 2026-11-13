@@ -105,6 +105,6 @@ The rules the mod follows, so the promise survives the mod changing:
 
 Before the first stable release a few breaks were allowed, each announced under **Breaking** in the changelog: **2.0.1-beta** removed the two crop blocks' items (the seeds are the item, as with wheat) and the Infuser's milk and bucket slots, handing back whatever a world had left in them; **2.0.2**, the first stable release (2026-09-29), removed the potted hemp flowers' items, which survival could never obtain, as the last one. Since 2.0.2, nothing a world has saved has broken.
 
-The full history is in the [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md).
+The full history is in the [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md).
 
 **See also:** [Installation](Installation) · [Datapacks](Datapacks) · [Resource Packs](Resource-Packs) · [Addon Development](Addon-Development)

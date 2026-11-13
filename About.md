@@ -39,13 +39,13 @@ Hemp-Craft and Hempdustry 2 share some mechanics and textures, but they are comp
 
 The **Hempdustry 2** wordmark (the logo, which is not in the mod) was built with Ewan Howell's [Minecraft Title Generator](https://ewanhowell.com/plugins/minecraft-title-generator/), a Blockbench plugin. Its title lettering is the Minecraft logo's own, its subtitle font and flat texture are Ewan Howell's, and its grass textures are by ShrimpSnail, DamienBrittan, blank3times, Magminer and Ewan Howell; only the composition (wording, colour, proportions, layout) is Warlon's.
 
-The full table, with every licence, is [`CREDITS.md`](https://github.com/warlon-mhite/hempdustry-fabric/blob/master/CREDITS.md), which also ships inside every jar. To help with the next translation, texture or fix, see [Contributing](Contributing).
+The full table, with every licence, is [`CREDITS.md`](https://github.com/warlon-mhite/hempdustry-java/blob/master/CREDITS.md), which also ships inside every jar. To help with the next translation, texture or fix, see [Contributing](Contributing).
 
 ## Licences
 
 The mod is not all under one licence:
 
-- **Code and data:** [GNU Affero General Public License v3.0](https://github.com/warlon-mhite/hempdustry-fabric/blob/master/LICENSE) (`AGPL-3.0-only`). The translations are part of the data and carry the same licence.
+- **Code and data:** [GNU Affero General Public License v3.0](https://github.com/warlon-mhite/hempdustry-java/blob/master/LICENSE) (`AGPL-3.0-only`). The translations are part of the data and carry the same licence.
 - **Art and music:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), the music by Nefuß and the rest by Warlon Mhite.
 - **Not covered by either:** the people depicted in the paintings, a handful of textures derived from Minecraft's own, and the name "Hempdustry". None of those are the author's to license. If you are depicted in one of the paintings and would rather not be, say so and it will be removed.
 
@@ -63,8 +63,8 @@ You may say your pack, video or server includes Hempdustry; that is ordinary des
 |---|---|
 | Website | https://hempdustry.fun/ |
 | Discord | https://discord.gg/2UBEb8PzD3 |
-| Source | https://github.com/warlon-mhite/hempdustry-fabric |
-| Changelog | https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md |
-| Downloads | [GitHub releases](https://github.com/warlon-mhite/hempdustry-fabric/releases) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) · [NexusMods](https://www.nexusmods.com/minecraft/mods/218) · [Modrinth](https://modrinth.com/mod/hempdustry) (coming: the listing is still in review) |
+| Source | https://github.com/warlon-mhite/hempdustry-java |
+| Changelog | https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md |
+| Downloads | [GitHub releases](https://github.com/warlon-mhite/hempdustry-java/releases) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) · [NexusMods](https://www.nexusmods.com/minecraft/mods/218) · [Modrinth](https://modrinth.com/mod/hempdustry) (coming: the listing is still in review) |
 
 See also: [Roadmap](Roadmap) · [Design Notes](Design-Notes) · [Contributing](Contributing) · [Installation](Installation)

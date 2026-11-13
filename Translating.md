@@ -123,7 +123,7 @@ The description under each title is the opposite: a plain instruction saying wha
 
 ## Sending it in
 
-- **A pull request** on [GitHub](https://github.com/warlon-mhite/hempdustry-fabric) that changes your locale's file, or
+- **A pull request** on [GitHub](https://github.com/warlon-mhite/hempdustry-java) that changes your locale's file, or
 - **the [Discord](https://discord.gg/2UBEb8PzD3)**: post the file, or a list of corrections, and say which locale it is for.
 
 Either way, say whether you are a native speaker, and add a line about any choice a reader might "fix" back (a regional word, a re-invented pun), so it stays. Translations are part of the mod's data and carry the same licence as the code (`AGPL-3.0-only`); translators are credited by name in `CREDITS.md` and on the [About](About) page unless they would rather not be.

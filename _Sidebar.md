@@ -61,5 +61,5 @@
 **About**
 * [About](About)
 * [Roadmap](Roadmap)
-* [Changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md)
+* [Changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md)
 * [Discord](https://discord.gg/2UBEb8PzD3)

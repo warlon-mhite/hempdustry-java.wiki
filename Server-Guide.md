@@ -24,7 +24,7 @@ Both sides need **Java 21**, or **Java 25** on 26.x. NeoForge needs nothing else
 3. Start the server once. It writes `config/hempdustry.json` with every setting at its default.
 4. Give your players the same jar — same loader, same Minecraft version, same Hempdustry version — through a modpack or a download list.
 
-Downloads: [GitHub releases](https://github.com/warlon-mhite/hempdustry-fabric/releases) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) · [NexusMods](https://www.nexusmods.com/minecraft/mods/218) · Modrinth (coming). The player's side of this is on [Installation](Installation).
+Downloads: [GitHub releases](https://github.com/warlon-mhite/hempdustry-java/releases) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) · [NexusMods](https://www.nexusmods.com/minecraft/mods/218) · Modrinth (coming). The player's side of this is on [Installation](Installation).
 
 ### A player without the mod cannot join
 
@@ -179,7 +179,7 @@ What the mod costs a server, as far as the code shows:
 
 **Back up first.** Stop the server and copy the world folder, and `config/` with it. Hempdustry's updates are built not to break worlds (see [Stability Promise](Stability-Promise)), but other mods, the loader and Minecraft itself make no such promise, and a backup costs a minute.
 
-- **2.0.x to 2.1:** drop the new jar in, on the server and for every player. The world opens as it was. A few things play differently, and are worth telling your players: creepers now and then wander into grown fields, plants in a field can stress and give schwag, three hemp wool over three planks now makes a **Hemp Bed** rather than a white bed, and the **Hemp Harem Pants** are undyed hemp now. The [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) has the full list.
+- **2.0.x to 2.1:** drop the new jar in, on the server and for every player. The world opens as it was. A few things play differently, and are worth telling your players: creepers now and then wander into grown fields, plants in a field can stress and give schwag, three hemp wool over three planks now makes a **Hemp Bed** rather than a white bed, and the **Hemp Harem Pants** are undyed hemp now. The [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md) has the full list.
   > **Note:** the first time a player who had the old white-bed recipe in their recipe book joins, the log may show a line about the unrecognised recipe `hempdustry:white_bed`. The game drops it from their book; it is harmless.
 - **To a newer Minecraft** (1.21.1 to 1.21.11, 1.21.11 to 26.2, 26.2 to 26.3): open the world with the newer version's build of the same Hempdustry version or a later one, on the same loader. Machine contents come through with their enchantments and other data, and machines keep their anvil names. One step at a time is the tested route ([Installation](Installation#moving-a-world-to-a-newer-minecraft)). A 1.16.5 world moves up to NeoForge 1.21.1 or newer ([Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft#moving-on-to-a-newer-minecraft)). Minecraft does not support moving a world back down.
 - **Fabric to NeoForge, or back:** not promised. Hempdustry keeps its own data the same on both, but the loader and your other mods may not.
@@ -187,7 +187,7 @@ What the mod costs a server, as far as the code shows:
 
 ## Reporting bugs
 
-Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues), or ask on [Discord](https://discord.gg/2UBEb8PzD3) first if you are not sure it is a bug. These help most:
+Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-java/issues), or ask on [Discord](https://discord.gg/2UBEb8PzD3) first if you are not sure it is a bug. These help most:
 
 - the Minecraft version, the loader and its version, and the Hempdustry jar's name;
 - everything else in your `mods/` folder;

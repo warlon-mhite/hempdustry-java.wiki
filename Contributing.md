@@ -13,9 +13,9 @@ Hempdustry is mostly one person's work, and help is welcome: a bug report, an id
 
 ## Reporting a bug
 
-Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues), or post in the [Discord](https://discord.gg/2UBEb8PzD3), which the website calls "the easiest place to report a bug, suggest a feature, or tell me the Lemon Haze grow time is too slow". Either is fine.
+Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-java/issues), or post in the [Discord](https://discord.gg/2UBEb8PzD3), which the website calls "the easiest place to report a bug, suggest a feature, or tell me the Lemon Haze grow time is too slow". Either is fine.
 
-Before you do, look at the known issues in the [changelog](https://github.com/warlon-mhite/hempdustry-fabric/blob/2.1/CHANGELOG.md) and the [FAQ](FAQ): in 2.1.0, Russian still shows much of 2.1's text in English, and a hash spliff's name reads one level lower than the high it gives.
+Before you do, look at the known issues in the [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md) and the [FAQ](FAQ): in 2.1.0, Russian still shows much of 2.1's text in English, and a hash spliff's name reads one level lower than the high it gives.
 
 A report that can be acted on says:
 

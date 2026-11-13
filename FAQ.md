@@ -1,6 +1,6 @@
 [Home](Home) › Getting started › FAQ
 
-Short answers to the questions that come up most, grouped by who is asking. Each one links to the page with the details. Not answered here? Ask on [Discord](https://discord.gg/2UBEb8PzD3) or [open an issue](https://github.com/warlon-mhite/hempdustry-fabric/issues).
+Short answers to the questions that come up most, grouped by who is asking. Each one links to the page with the details. Not answered here? Ask on [Discord](https://discord.gg/2UBEb8PzD3) or [open an issue](https://github.com/warlon-mhite/hempdustry-java/issues).
 
 **On this page:** [Playing](#playing) · [Servers](#servers) · [Modpacks](#modpacks) · [Mod history](#mod-history) · [Other versions](#other-versions) · [Reporting a bug](#reporting-a-bug)
 
@@ -165,7 +165,7 @@ On Minecraft 1.21.1, yes, on both loaders. On 1.21.11, 26.2 and 26.3, no: EMI ha
 
 ## Reporting a bug
 
-[Open an issue on GitHub](https://github.com/warlon-mhite/hempdustry-fabric/issues) or ask on [Discord](https://discord.gg/2UBEb8PzD3). The three things that help most: your **Minecraft version**, your **loader and its version** (Fabric Loader, NeoForge or Forge), and **everything else in your `mods` folder**. A crash report or a log, if there is one, is gold. To help in other ways: [Contributing](Contributing).
+[Open an issue on GitHub](https://github.com/warlon-mhite/hempdustry-java/issues) or ask on [Discord](https://discord.gg/2UBEb8PzD3). The three things that help most: your **Minecraft version**, your **loader and its version** (Fabric Loader, NeoForge or Forge), and **everything else in your `mods` folder**. A crash report or a log, if there is one, is gold. To help in other ways: [Contributing](Contributing).
 
 ---
 

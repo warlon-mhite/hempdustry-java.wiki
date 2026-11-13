@@ -1,6 +1,6 @@
 [Home](Home) › Contributing › Building from Source
 
-How to build Hempdustry yourself, run it in a development client, regenerate its data and run its tests. For contributors and for anyone who wants a jar from the source; players should use the [releases](https://github.com/warlon-mhite/hempdustry-fabric/releases) instead.
+How to build Hempdustry yourself, run it in a development client, regenerate its data and run its tests. For contributors and for anyone who wants a jar from the source; players should use the [releases](https://github.com/warlon-mhite/hempdustry-java/releases) instead.
 
 **On this page**
 
@@ -22,8 +22,8 @@ How to build Hempdustry yourself, run it in a development client, regenerate its
 - Nothing else: Gradle comes with the repository (`./gradlew`, or `gradlew.bat` on Windows) and downloads Minecraft, the loaders and the recipe viewers itself.
 
 ```bash
-git clone https://github.com/warlon-mhite/hempdustry-fabric.git
-cd hempdustry-fabric
+git clone https://github.com/warlon-mhite/hempdustry-java.git
+cd hempdustry-java
 ./gradlew build
 ```
 

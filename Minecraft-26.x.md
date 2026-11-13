@@ -1,12 +1,12 @@
 [Home](Home) › Getting started › Minecraft 26.x
 
-What the Minecraft 26.2 and 26.3 builds do that the 1.21.11 and 1.21.1 builds cannot. Everything else in the mod is the same as on 1.21.11 and 1.21.1; this page is only the difference. On this wiki, **26.x** means 26.2 and 26.3: there is no build for 26.1.
+What the Minecraft 26.x builds do that the 1.21.11 and 1.21.1 builds cannot. Everything else in the mod is the same as on 1.21.11 and 1.21.1; this page is only the difference. On this wiki, **26.x** means 26.1.2, 26.2 and 26.3: there is no build for 26.1 or 26.1.1. Only 26.3 keeps getting updates; 2.1.1 is the last build for 26.2 and 26.1.2.
 
 **On this page:** [At a glance](#at-a-glance) · [The footbag](#the-footbag) · [4:20 on the clock](#420-on-the-clock) · [The Munchies](#the-munchies) · [Jelly legs](#jelly-legs) · [Powdery mildew](#powdery-mildew) · [Hemp on other mods' farmland](#hemp-on-other-mods-farmland) · [The outfit on babies](#the-outfit-on-babies) · [26.2 or 26.3?](#262-or-263) · [For servers and pack makers](#for-servers-and-pack-makers)
 
 ## At a glance
 
-Minecraft 26.1 and 26.2 added things the older versions simply do not have: the sulfur cube, potent sulfur and its gas, timeline markers for `/time`, attributes for friction and knockback, and armour cut to a baby's size. Hempdustry uses them, so these only exist on **Minecraft 26.2 and 26.3**, on Fabric and NeoForge. Both versions have all of them. A world moved up from 1.21.11 keeps everything and gains them, and a 26.2 world moved to 26.3 keeps everything ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
+Minecraft 26.1 and 26.2 added things the older versions simply do not have: the sulfur cube, potent sulfur and its gas, timeline markers for `/time`, attributes for friction and knockback, and armour cut to a baby's size. Hempdustry uses them, so these only exist on **Minecraft 26.x**, on Fabric and NeoForge. 26.2 and 26.3 have all of them. **26.1.2** has all but the footbag, jelly legs and powdery mildew, which are built on things Minecraft 26.2 added. A world moved up from 1.21.11 keeps everything and gains them, and a 26.1.2 or 26.2 world moved to 26.3 keeps everything ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
 
 | Only on 26.x | In one line |
 |---|---|
@@ -98,28 +98,30 @@ That is farmland only. The Grow Pot and the Hydro Tray are not in those tags, so
 
 Since Minecraft 26.1, babies wear armour cut to their own size. A **baby zombie, husk, drowned, zombie villager or piglin** that picks up a hemp shirt, harem pants or flip-flops now wears a baby-sized one, dyed like the original, as it does with leather. The beanie sits on a baby's head at full size, which is how every vanilla head item behaves. You never wear it yourself, because players are never babies. More: [Hemp Outfit](Hemp-Outfit#the-worn-look).
 
-## 26.2 or 26.3?
+## 26.1.2, 26.2 or 26.3?
 
-The same features, the same numbers and the same world on both. Pick the one your game or pack is on. Where they differ:
+The same numbers and the same world on all three, and the same features but for 26.1.2's three gaps. Pick **26.3** if you can: it is the one that keeps getting updates. Where they differ:
 
-| | Minecraft 26.2 | Minecraft 26.3 |
-|---|---|---|
-| **REI on NeoForge** | no: REI does not run on NeoForge 26.2. JEI does | yes, with **Architectury API 22.0.5 or newer**. With 22.0.3, NeoForge 26.3 does not start at all, whatever else is installed |
-| **Footbag and jelly legs on NeoForge** | about half the kick; jelly legs only slide | as on Fabric |
-| **Burn times and compost chances** | Fabric: in code. NeoForge: data maps, as on 1.21.x ([Modpack Guide](Modpack-Guide#compost-fuel-and-fire)) | datapack entries on both loaders ([below](#for-servers-and-pack-makers)) |
+| | Minecraft 26.1.2 | Minecraft 26.2 | Minecraft 26.3 |
+|---|---|---|---|
+| **Updates** | none: 2.1.1 is the last build | none: 2.1.1 is the last build | every release |
+| **Footbag, jelly legs, powdery mildew** | not on 26.1.2 | yes | yes |
+| **REI on NeoForge** | yes, with Architectury API | no: REI does not run on NeoForge 26.2. JEI does | yes, with **Architectury API 22.0.5 or newer**. With 22.0.3, NeoForge 26.3 does not start at all, whatever else is installed |
+| **Footbag and jelly legs on NeoForge** | — | about half the kick; jelly legs only slide | as on Fabric |
+| **Burn times and compost chances** | as on 26.2 | Fabric: in code. NeoForge: data maps, as on 1.21.x ([Modpack Guide](Modpack-Guide#compost-fuel-and-fire)) | datapack entries on both loaders ([below](#for-servers-and-pack-makers)) |
 
-**Moving a world from 26.2 to 26.3** works as any Minecraft upgrade does: back it up, install the 26.3 jar for the same loader, open it. Everything Hempdustry saved comes through, machines' contents and names included ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
+**Moving a world from 26.1.2 or 26.2 to 26.3** (or from 26.1.2 to 26.2) works as any Minecraft upgrade does: back it up, install the 26.3 jar for the same loader, open it. Everything Hempdustry saved comes through, machines' contents and names included ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
 
 ## For servers and pack makers
 
 | | |
 |---|---|
-| **Needs** | Java 25. **26.3:** Fabric Loader 0.20.1+ and Fabric API 0.165.0+, or NeoForge 26.3.0.101+. **26.2:** Fabric Loader 0.20.1+ and Fabric API 0.161.0+, or NeoForge 26.2.0.93+ ([Installation](Installation#what-you-need)) |
-| **`pack.mcmeta`** | data packs: format **107** on 26.2, **121** on 26.3. Resource packs: **88** on 26.2, **97** on 26.3. Written with `min_format`/`max_format`, as on 1.21.11 ([Custom Strains](Custom-Strains#3-the-example-datapack)) |
+| **Needs** | Java 25. **26.3:** Fabric Loader 0.20.1+ and Fabric API 0.165.0+, or NeoForge 26.3.0.101+. **26.2:** Fabric Loader 0.20.1+ and Fabric API 0.161.0+, or NeoForge 26.2.0.93+. **26.1.2:** Fabric Loader 0.20.1+ and Fabric API 0.155.3+, or NeoForge 26.1.2.126+ ([Installation](Installation#what-you-need)) |
+| **`pack.mcmeta`** | data packs: format **101** on 26.1.2, **107** on 26.2, **121** on 26.3. Resource packs: **84** on 26.1.2, **88** on 26.2, **97** on 26.3. Written with `min_format`/`max_format`, as on 1.21.11 ([Custom Strains](Custom-Strains#3-the-example-datapack)) |
 | **Fuel and compost (26.3)** | Minecraft 26.3 made both part of each item. Hempdustry's values are the same as before, written as entries of the `context_int_provider` registry: `data/hempdustry/context_int_provider/cooking/time_<ticks>.json` and `compostable/chance_<percent>.json`. Every Hempdustry item with that value names that entry, so overriding `compostable/chance_30` changes all of the mod's 30% items at once, and none of vanilla's |
-| **Config** | one new key, `world.mildew` ([Configuration](Configuration#world)) |
-| **Tags** | `#hempdustry:mildew_resistant` (block); `#hempdustry:sulfur_cube_archetype/footbag` (item) ([Tags](Tags)) |
-| **Datapack** | `data/hempdustry/sulfur_cube_archetype/footbag.json` is the footbag's behaviour and `data/hempdustry/timeline/four_twenty.json` is the time marker; a pack can override either |
+| **Config** | one new key on 26.2 and 26.3, `world.mildew` ([Configuration](Configuration#world)) |
+| **Tags** | on 26.2 and 26.3, `#hempdustry:mildew_resistant` (block) and `#hempdustry:sulfur_cube_archetype/footbag` (item) ([Tags](Tags)) |
+| **Datapack** | `data/hempdustry/sulfur_cube_archetype/footbag.json` is the footbag's behaviour (26.2 and 26.3) and `data/hempdustry/timeline/four_twenty.json` is the time marker; a pack can override either |
 | **Advancement** | `hempdustry:the_munchies` |
 | **Everything else** | the same ids, formats and save keys as on the other versions |
 

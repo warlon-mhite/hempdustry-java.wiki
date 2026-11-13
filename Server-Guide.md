@@ -10,16 +10,19 @@ Running Hempdustry 2 on a multiplayer server: installing it, the config file, ap
 
 | | Fabric | NeoForge |
 |---|---|---|
-| **Minecraft 26.3** | Fabric Loader 0.20.1+ and Fabric API 0.165.0+26.3 or newer<br>`hempdustry-fabric-2.1.0+26.3.jar` | NeoForge 26.3.0.101+<br>`hempdustry-neoforge-2.1.0+26.3.jar` |
-| **Minecraft 26.2** | Fabric Loader 0.20.1+ and Fabric API 0.161.0+26.2 or newer<br>`hempdustry-fabric-2.1.0+26.2.jar` | NeoForge 26.2.0.93+<br>`hempdustry-neoforge-2.1.0+26.2.jar` |
-| **Minecraft 1.21.11** | Fabric Loader 0.18.2+ and Fabric API 0.139.4+1.21.11 or newer<br>`hempdustry-fabric-2.1.0+1.21.11.jar` | NeoForge 21.11.45+<br>`hempdustry-neoforge-2.1.0+1.21.11.jar` |
-| **Minecraft 1.21.1** | Fabric Loader 0.16.5+ and Fabric API 0.105.0+1.21.1 or newer<br>`hempdustry-fabric-2.1.0+1.21.1.jar` | NeoForge 21.1.209+<br>`hempdustry-neoforge-2.1.0+1.21.1.jar` |
+| **Minecraft 26.3** | Fabric Loader 0.20.1+ and Fabric API 0.165.0+26.3 or newer<br>`hempdustry-fabric-2.1.1+26.3.jar` | NeoForge 26.3.0.101+<br>`hempdustry-neoforge-2.1.1+26.3.jar` |
+| **Minecraft 1.21.11** | Fabric Loader 0.18.2+ and Fabric API 0.139.4+1.21.11 or newer<br>`hempdustry-fabric-2.1.1+1.21.11.jar` | NeoForge 21.11.45+<br>`hempdustry-neoforge-2.1.1+1.21.11.jar` |
+| **Minecraft 1.21.1** | Fabric Loader 0.16.5+ and Fabric API 0.105.0+1.21.1 or newer<br>`hempdustry-fabric-2.1.1+1.21.1.jar` | NeoForge 21.1.209+<br>`hempdustry-neoforge-2.1.1+1.21.1.jar` |
+| **Minecraft 26.2** (last build) | Fabric Loader 0.20.1+ and Fabric API 0.161.0+26.2 or newer<br>`hempdustry-fabric-2.1.1+26.2.jar` | NeoForge 26.2.0.93+<br>`hempdustry-neoforge-2.1.1+26.2.jar` |
+| **Minecraft 26.1.2** (last build) | Fabric Loader 0.20.1+ and Fabric API 0.155.3+26.1.2 or newer<br>`hempdustry-fabric-2.1.1+26.1.2.jar` | NeoForge 26.1.2.126+<br>`hempdustry-neoforge-2.1.1+26.1.2.jar` |
+
+Only 26.3, 1.21.11 and 1.21.1 keep getting updates. A last build works and stays up for download, but gets no more fixes ([FAQ](FAQ#which-versions-still-get-updates)).
 
 Both sides need **Java 21**, or **Java 25** on 26.x. NeoForge needs nothing else; Fabric needs [Fabric API](https://modrinth.com/mod/fabric-api).
 
-**Minecraft 1.18.2 and 1.16.5** run on **Forge** instead: `hempdustry-forge-2.1.0+1.18.2.jar` on Forge 40.3.12 or newer with Java 17, and `hempdustry-forge-2.1.0+1.16.5.jar` on Forge 36.2.39 or newer with Java 8. Their own pages are [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft); the config file and the command are the same there.
+**Minecraft 1.20.1** has a last build on Fabric and **Forge**: `hempdustry-fabric-2.1.1+1.20.1.jar` on Fabric Loader 0.15.11+ and Fabric API 0.92.2+1.20.1 or newer, or `hempdustry-forge-2.1.1+1.20.1.jar` on Forge 47.4.0 or newer, both with Java 17. **Minecraft 1.18.2 and 1.16.5** run on **Forge** instead, with a last build of 2.1.0: `hempdustry-forge-2.1.0+1.18.2.jar` on Forge 40.3.12 or newer with Java 17, and `hempdustry-forge-2.1.0+1.16.5.jar` on Forge 36.2.39 or newer with Java 8. Their own pages are [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft); the config file and the command are the same there.
 
-1. Set up a [Fabric](https://fabricmc.net/use/server/) or [NeoForge](https://neoforged.net/) server (Forge on 1.18.2 and 1.16.5) for your Minecraft version.
+1. Set up a [Fabric](https://fabricmc.net/use/server/) or [NeoForge](https://neoforged.net/) server (Forge on 1.20.1, 1.18.2 and 1.16.5) for your Minecraft version.
 2. Put the Hempdustry jar in the server's `mods/` folder, and on Fabric the Fabric API jar beside it.
 3. Start the server once. It writes `config/hempdustry.json` with every setting at its default.
 4. Give your players the same jar — same loader, same Minecraft version, same Hempdustry version — through a modpack or a download list.
@@ -194,7 +197,7 @@ Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-java/issues
 - `logs/latest.log`, and the crash report if there is one;
 - your `config/hempdustry.json` and any datapacks, if you changed either.
 
-Known issues in 2.1.0: Russian may show some of 2.1's new text in English; a hash spliff's name reads one level low (two buds and a pinch says II and gives III); a Redstone Vaporizer on a full inventory loses the Scorched Hemp its bowl leaves; and on Minecraft 1.21.1 a standing bong shows only its outline ([FAQ](FAQ#is-anything-known-to-be-wrong-in-210)).
+Known issues in 2.1.1: Russian may show some of 2.1's new text in English, and a hash spliff's name reads one level low (two buds and a pinch says II and gives III) ([FAQ](FAQ#is-anything-known-to-be-wrong-in-211)).
 
 ---
 

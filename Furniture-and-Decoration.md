@@ -109,7 +109,7 @@ The music is Nefuß's, licensed CC BY-NC-SA 4.0; the game shows the artist and t
 
 ## More to put on display
 
-- **Bongs stand up.** Right-click with an empty bong to stand it on a surface; sneak and right-click to put down a packed one. Break it and it comes back exactly as it went down. On Minecraft 1.21.1, 2.1.0 shows a standing bong as its outline only, a known issue ([Smoking Gear](Smoking-Gear#bong)).
+- **Bongs stand up.** Right-click with an empty bong to stand it on a surface; sneak and right-click to put down a packed one. Break it and it comes back exactly as it went down.
 - **A hashish bar is a block.** Set it down and cut pieces off it with a sword or a knife, and watch it shrink. [Hash and Concentrates](Hash-and-Concentrates).
 - **Space Cake** is placed and eaten a slice at a time, like vanilla's cake — every bite dosed. [Edibles](Edibles).
 - **The Hemp Shelf** shows whatever you put on it (Minecraft 1.21.11 and 26.x). [Building Blocks](Building-Blocks#hemp-shelf).

@@ -6,14 +6,14 @@ How to write a mod that works with Hempdustry 2: getting it into your build, the
 
 ## Getting the mod into your build
 
-Hempdustry 2.1 is built for each loader and each Minecraft version separately — eight jars on Fabric and NeoForge, the same features:
+Hempdustry 2.1 is built for each loader and each Minecraft version separately. The versions still developed, on Fabric and NeoForge, with the same features:
 
-| Loader | Minecraft 26.3 | Minecraft 26.2 | Minecraft 1.21.11 | Minecraft 1.21.1 |
-|---|---|---|---|---|
-| Fabric | `hempdustry-fabric-2.1.0+26.3.jar` | `hempdustry-fabric-2.1.0+26.2.jar` | `hempdustry-fabric-2.1.0+1.21.11.jar` | `hempdustry-fabric-2.1.0+1.21.1.jar` |
-| NeoForge | `hempdustry-neoforge-2.1.0+26.3.jar` | `hempdustry-neoforge-2.1.0+26.2.jar` | `hempdustry-neoforge-2.1.0+1.21.11.jar` | `hempdustry-neoforge-2.1.0+1.21.1.jar` |
+| Loader | Minecraft 26.3 | Minecraft 1.21.11 | Minecraft 1.21.1 |
+|---|---|---|---|
+| Fabric | `hempdustry-fabric-2.1.1+26.3.jar` | `hempdustry-fabric-2.1.1+1.21.11.jar` | `hempdustry-fabric-2.1.1+1.21.1.jar` |
+| NeoForge | `hempdustry-neoforge-2.1.1+26.3.jar` | `hempdustry-neoforge-2.1.1+1.21.11.jar` | `hempdustry-neoforge-2.1.1+1.21.1.jar` |
 
-On **Forge** there are two more, for Minecraft 1.18.2 and 1.16.5: `hempdustry-forge-2.1.0+1.18.2.jar` and `hempdustry-forge-2.1.0+1.16.5.jar`, with what those versions cannot hold left out ([Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)). (The 2.0.x releases were Fabric only, named `hempdustry-<version>+<minecraft>.jar`.) **Build against the jar of your own loader and Minecraft version.** A Fabric jar and a NeoForge jar are separate builds of the mod, and an addon compiled against one does not load against the other.
+The other versions have a last build, which an addon for them builds against: **26.2** and **26.1.2** on Fabric and NeoForge (`hempdustry-<loader>-2.1.1+26.2.jar`, `…+26.1.2.jar`), **1.20.1** on Fabric and Forge (`hempdustry-fabric-2.1.1+1.20.1.jar`, `hempdustry-forge-2.1.1+1.20.1.jar`), and **1.18.2** and **1.16.5** on Forge (`hempdustry-forge-2.1.0+1.18.2.jar`, `hempdustry-forge-2.1.0+1.16.5.jar`), with what those versions cannot hold left out ([Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)). (The 2.0.x releases were Fabric only, named `hempdustry-<version>+<minecraft>.jar`.) **Build against the jar of your own loader and Minecraft version.** A Fabric jar and a NeoForge jar are separate builds of the mod, and an addon compiled against one does not load against the other.
 
 ### The release jar (works today)
 
@@ -24,9 +24,9 @@ Download the jar for your loader from [GitHub releases](https://github.com/warlo
 ```gradle
 dependencies {
     // Compile against Hempdustry...
-    modCompileOnly files("libs/hempdustry-fabric-2.1.0+1.21.11.jar")
+    modCompileOnly files("libs/hempdustry-fabric-2.1.1+1.21.11.jar")
     // ...and load it in your development client and server. Fabric API is needed at run time too.
-    modLocalRuntime files("libs/hempdustry-fabric-2.1.0+1.21.11.jar")
+    modLocalRuntime files("libs/hempdustry-fabric-2.1.1+1.21.11.jar")
 }
 ```
 
@@ -44,8 +44,8 @@ configurations {
 }
 
 dependencies {
-    compileOnly files("libs/hempdustry-neoforge-2.1.0+1.21.11.jar")
-    localRuntime files("libs/hempdustry-neoforge-2.1.0+1.21.11.jar")
+    compileOnly files("libs/hempdustry-neoforge-2.1.1+1.21.11.jar")
+    localRuntime files("libs/hempdustry-neoforge-2.1.1+1.21.11.jar")
 }
 ```
 
@@ -61,7 +61,7 @@ To build against an unreleased version, or to get the sources jar beside the cla
 ./gradlew :fabric:publishToMavenLocal
 ```
 
-That publishes `com.warlonmhite.hempdustry:hempdustry-fabric:<version>`, with the version as the mod reports it (`2.1.0+1.21.11`), plus its sources:
+That publishes `com.warlonmhite.hempdustry:hempdustry-fabric:<version>`, with the version as the mod reports it (`2.1.1+1.21.11`), plus its sources:
 
 ```gradle
 repositories {
@@ -69,7 +69,7 @@ repositories {
 }
 
 dependencies {
-    modImplementation "com.warlonmhite.hempdustry:hempdustry-fabric:2.1.0+1.21.11"
+    modImplementation "com.warlonmhite.hempdustry:hempdustry-fabric:2.1.1+1.21.11"
 }
 ```
 
@@ -333,8 +333,8 @@ Much of what an addon wants needs no code at all, and these are as stable as the
 ## What you can rely on
 
 - **Frozen: the `com.warlonmhite.hempdustry.api` package, and the types its signatures name** — `SmokeContents` (and its `Entry`), `Strain` (and its `SmokeEffect`) and `Quality` — **with every public member they have.** From the release that ships it, each is additive-only: members and events may be added, never removed or re-shaped, deprecated bridges included. A release is checked against the last one for exactly this before it goes out.
-- **Within a loader.** Fabric's `HempdustryEvents` has been frozen since 2.0; the NeoForge events are frozen from their first public build, 2.1.0, and the Forge events from theirs, 2.1.0 on 1.18.2 and 1.16.5. They are different builds and the promise is about each loader's own: a Fabric, a NeoForge and a Forge jar are never interchangeable.
-- **The same API on every Minecraft version**, written for each one's names. On 1.18.2 and 1.16.5, which have no datapack registries for mods, a strain's `Holder` is the mod's own `com.warlonmhite.hempdustry.registry.Holder` and `effects(…)` takes a `java.util.Random`; and since item components came with Minecraft 1.20.5, the component data sits in the stack's tag under the same ids (`hempdustry:smoke_contents` …).
+- **Within a loader.** Fabric's `HempdustryEvents` has been frozen since 2.0; the NeoForge events are frozen from their first public build, 2.1.0, and the Forge events from theirs, 2.1.0 on 1.18.2 and 1.16.5 and 2.1.1 on 1.20.1. They are different builds and the promise is about each loader's own: a Fabric, a NeoForge and a Forge jar are never interchangeable.
+- **The same API on every Minecraft version**, written for each one's names. On 1.18.2 and 1.16.5, which have no datapack registries for mods, a strain's `Holder` is the mod's own `com.warlonmhite.hempdustry.registry.Holder` and `effects(…)` takes a `java.util.Random`; and on those and on 1.20.1, since item components came with Minecraft 1.20.5, the component data sits in the stack's tag under the same ids (`hempdustry:smoke_contents` …).
 - **Internal: everything else.** `ModItems`, `ModBlocks`, `ModComponents`, `ModStrains`, the smoking and edible code, the block entities, the platform layer — any of it may be renamed or rewritten in any release. **Please don't mixin into it**: a refactor on our side would then break your mod, which is the failure the API exists to prevent. If you need a hook the API does not have, [open an issue](https://github.com/warlon-mhite/hempdustry-java/issues) and ask for it.
 
 What is frozen beyond code — ids, block states, components, data formats, asset paths — is on [Stability Promise](Stability-Promise).

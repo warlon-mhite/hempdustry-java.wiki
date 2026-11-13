@@ -2,9 +2,9 @@
 
 How to grow hemp in the open: planting, how fast it grows, harvesting, trimming it for more buds, rubbing a ripe plant for charas, what stresses a plant and spoils its buds, and the bees, animals and creepers that take an interest in a field. For pots, hydroponics and lamps, see [Indoor Growing](Indoor-Growing); for the differences between the three strains, [Strains](Strains).
 
-**On this page:** [Quick start](#quick-start) · [Planting](#planting) · [How fast it grows](#how-fast-it-grows) · [Headroom](#headroom) · [Harvesting](#harvesting) · [Trimming](#trimming) · [Rubbing a ripe plant for charas](#rubbing-a-ripe-plant-for-charas) · [Stress and schwag in a field](#stress-and-schwag-in-a-field) · [Bees and animals](#bees-and-animals) · [Creepers](#creepers) · [The smell of a ripe plant](#the-smell-of-a-ripe-plant) · [Wild plants and flower pots](#wild-plants-and-flower-pots) · [Composting](#composting)
+**On this page:** [Quick start](#quick-start) · [Planting](#planting) · [How fast it grows](#how-fast-it-grows) · [Headroom](#headroom) · [Harvesting](#harvesting) · [Trimming](#trimming) · [Rubbing a ripe plant for charas](#rubbing-a-ripe-plant-for-charas) · [Stress and schwag in a field](#stress-and-schwag-in-a-field) · [Bees, animals and farmers](#bees-animals-and-farmers) · [Creepers](#creepers) · [The smell of a ripe plant](#the-smell-of-a-ripe-plant) · [Wild plants and flower pots](#wild-plants-and-flower-pots) · [Composting](#composting)
 
-Everything here is the same on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1, on Fabric and on NeoForge, except what is marked *Minecraft 26.2 and 26.3*. Times and odds are the mod's defaults; a server can speed growth up or slow it down ([Configuration](Configuration)).
+Everything here is the same on every Minecraft version, on Fabric, NeoForge and Forge, except what is marked *Minecraft 26.2 and 26.3* and what the older builds cannot hold ([Installation](Installation#which-file)). It describes 2.1.1; the last 1.18.2 and 1.16.5 builds are 2.1.0, without its farmers and its rules for other mods' farms. Times and odds are the mod's defaults; a server can speed growth up or slow it down ([Configuration](Configuration)).
 
 ![A homestead field: Purple Kush on the left and Lemon Haze on the right, each watered by a channel down the middle](images/screens/homestead-field.webp)
 
@@ -63,7 +63,9 @@ At M = 10 that is 1 in 3 for Purple Kush and 1 in 4 for Lemon Haze; at M = 5, 1 
 
 </details>
 
-**Bone meal** works, but more slowly than on wheat: each use grows the plant **one stage**, and **one use in three does nothing** (the bone meal is used up all the same). From seed to ripe that is about ten or eleven bone meal on average. Bone meal is refused, and kept, when the plant has no room to grow into its next stage, and on Beldía with no water. A bone meal step is a growth step like any other, so it counts for [stress](#stress-and-schwag-in-a-field) and for the plant's [record of the light it grew under](Indoor-Growing#the-light-record).
+**Bone meal** works, but more slowly than on wheat: each use grows the plant **one stage**, and **one use in three does nothing** (the bone meal is used up all the same). From seed to ripe that is about ten or eleven bone meal on average. Bone meal is refused, and kept, when the plant has no room to grow into its next stage, and on Beldía with no water. A bone meal step is a growth step like any other, so it counts for [stress](#stress-and-schwag-in-a-field) and for the plant's [record of the light it grew under](Indoor-Growing#the-light-record). It works on **any block of the plant**, top or bottom, and grows the whole plant from its root; so do other mods' fertilisers and growth tools.
+
+On **NeoForge** (and Forge on 1.20.1) hemp grows through the loader's crop-growth events, as vanilla crops do there, so a season or growth mod can hold it back.
 
 ## Headroom
 
@@ -81,6 +83,8 @@ A plant stuck at stage 3 can take the early trim but never flowers, so it never 
 ## Harvesting
 
 Break **any block of a ripe plant** — top or bottom — and the whole plant comes down and drops once. Any tool, or your hand, will do; Fortune raises every count, so a Fortune hoe is the tool of choice. A plant broken **before it is ripe** gives back one seed.
+
+**Whatever takes a plant down, the whole plant comes down.** A piston, flowing water, an explosion, a Farmer or another mod's harvester that breaks any block of a plant brings all of it down, and the harvest drops once, as if you had broken it. A harvester that takes only ripe crops leaves a plant alone until the whole of it is ripe. A right-click harvest mod harvests a plant from its bottom block and replants a fresh seedling, untrimmed and unrubbed, as one planted by hand.
 
 | A ripe plant gives | <img src="images/icons/indica_buds.png" width="32" height="32" alt=""> Purple Kush | <img src="images/icons/sativa_buds.png" width="32" height="32" alt=""> Lemon Haze | <img src="images/icons/beldia_buds.png" width="32" height="32" alt=""> Beldía |
 |---|---|---|---|
@@ -157,7 +161,7 @@ Indoors there are more ways to stress a plant — losing its light, a dry pot, a
 
 <img src="images/icons/schwag.png" width="32" height="32" alt=""> **Schwag**, the bud gone seedy and stemmy, also turns up **without** stress: **one ripe plant in fifty** gives one of its buds as schwag. **Any Fortune at all** prevents that (but not a stressed plant's spoiling). It smokes badly ([Smoking](Smoking)), the Decarboxylator takes it at half a bud ([Cannabutter](Cannabutter)), it rolls into a spliff, and it composts.
 
-## Bees and animals
+## Bees, animals and farmers
 
 **Bees pollinate hemp**, as they do wheat: a bee flying home with pollen now and then grows a plant beneath it by one stage, with vanilla's green sparkles. Your trims survive it. A bee's step is a growth step like any other — it reads the plant's light and takes the same chances of stress — and a plant a bee ripens in a pot or tray uses up the bed's water and food as usual. Nothing draws bees to hemp itself; they come for flowers, so keep a hive and a flower bed near the field. The wild plants are not flowers to a bee.
 
@@ -170,6 +174,8 @@ Indoors there are more ways to stress a plant — losing its light, a dry pot, a
 | Parrot | any hemp seeds | taming, as with wheat seeds (the *Pretty Polly* advancement) |
 | Chicken | any hemp seeds | breeding and leading |
 | Goat | <img src="images/icons/hemp_leaf.png" width="32" height="32" alt=""> **Hemp Leaf** | breeding and leading |
+
+**Farmer villagers grow hemp**, the way they grow wheat. A Farmer picks up Purple Kush and Lemon Haze seeds, plants them on the village farmland and harvests the ripe plant whole. Its plants follow the same light and stress rules as any in a field. Beldía it leaves alone: Beldía grows only on sand. (Not on 1.18.2 and 1.16.5, whose last build came before.) The seeds a Farmer takes are vanilla's `#minecraft:villager_plantable_seeds` ([Tags](Tags)).
 
 ## Creepers
 

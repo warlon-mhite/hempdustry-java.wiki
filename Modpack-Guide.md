@@ -2,7 +2,7 @@
 
 Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the mod hooks into the rest of a pack without a line of code — convention tags, pipes and hoppers, datapack recipes, loot, worldgen, compost and fuel, and quests. For pack makers. Every tag is listed on [Tags](Tags), every setting on [Configuration](Configuration).
 
-**On this page:** [Can I include it?](#can-i-include-it) · [Jars and dependencies](#jars-and-dependencies) · [Recipe viewers](#recipe-viewers) · [Hooks that need no code](#hooks-that-need-no-code) · [Pipes, hoppers and dispensers](#pipes-hoppers-and-dispensers) · [Balance](#balance) · [Recipes](#recipes) · [Loot injection](#loot-injection) · [Worldgen](#worldgen) · [Compost, fuel and fire](#compost-fuel-and-fire) · [Quests and advancements](#quests-and-advancements) · [Caveats](#caveats) · [Stability](#stability)
+**On this page:** [Can I include it?](#can-i-include-it) · [Jars and dependencies](#jars-and-dependencies) · [Recipe viewers](#recipe-viewers) · [Hooks that need no code](#hooks-that-need-no-code) · [Other mods it works with](#other-mods-it-works-with) · [Farms, harvesters and seasons](#farms-harvesters-and-seasons) · [Pipes, hoppers and dispensers](#pipes-hoppers-and-dispensers) · [Balance](#balance) · [Recipes](#recipes) · [Loot injection](#loot-injection) · [Worldgen](#worldgen) · [Compost, fuel and fire](#compost-fuel-and-fire) · [Quests and advancements](#quests-and-advancements) · [Caveats](#caveats) · [Stability](#stability)
 
 ## Can I include it?
 
@@ -12,16 +12,21 @@ Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the 
 
 | | Fabric | NeoForge |
 |---|---|---|
-| **Minecraft 26.3** | `hempdustry-fabric-2.1.0+26.3.jar` — Fabric Loader 0.20.1+, Fabric API 0.165.0+26.3 or newer | `hempdustry-neoforge-2.1.0+26.3.jar` — NeoForge 26.3.0.101+ |
-| **Minecraft 26.2** | `hempdustry-fabric-2.1.0+26.2.jar` — Fabric Loader 0.20.1+, Fabric API 0.161.0+26.2 or newer | `hempdustry-neoforge-2.1.0+26.2.jar` — NeoForge 26.2.0.93+ |
-| **Minecraft 1.21.11** | `hempdustry-fabric-2.1.0+1.21.11.jar` — Fabric Loader 0.18.2+, Fabric API 0.139.4+1.21.11 or newer | `hempdustry-neoforge-2.1.0+1.21.11.jar` — NeoForge 21.11.45+ |
-| **Minecraft 1.21.1** | `hempdustry-fabric-2.1.0+1.21.1.jar` — Fabric Loader 0.16.5+, Fabric API 0.105.0+1.21.1 or newer | `hempdustry-neoforge-2.1.0+1.21.1.jar` — NeoForge 21.1.209+ |
+| **Minecraft 26.3** | `hempdustry-fabric-2.1.1+26.3.jar` — Fabric Loader 0.20.1+, Fabric API 0.165.0+26.3 or newer | `hempdustry-neoforge-2.1.1+26.3.jar` — NeoForge 26.3.0.101+ |
+| **Minecraft 1.21.11** | `hempdustry-fabric-2.1.1+1.21.11.jar` — Fabric Loader 0.18.2+, Fabric API 0.139.4+1.21.11 or newer | `hempdustry-neoforge-2.1.1+1.21.11.jar` — NeoForge 21.11.45+ |
+| **Minecraft 1.21.1** | `hempdustry-fabric-2.1.1+1.21.1.jar` — Fabric Loader 0.16.5+, Fabric API 0.105.0+1.21.1 or newer | `hempdustry-neoforge-2.1.1+1.21.1.jar` — NeoForge 21.1.209+ |
+| **Minecraft 26.2** · last build | `hempdustry-fabric-2.1.1+26.2.jar` — Fabric Loader 0.20.1+, Fabric API 0.161.0+26.2 or newer | `hempdustry-neoforge-2.1.1+26.2.jar` — NeoForge 26.2.0.93+ |
+| **Minecraft 26.1.2** · last build | `hempdustry-fabric-2.1.1+26.1.2.jar` — Fabric Loader 0.20.1+, Fabric API 0.155.3+26.1.2 or newer | `hempdustry-neoforge-2.1.1+26.1.2.jar` — NeoForge 26.1.2.126+ |
 
-On **Forge**: `hempdustry-forge-2.1.0+1.18.2.jar` (Minecraft 1.18.2, Forge 40.3.12+) and `hempdustry-forge-2.1.0+1.16.5.jar` (Minecraft 1.16.5, Forge 36.2.39+), made above all to keep Hemp-Craft and GanjaCraft worlds ([Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)). This page is written for the newer builds; what differs on those two is under [Caveats](#caveats).
+**Minecraft 1.20.1** (last build) runs on Fabric and on **Forge**: `hempdustry-fabric-2.1.1+1.20.1.jar` (Fabric Loader 0.15.11+, Fabric API 0.92.2+1.20.1 or newer) and `hempdustry-forge-2.1.1+1.20.1.jar` (Forge 47.4.0+), with the same content as 1.21.1.
+
+On **Forge** there are also `hempdustry-forge-2.1.0+1.18.2.jar` (Minecraft 1.18.2, Forge 40.3.12+) and `hempdustry-forge-2.1.0+1.16.5.jar` (Minecraft 1.16.5, Forge 36.2.39+), their last builds, made above all to keep Hemp-Craft and GanjaCraft worlds ([Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft)). This page is written for the newer builds; what differs on those two is under [Caveats](#caveats).
+
+**Only 26.3, 1.21.11 and 1.21.1 still get updates.** 26.2, 26.1.2 and 1.20.1 end with 2.1.1, and 1.18.2 and 1.16.5 with 2.1.0: their files stay up and keep working, but get no more fixes. A new pack is best built on one of the three.
 
 - **One jar, on the client and on the server.** It is required on both; a player without it cannot join.
-- **Java 21, or 25 on 26.x** (17 on 1.18.2, 8 on 1.16.5). On NeoForge and Forge the mod needs nothing else; on Fabric only Fabric API.
-- **The builds have the same features**, bar two blocks 1.21.1 has no place for, the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6), the few things only 26.2 and 26.3 have ([Minecraft 26.x](Minecraft-26.x)), and what Minecraft 1.18.2 and 1.16.5 cannot hold (listed on their pages).
+- **Java 21, or 25 on 26.x** (17 on 1.20.1 and 1.18.2, 8 on 1.16.5). On NeoForge and Forge the mod needs nothing else; on Fabric only Fabric API.
+- **The builds have the same features**, bar two blocks 1.21.1 and 1.20.1 have no place for, the **Hemp Shelf** (shelves arrived in 1.21.9) and the **Hemp Harness** (the happy ghast arrived in 1.21.6), the few things only 26.x has ([Minecraft 26.x](Minecraft-26.x); 26.1.2 goes without the footbag, powdery mildew and jelly legs, which need 26.2), and what Minecraft 1.18.2 and 1.16.5 cannot hold (listed on their pages).
 - **Ship a config with `"updateCheck": false`** in its `client` section. Otherwise each player's game asks once on start-up whether a newer Hempdustry exists and says so in chat — an update your players cannot take until you ship it. A file holding just that is enough; the mod fills in the rest (the **For a modpack** preset on the [config builder](https://hempdustry.fun/#config-builder) writes it, along with anything else you want to change):
 
 ```json
@@ -40,8 +45,10 @@ Optional, and the mod loads none of its viewer code unless the viewer is there.
 |---|---|---|---|
 | Minecraft 26.3 | yes | yes (on NeoForge, Architectury API 22.0.5 or newer: 22.0.3 stops NeoForge 26.3 from starting) | — |
 | Minecraft 26.2 | yes | Fabric only | — |
+| Minecraft 26.1.2 | yes | yes (with Architectury API) | — |
 | Minecraft 1.21.11 | yes | yes | — (EMI has never been released past 1.21.1) |
 | Minecraft 1.21.1 | yes | yes | yes |
+| Minecraft 1.20.1 | yes | yes (on Forge, with Architectury and Cloth Config) | yes |
 | Minecraft 1.18.2 | yes (JEI 10) | yes (REI 8, with Architectury and Cloth Config) | — |
 | Minecraft 1.16.5 | yes (JEI 7) | — | — |
 
@@ -55,7 +62,7 @@ Add an item or block to one of these tags in a datapack, or with your pack's tag
 
 | Tag | Put in it… | …and |
 |---|---|---|
-| `#c:fertilizers` | another mod's fertiliser | it feeds a **Grow Pot** and a **Hydro Tray**, one charge each — an alternative to bone meal, never an upgrade |
+| `#c:fertilizers`, or `#hempdustry:fertilizers` | another mod's fertiliser | it feeds a **Grow Pot** and a **Hydro Tray**, one charge each — an alternative to bone meal, never an upgrade. The mod's own tag already holds Immersive Engineering's fertiliser and Farming for Blockheads' three, which are not in the loader tag (not on 26.2) |
 | `#c:sands` | another mod's sand | **Beldía** can be planted on it, and generates on it (through `#hempdustry:beldia_soil`) |
 | `#c:tools/knife` | a cooking mod's knife | it cuts a **Hashish Bar** (through `#hempdustry:hash_cutters`, beside every sword) |
 | `#c:buckets/milk` | another mod's milk bucket | it can be poured into the **Infuser**, and goes into bhang and Space Cake (through `#hempdustry:milk_buckets`) |
@@ -66,9 +73,37 @@ Add an item or block to one of these tags in a datapack, or with your pack's tag
 | `#hempdustry:siftable/flower`, `/resinous`, `/trim`, `/kief` | another mod's buds or trim | the **Sifting Box** takes it, at that tag's rate |
 | `#hempdustry:hemp_crops` | another mod's hemp plant | creepers are drawn to it, and the trimming advancement counts it |
 
-And the other way, the mod files its own items under the convention tags so your other mods' recipes find them: **Hemp Fiber** as `#c:strings`, **Hemp Canvas** as `#c:leathers`, the buds and the **Hemp Leaf** as `#c:crops/hemp`, and the **Hemp Brick**, the **Hemp Bale**, hempcrete, the **Bucket of Hemp Milk**, the outfit, the discs and the food under theirs. The full list, and the vanilla tags the mod joins, is on [Tags](Tags).
+And the other way, the mod files its own items under the convention tags so your other mods' recipes find them: **Hemp Fiber** as `#c:strings`, `#c:fiber_hemp` and `#c:fiber`, every hemp seed as `#c:seeds`, **Hemp Flour** as `#c:flour`, the **Bucket of Hemp Milk** as `#c:milk`, **Toasted Hemp Seeds** as `#c:nuts`, **Hemp Canvas** as `#c:leathers`, the buds and the **Hemp Leaf** as `#c:crops/hemp`, and the **Hemp Brick**, the **Hemp Bale**, hempcrete, the **Bucket of Hemp Milk**, the outfit, the discs and the food under theirs. The full list, and the vanilla tags the mod joins, is on [Tags](Tags).
 
-> **Note:** the dosed edibles are in `#c:foods` on purpose — they are food. A pack's auto-feeder may well feed a player a Space Brownie.
+> **Note:** the dosed edibles are in `#c:foods` on purpose — they are food. A pack's auto-feeder may well feed a player a Space Brownie. Nothing activated is in an ingredient tag, though: Cannabutter is never taken for butter, nor bhang for milk, so another mod's cooking never spends them by accident.
+
+The hemp **Canvas**, the four **outfit** pieces and **Paper** take any fibre in `#c:fiber_hemp`, so Immersive Engineering's hemp fibre works in them too. *Not on 26.2 or 1.20.1, whose recipes take Hemp Fiber itself; and on 26.2 the seed, fibre, flour, milk and nut tags are not filled.*
+
+## Other mods it works with
+
+With these mods in the pack, Hempdustry adds its hemp to them by itself. Each file loads only when its mod is there, so a pack without them sees none of it. Each loads on either loader where that mod exists.
+
+| Mod | What it gets | On |
+|---|---|---|
+| **Farmer's Delight** (Farmer's Delight Refabricated on Fabric) | the cutting board, with a knife, strips a **Hemp Stem** into 4 **Hemp Fiber** and a **Retted Hemp Stem** into 6, each with a 1 in 4 chance of a stick; two fibre stacked in the grid make 4 of its rope | 26.3, 26.1.2, 1.21.11, 1.21.1 |
+| **Silent Gear** (NeoForge) | **Hemp Fiber** is a cord and a binding material | 26.1.2, 1.21.11, 1.21.1 |
+| **Bibliocraft** | its cookie jar holds the **Space Cookie** | 26.1.2, 1.21.1 |
+| **Forbidden Arcanus** | its magical farmland doubles the buds but not the seeds, as it spares vanilla's seeds | 26.1.2, 1.21.1 |
+| **Create** | the mixer makes **Hempcrete** as it is really made: 2 Hemp Stem, 1 limestone and 250 mB of water give 2. The fan's washing rets a Hemp Stem and washes Decarboxylated Hemp. The millstone grinds any hemp seed into Hemp Flour (a 1 in 4 chance of a second). The crusher breaks a Retted Hemp Stem into 6 fibre (half the time 7), and a retted stem goes into cardboard pulp. The saw strips a Hemp Stem into its 4 fibre rather than into planks | 1.21.1; on 1.20.1 the saw alone |
+| **Immersive Engineering** | the Garden Cloche grows every strain; the Squeezer presses any hemp seed into 120 mB of plant oil; the Crusher breaks a Retted Hemp Stem into 6 fibre (half the time 7); its fertiliser feeds a Grow Pot | 1.21.1 |
+| **Botany Pots** | grows every strain | 1.21.1 |
+| **Mekanism** | the Crusher turns a bud, a Hemp Leaf or a Hemp Stem into 2 bio fuel. MoreMachine's planting station grows a strain's bud from its seed, with nutrient solution, and gives the seed back four times in five | 1.21.1 |
+| **Supplementaries** | three fibre stacked make 3 of its rope, seven fibre around a string make its sack, and the Hemp Stem counts as straw for daub | 1.21.1 |
+| **Farming for Blockheads** | its red, green and yellow fertilisers feed a Grow Pot or a Hydro Tray, one charge each, like bone meal | 26.3, 26.1.2, 1.21.11, 1.21.1 |
+
+A **Garden Cloche or a Botany Pot** gives, each cycle, two Hemp Stem, a bud two times in three and a seed one time in four. The leaves, the trim and the kief still need a real plant.
+
+## Farms, harvesters and seasons
+
+- **A tall plant stays whole.** Hemp is two or three blocks tall, and every block of it answers for the whole plant: a harvester that takes ripe crops waits until the whole plant is ripe; whatever breaks any block of it — a farmer, a harvester, a piston, water, an explosion — brings all of it down and the harvest drops once; bone meal, fertilisers and growth soils grow it from its root, trims and light record kept; a replanting harvester or right-click harvest starts a fresh seedling, untrimmed. [Growing Hemp](Growing-Hemp#harvesting) has the plant's own rules.
+- **Farmer villagers** pick up Purple Kush and Lemon Haze seeds and farm them as they do wheat, on every version and loader but 1.18.2 and 1.16.5. Beldía, which grows only on sand, they leave alone.
+- **Season and growth mods.** On NeoForge, and on Forge for 1.20.1, hemp grows through the loader's crop-growth events as vanilla crops do there, so a season mod can slow it or stop it. On every loader the config's `cropGrowthMultiplier` scales it ([Configuration](Configuration)).
+- **On Minecraft 26.x**, any soil another mod puts in Minecraft's crop tags takes hemp seeds ([Minecraft 26.x](Minecraft-26.x#hemp-on-other-mods-farmland)).
 
 ## Pipes, hoppers and dispensers
 
@@ -102,7 +137,7 @@ Not reachable without code: each strain's base growth speed, the machines' base 
 
 ## Recipes
 
-Every recipe is a datapack recipe in `data/hempdustry/recipe/`, so KubeJS, CraftTweaker or a plain datapack can add, remove or replace any of them by id or by type.
+Every recipe is a datapack recipe in `data/hempdustry/recipe/`, so KubeJS, CraftTweaker or a plain datapack can add, remove or replace any of them by id or by type. On 1.21.1 and 26.1.2, KubeJS's `replaceInput` and `replaceOutput` also reach inside the mod's own recipe types — the Decarboxylator, the Infuser, the Hemp Press, and the infused and bucket-carrying grid recipes — and on 26.1.2 so do KubeGroovy's.
 
 | Type | What it is | Fields |
 |---|---|---|

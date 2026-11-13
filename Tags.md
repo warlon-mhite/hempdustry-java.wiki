@@ -39,6 +39,7 @@ The mod's own tags. Each one is an integration hook: put an item or block in it 
 | `#hempdustry:siftable/resinous` | **Beldía Buds** | the Sifting Box: two levels each, so four fill it | Resinous Siftable Flower |
 | `#hempdustry:siftable/trim` | **Hemp Leaf** | the Sifting Box: a 15% chance of a level each, about 47 to fill it | Siftable Trim |
 | `#hempdustry:siftable/kief` | **Kief** | the Sifting Box's second, finer pass: a 25% chance of a level each, giving **Filtered Kief** at about three to one | Siftable Kief |
+| `#hempdustry:fertilizers` | `#c:fertilizers`, Immersive Engineering's fertiliser and Farming for Blockheads' red, green and yellow fertilisers, all optional | what feeds a **Grow Pot** or a **Hydro Tray**, one charge each whatever it is. On 1.20.1 it holds bone meal, `#c:fertilizers` and `#forge:fertilizers`. *Not on 26.2*, which reads `#c:fertilizers` directly | Fertilizers |
 | `#hempdustry:hash_cutters` | `#minecraft:swords` and `#c:tools/knife`, both optional | what cuts a **Hashish Bar** or a **Filtered Hashish Bar** into pieces; the advancement *Cloud Nine*. Shears are left out on purpose: in this mod they trim plants | Hash Cutters |
 
 The three plant tags (`flower`, `resinous`, `trim`) are sifted dry into kief or washed in iced water into bubble hash; the rates above are the dry ones, and the ice around a wash scales them. Plant matter and kief never share a screen. Bubble hash and filtered kief are in no siftable tag: they are already the clean end of their road.
@@ -88,6 +89,12 @@ Convention tags, so another mod's recipes and machines find hemp without either 
 | `#c:concretes` (item and block) | **Block of Hempcrete** | |
 | `#c:concrete_powders` (item) | **Block of Hempcrete Powder** | |
 | `#c:strings` | **Hemp Fiber** | |
+| `#c:fiber_hemp` | **Hemp Fiber** | Industrial Hemp Fibers |
+| `#c:fiber/hemp`, in `#c:fiber` | **Hemp Fiber** | Hemp Fibers |
+| `#c:seeds` | `#hempdustry:hemp_seeds`: the seeds of all three strains | |
+| `#c:flour/hempflour`, in `#c:flour` | **Hemp Flour** | Hemp Flour |
+| `#c:milk/hempmilk`, in `#c:milk` | **Bucket of Hemp Milk** | Hemp Milk |
+| `#c:nuts/hempseeds`, in `#c:nuts` | **Toasted Hemp Seeds** | Hemp Seeds |
 | `#c:leathers` | **Hemp Canvas** | |
 | `#c:buckets/milk` | **Bucket of Hemp Milk** | |
 | `#c:armors` | **Hemp Beanie**, **Hemp Shirt**, **Hemp Harem Pants**, **Flip Flops** | |
@@ -97,7 +104,22 @@ Convention tags, so another mod's recipes and machines find hemp without either 
 | `#c:foods/soup` | **Siemieniotka** | |
 | `#c:foods/edible_when_placed` | **Space Cake** | |
 
-The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not, just as vanilla's milk bucket is not.
+The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not, just as vanilla's milk bucket is not. Nothing activated joins an ingredient tag: Cannabutter is not butter and bhang is not milk to another mod's recipes.
+
+The seed, fibre, flour, milk and nut tags are *not on Minecraft 26.2*.
+
+### Other mods' tags
+
+Filled only for the mod named; each entry is ignored without it.
+
+| Tag | Holds | What it does | On |
+|---|---|---|---|
+| `#bibliocraft:cookie_jar_cookies` | **Space Cookie** | Bibliocraft's cookie jar takes it | 26.1.2, 1.21.1 |
+| `#forbidden_arcanus:magical_farmland_blacklisted` | `#hempdustry:hemp_seeds` | magical farmland does not double the seeds (the buds still double) | 26.1.2, 1.21.1 |
+| `#create:pulpifiable` | **Retted Hemp Stem** | Create makes cardboard pulp from it | 1.21.1 |
+| `#supplementaries:straw` | **Hemp Stem** | Supplementaries takes it as straw for daub | 1.21.1 |
+
+The recipes the mod adds to other mods are on [Modpack Guide](Modpack-Guide#other-mods-it-works-with).
 
 ## Vanilla tags it joins
 
@@ -112,6 +134,7 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 | `#minecraft:leaves` (block) | **Block of Hemp Leaves** | shears break it fast, a hoe or sword too, and a growing tree replaces it, as with any leaves |
 | `#minecraft:goat_food` | **Hemp Leaf** | breeds, leads and grows goats |
 | `#minecraft:chicken_food`, `#minecraft:parrot_food` | `#hempdustry:hemp_seeds` | breeds chickens; tames parrots |
+| `#minecraft:villager_plantable_seeds` | **Purple Kush Seeds**, **Lemon Haze Seeds** | farmer villagers pick them up and plant them on farmland. Beldía is left out: it grows only on sand |
 
 ### Mining
 
@@ -162,7 +185,8 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 | Tag | Read for | Who defines it |
 |---|---|---|
 | `#c:tools/shear` | what trims a plant and rubs charas off it; *Trim Season* | the loaders, on every version |
-| `#c:fertilizers` | what feeds a Grow Pot or Hydro Tray (bone meal and any mod's fertiliser) | the loaders, on every version |
+| `#c:fertilizers` | through `#hempdustry:fertilizers` (directly on 26.2): what feeds a Grow Pot or Hydro Tray (bone meal and any mod's fertiliser) | the loaders, on every version |
+| `#c:fiber_hemp` | the **Hemp Canvas**, the four outfit pieces and **Paper**: any mod's hemp fibre makes them. *Not on 26.2 or 1.20.1* | the mod itself, and Immersive Engineering |
 | `#c:sands` | through `#hempdustry:beldia_soil`: Beldía's ground | NeoForge, and Fabric on 1.21.11 — **not** Fabric API 0.105.0 on 1.21.1 |
 | `#c:buckets/milk` | through `#hempdustry:milk_buckets`: the Infuser's milk | the loaders, on every version |
 | `#c:tools/knife` | through `#hempdustry:hash_cutters`: cutting a hash bar | no loader; cooking mods that add knives |
@@ -197,6 +221,16 @@ The dosed edibles are food and are filed as food. The Bucket of Hemp Milk is not
 - **No Hemp Shelf and no Hemp Harness**, so no `#minecraft:wooden_shelves`, `#minecraft:harnesses` or `#minecraft:can_equip_harness` entries, and no shelf in `#minecraft:non_flammable_wood`.
 - **Wild Lemon Haze reads `#minecraft:dead_bush_may_place_on`**, the older name of the same idea.
 - **Fabric API 0.105.0 has no `#c:sands` and no `#c:is_lush`.** Beldía still grows on Sand and Red Sand, which `#hempdustry:beldia_soil` names directly, and wild Purple Kush still finds the lush caves, which its cave tag names directly. A newer Fabric API, NeoForge, or a mod that defines the tag brings the rest in.
+
+## On Minecraft 1.20.1
+
+The same tags as on 1.21.1, filled the same way, except:
+
+- **The folders are `tags/blocks/` and `tags/items/`**, the names 1.20.1 uses.
+- **Forge's own convention tags are filled too**, on both loaders: `#forge:seeds` (every hemp seed), `#forge:fiber_hemp` and `#forge:string` (Hemp Fiber), `#forge:leather` (Hemp Canvas), `#forge:crops/hemp` (in `#forge:crops`), `#forge:storage_blocks/hemp` (in `#forge:storage_blocks`) and `#forge:armors`. The Bucket of Hemp Milk is in `#c:milk_buckets` too.
+- **`#hempdustry:shears`** (Shears, `#c:tools/shear`, `#c:shears` and `#forge:shears`) is what trims a plant, and **`#hempdustry:fertilizers`** holds bone meal, `#c:fertilizers` and `#forge:fertilizers`.
+- **These vanilla tags are not joined**, as 1.20.1 does not have them: `chicken_food`, `parrot_food`, `goat_food`, `dyeable`, `chest_armor`, `leg_armor` and the `enchantable/` tags.
+- **No Hemp Shelf and no Hemp Harness**, as on 1.21.1, and none of the other mods' tags above.
 
 ## On the Forge builds for Minecraft 1.18.2 and 1.16.5
 

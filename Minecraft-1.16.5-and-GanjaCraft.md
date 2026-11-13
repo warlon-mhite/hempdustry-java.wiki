@@ -10,6 +10,7 @@ Hempdustry 2 on **Minecraft 1.16.5, for Forge**, and how it opens a **GanjaCraft
 |---|---|
 | **The file** | `hempdustry-forge-2.1.0+1.16.5.jar` |
 | **Runs on** | Minecraft 1.16.5, Forge 36.2.39 or newer, Java 8 |
+| **Updates** | none: 2.1.0 is the last build for 1.16.5. It stays up for bringing GanjaCraft worlds over; a converted world moves up to a newer Minecraft to keep getting fixes ([below](#moving-on-to-a-newer-minecraft)) |
 | **Content** | Hempdustry 2.1, except for the few things Minecraft 1.16.5 cannot hold ([below](#what-1165-does-not-have)) |
 | **GanjaCraft worlds** | every GanjaCraft build for Forge 1.16.5 (BETA v0.4, v0.5, v0.5.1 and 1.0.0 to 1.0.6) opens as a Hempdustry world. There is no separate tool: the mod converts the world itself as it loads |
 | **Recipe viewer** | JEI. There is no REI or EMI for this version of the mod |
@@ -165,7 +166,7 @@ Everything else is there and plays the same: all three strains, trimming, indoor
 
 A 1.16.5 world, a converted GanjaCraft world included, can be taken to a newer Minecraft like any other ([Installation](Installation#moving-a-world-to-a-newer-minecraft)). Back it up first. Every route has been tried with a full GanjaCraft 1.0.6 world: straight to NeoForge 1.21.1, 1.21.11, 26.2 or 26.3, or one version at a time. Everything came through.
 
-> **Wait for Hempdustry 2.1.1 on the newer Minecraft**, the coming patch ([Roadmap](Roadmap)). 2.1.0 opens the world but does not read what a packed spliff, bong or pipe saved on 1.16.5, so those come out empty.
+> **Use Hempdustry 2.1.1 or newer on the newer Minecraft.** 2.1.0 there opens the world but does not read what a packed spliff, bong or pipe saved on 1.16.5, so those come out empty. 26.3, 1.21.11 and 1.21.1 are the versions that keep getting updates.
 
 ## For servers and pack makers
 

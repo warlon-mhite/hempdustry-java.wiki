@@ -363,7 +363,7 @@ B = that strain's buds · H = the pinch · P = Paper → a **Spliff** of that st
 
 A joint needs something to burn, so there is no spliff of hash alone, and the loose powders and rosin don't roll. Pairing a bud with a pinch lifts the bud's helpful effects a level: one bud and a pinch reach II, two buds and a pinch III. [Smoking Gear](Smoking-Gear) has the spliff in full.
 
-> **Note:** a known issue in 2.1.0 — a hash spliff's name reads one level low: two buds and a pinch says II and gives III.
+> **Note:** a known issue — a hash spliff's name reads one level low: two buds and a pinch says II and gives III.
 
 ## Smoking hash
 

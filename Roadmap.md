@@ -2,19 +2,21 @@
 
 What is out now, and what Hempdustry hopes to add after it. Everything past the current release is a plan, not a promise: there are no dates, and each thing is ready when it's ready.
 
-## Now: 2.1.0
+## Now: 2.1.1
 
-**2.1.0 is the current release**, for Fabric and NeoForge on Minecraft 1.21.11 and 1.21.1 (and since November on 26.2 and 26.3), and for Forge on 1.18.2 and 1.16.5, which open [Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [GanjaCraft](Minecraft-1.16.5-and-GanjaCraft) worlds. It brings hash and the extraction bench (the Sifting Box, the Hemp Press, rosin and moon rocks), the Redstone Vaporizer, indoor growing, Beldía, glass bongs you can set down, schwag and stressed plants, the Hemp Bed, Hemp Parquet and more to build with, an outfit worth wearing, eighteen new advancements, and the NeoForge builds. The [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md) has the full list, and [Installation](Installation) says which download you need.
+**2.1.1 is the current release**, out on 13 November 2026 for Fabric and NeoForge on Minecraft 26.3, 1.21.11 and 1.21.1, which keep getting updates. It is the first patch of 2.1: farmer villagers grow hemp, hemp plants hold up under other mods' harvesters, fertilisers and soils, and the first hooks for the mods of a pack ([changelog](https://github.com/warlon-mhite/hempdustry-java/releases/tag/v2.1.1)).
 
-On **Minecraft 26.2 and 26.3** the same release comes with a few extras that need the newer game: a [footbag, jelly legs, powdery mildew](Minecraft-26.x) and more.
+It is also the **last build** for Minecraft **26.2**, **26.1.2** (Fabric and NeoForge) and **1.20.1** (Fabric and Forge), and **2.1.0** is the last for **1.18.2** and **1.16.5** on Forge, which open [Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) and [GanjaCraft](Minecraft-1.16.5-and-GanjaCraft) worlds. Those builds stay up for download but get no more fixes.
+
+**2.1** itself brings hash and the extraction bench (the Sifting Box, the Hemp Press, rosin and moon rocks), the Redstone Vaporizer, indoor growing, Beldía, glass bongs you can set down, schwag and stressed plants, the Hemp Bed, Hemp Parquet and more to build with, an outfit worth wearing, eighteen new advancements, and the NeoForge builds. The [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md) has the full list, and [Installation](Installation) says which download you need.
+
+On **Minecraft 26.x** the same release comes with a few extras that need the newer game: a [footbag, jelly legs, powdery mildew](Minecraft-26.x) and more.
 
 Whatever comes next will keep the [Stability Promise](Stability-Promise): your 2.1 world opens on every later version.
 
 ## Next
 
-- **2.1.1**, a patch, for Fabric and NeoForge on Minecraft 26.3, 26.2, 1.21.11 and 1.21.1. It is not the same everywhere: each version's changelog says what it fixes there. On **Minecraft 26.2** it is the last build; 26.3 has the same features, so move up when you can.
 - **2.2.0**, for Fabric and NeoForge on Minecraft 26.3, 1.21.11 and 1.21.1, with the first of the new strains below.
-- **The 1.18.2 and 1.16.5 builds** keep getting fixes, the world import above all, but not 2.2's new content.
 
 ## After that
 
@@ -37,7 +39,7 @@ And villages and illagers:
 | **Illagers** | The odd stoned pillager, a witch you can share a smoke with, and custom illagers who aren't all enemies. |
 | **New structures** | A shady indoor grow run by illagers, full of stressed plants and stolen extraction gear. |
 
-None of these is in 2.1.0. Names, details and order can all change before anything ships.
+None of these is in 2.1.1. Names, details and order can all change before anything ships.
 
 ## Someday
 

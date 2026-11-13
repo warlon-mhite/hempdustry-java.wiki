@@ -1,2 +1,2 @@
-Hempdustry 2 by Warlon Mhite · Documents version 2.1.0 · Code [AGPL-3.0](https://github.com/warlon-mhite/hempdustry-java/blob/master/LICENSE), art and music [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Discord](https://discord.gg/2UBEb8PzD3) · [Report a bug](https://github.com/warlon-mhite/hempdustry-java/issues)
+Hempdustry 2 by Warlon Mhite · Documents version 2.1.1 · Code [AGPL-3.0](https://github.com/warlon-mhite/hempdustry-java/blob/master/LICENSE), art and music [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Discord](https://discord.gg/2UBEb8PzD3) · [Report a bug](https://github.com/warlon-mhite/hempdustry-java/issues)
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

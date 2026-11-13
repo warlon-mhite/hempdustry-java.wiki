@@ -100,7 +100,7 @@ The exact rules:
 
 A two-Lemon-Haze hash spliff with Hashish, for instance, is Speed III and Haste III with Weakness II and Hunger II, plus the hash's Night Vision, Resistance I and Slowness I, for 45 seconds.
 
-> **Known issue in 2.1.0:** a hash spliff's name reads one level low. Two buds and a pinch says **Lemon Haze Spliff II** and gives III; one bud and a pinch shows no numeral and gives II. The italic line under the name says which hash is in it.
+> **Known issue:** a hash spliff's name reads one level low. Two buds and a pinch says **Lemon Haze Spliff II** and gives III; one bud and a pinch shows no numeral and gives II. The italic line under the name says which hash is in it.
 
 Hash spliff recipes are on [Smoking Gear](Smoking-Gear#spliff); making hash, rosin and moon rocks is on [Hash and Concentrates](Hash-and-Concentrates). A server can move the ceiling with `maxBuffLevel`: pairing always goes one past it, and never past `maxLevel`.
 

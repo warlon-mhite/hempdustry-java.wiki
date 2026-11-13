@@ -31,7 +31,11 @@ The first build takes a while: it downloads and decompiles Minecraft for both lo
 
 ## The Minecraft versions
 
-Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge, and for **1.18.2** and **1.16.5** on Forge ([below](#the-forge-lines)). Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub. What differs:
+Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge, and for **1.18.2** and **1.16.5** on Forge ([below](#the-forge-lines)). Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub.
+
+**Development happens on the 26.3, 1.21.11 and 1.21.1 lines.** The others ended with their last build: they stay in the repository and still build, but take no more changes. That is the 26.2 line and the two Forge lines below, and two lines with no table here: **26.1.2** (`26.1.2-2.1`, Fabric and NeoForge, Java 25, laid out and built like the 26.2 line) and **1.20.1** (`1.20.1-2.1`, Fabric and Forge as `fabric/` and `forge/`, compiled to Java 17 with Gradle on 21); each one's `gradle.properties` has its versions.
+
+What differs:
 
 | | 26.3 line | 26.2 line | 1.21.11 line | 1.21.1 line |
 |---|---|---|---|---|
@@ -44,7 +48,7 @@ Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each o
 | Content only this line has | the [26.x extras](Minecraft-26.x) | the [26.x extras](Minecraft-26.x) | — | — |
 | How a game test is written | a function plus a `test_instance` file | a function plus a `test_instance` file | a function plus a `test_instance` file | an `@GameTest` method |
 
-The loader versions are both what the mod is built against and the oldest it supports; `gradle.properties` holds them all. A change usually belongs on every line. If you only built and tested one, say so in your pull request.
+The loader versions are both what the mod is built against and the oldest it supports; `gradle.properties` holds them all. A change usually belongs on every developed line. If you only built and tested one, say so in your pull request.
 
 ### The Forge lines
 

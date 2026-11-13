@@ -10,6 +10,7 @@ Hempdustry 2 on **Minecraft 1.18.2, for Forge**, and how it opens a **Hemp-Craft
 |---|---|
 | **The file** | `hempdustry-forge-2.1.0+1.18.2.jar` |
 | **Runs on** | Minecraft 1.18.2, Forge 40.3.12 or newer, Java 17 |
+| **Updates** | none: 2.1.0 is the last build for 1.18.2. It stays up for bringing Hemp-Craft and GanjaCraft worlds over |
 | **Content** | Hempdustry 2.1, except for the few things Minecraft 1.18.2 cannot hold ([below](#what-1182-does-not-have)). Copper, amethyst, the Tinted Bong, goats and wild hemp in lush caves are all there |
 | **Worlds that open** | Hemp-Craft (all three of its builds) and GanjaCraft for Forge 1.16.5. There is no separate tool: the mod converts the world itself |
 | **Recipe viewer** | JEI 10 or REI 8 (REI with Architectury and Cloth Config). There is no EMI for this version |

@@ -93,9 +93,9 @@ That is on purpose. A creeper is green and so is a grown hemp field, so now and 
 
 Wall and light a big field, or grow under glass. A server owner can turn it off with `creepersSeekHemp` in the `world` section of the config ([Configuration](Configuration)). More: [Growing Hemp](Growing-Hemp).
 
-### Is anything known to be wrong in 2.1.0?
+### Is anything known to be wrong in 2.1.1?
 
-Four things. **A hash spliff's name reads one level low**: two buds and a pinch of hash say II and give III. **Russian is not finished**: most of 2.1's new text shows in English there for now ([Translating](Translating)). **A Redstone Vaporizer on a full inventory** loses the Scorched Hemp its bowl leaves, instead of dropping it at your feet: keep a slot free. And **on Minecraft 1.21.1 a standing bong is invisible** but for its outline; it is still there and drops as it went down ([Smoking Gear](Smoking-Gear#bong)).
+Two things. **A hash spliff's name reads one level low**: two buds and a pinch of hash say II and give III. **Russian is not finished**: most of 2.1's new text shows in English there for now ([Translating](Translating)). The Redstone Vaporizer that lost its Scorched Hemp on a full inventory and the standing bong drawn only as an outline on Minecraft 1.21.1 are fixed in 2.1.1, and in the last 1.18.2 and 1.16.5 builds.
 
 ## Servers
 
@@ -157,11 +157,15 @@ A GanjaCraft world from Minecraft 1.16.5 can be kept: Hempdustry 2's 1.16.5 buil
 
 ### Is there a version for Bedrock, Forge or an older Minecraft?
 
-Hempdustry 2 is for **Minecraft Java Edition 26.3, 26.2, 1.21.11 and 1.21.1**, on **Fabric** and **NeoForge**, and for **Minecraft 1.18.2 and 1.16.5** on **Forge**. Those two builds are there so a Hemp-Craft or GanjaCraft world can be kept: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft). There is nothing for Bedrock or Pocket Edition, for Forge on any other version (NeoForge is a different loader), or for Minecraft 26.1, 1.21.2 to 1.21.10, 1.17, 1.18.1, 1.19, 1.20, and anything older than 1.16.5. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life: they are GanjaCraft and Hemp-Craft, different mods from this one. The 26.2 and 26.3 builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
+Hempdustry 2 is for **Minecraft Java Edition**: **26.3, 1.21.11 and 1.21.1** on **Fabric** and **NeoForge**, the versions that keep getting updates, and a last build for **26.2** and **26.1.2** (Fabric and NeoForge), **1.20.1** (Fabric and **Forge**), and **1.18.2** and **1.16.5** (Forge). The 1.18.2 and 1.16.5 builds are there so a Hemp-Craft or GanjaCraft world can be kept: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft), [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft). There is nothing for Bedrock or Pocket Edition, for Forge on any other version (NeoForge is a different loader), or for Minecraft 26.1 and 26.1.1, 1.21.2 to 1.21.10, 1.20.2 to 1.21, 1.17, 1.18.1, 1.19, 1.20, and anything older than 1.16.5. The old Forge builds for 1.16.5 and 1.18 still on the CurseForge page come from the mod's earlier life: they are GanjaCraft and Hemp-Craft, different mods from this one. The 26.x builds have a few extras: see [Minecraft 26.x](Minecraft-26.x). Newer Minecraft versions: watch the [Roadmap](Roadmap).
+
+### Which versions still get updates?
+
+**Minecraft 26.3, 1.21.11 and 1.21.1**, on Fabric and NeoForge: every fix, and 2.2 when it comes ([Roadmap](Roadmap)). The others ended with 2.1.1: **26.2**, **26.1.2** and **1.20.1** have 2.1.1 as their last build, **1.18.2** and **1.16.5** have 2.1.0. Those builds keep working and stay up for download, but get no more fixes. A world moves up to a version that is still updated as any Minecraft world does ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
 
 ### Is EMI supported?
 
-On Minecraft 1.21.1, yes, on both loaders. On 1.21.11, 26.2 and 26.3, no: EMI has never been released past 1.21.1. Nor on the Forge builds for 1.18.2 and 1.16.5. JEI works on every version; REI too, except on NeoForge 26.2 and on 1.16.5 ([Installation](Installation#recipe-viewers)).
+On Minecraft 1.21.1 and 1.20.1, yes, on both loaders. On 1.21.11 and 26.x, no: EMI has never been released past 1.21.1. Nor on the Forge builds for 1.18.2 and 1.16.5. JEI works on every version; REI too, except on NeoForge 26.2 and on 1.16.5 ([Installation](Installation#recipe-viewers)).
 
 ## Reporting a bug
 

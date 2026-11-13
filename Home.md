@@ -1,7 +1,7 @@
 ![A hemp homestead: a cottage of hemp planks and bricks behind a field of Purple Kush and Lemon Haze](images/screens/homestead-cottage.webp)
 
 **Hempdustry 2** is a hemp and cannabis mod for Minecraft Java Edition, on **Fabric** and
-**NeoForge**, for **Minecraft 26.3, 26.2, 1.21.11 and 1.21.1**, and on **Forge** for **Minecraft 1.18.2 and 1.16.5**. *Minecraft for stoners and hemprepreneurs.*
+**NeoForge** for **Minecraft 26.3, 1.21.11 and 1.21.1**, the versions that keep getting updates. Older versions keep their last build: 26.2 and 26.1.2 on Fabric and NeoForge, 1.20.1 on Fabric and **Forge**, and 1.18.2 and 1.16.5 on Forge ([which file](Installation#which-file)). *Minecraft for stoners and hemprepreneurs.*
 
 Grow it, harvest it, smoke it, cook with it or build with it, because that is most of what hemp has
 actually been for over the last five thousand years. Three strains to grow in fields or under lamps,
@@ -9,14 +9,14 @@ four ways to smoke, a hash bench, a cannabutter kitchen, and fireproof building 
 what's left over. It aims to feel like something Mojang could have shipped: vanilla's rules,
 vanilla's numbers, and a few jokes.
 
-> **Minecraft 26.2 and 26.3** have their own builds, with a few things the older versions cannot have: a footbag, jelly legs, powdery mildew and more. [What is different there](Minecraft-26.x).
+> **Minecraft 26.x** has its own builds, with a few things the older versions cannot have: a footbag, jelly legs, powdery mildew and more. [What is different there](Minecraft-26.x).
 
 > **Minecraft 1.18.2, on Forge**, has a build of its own so a **Hemp-Craft** (or GanjaCraft) world can be kept. [How it works](Minecraft-1.18.2-and-Hemp-Craft).
 
 > **Minecraft 1.16.5, on Forge**, has a build of its own so a **GanjaCraft** world can be kept: it opens the world and turns GanjaCraft's things into Hempdustry's. [How it works](Minecraft-1.16.5-and-GanjaCraft).
 
-> **This wiki documents Hempdustry 2.1.0.** Anything marked
-> *New in 2.1* is not in 2.0.x. If you are still on 2.0.3, everything else applies to you as well.
+> **This wiki documents Hempdustry 2.1.1**, the first patch of 2.1 ([its changelog](https://github.com/warlon-mhite/hempdustry-java/releases/tag/v2.1.1)). Anything marked
+> *New in 2.1* is not in 2.0.x. If you are still on 2.0.3, everything else applies to you as well. On 1.18.2 and 1.16.5 the last build is 2.1.0, without 2.1.1's farmers and plant fixes.
 
 ## Find your way
 

@@ -6,26 +6,31 @@ Which file to download, what else you need, and how to update, move or remove th
 
 ## Which file?
 
-Pick the file for your Minecraft version and your mod loader. The eight Fabric and NeoForge files have the same features, with the exceptions in the notes below. Minecraft 1.18.2 and 1.16.5 each have a Forge file of their own, under the table.
+Pick the file for your Minecraft version and your mod loader. The Fabric and NeoForge files have the same features, with the exceptions in the notes below. Minecraft 1.20.1 has Fabric and Forge files, and 1.18.2 and 1.16.5 a Forge file each, under the table.
 
-| Minecraft | Fabric | NeoForge |
-|---|---|---|
-| **26.3** | `hempdustry-fabric-2.1.0+26.3.jar` | `hempdustry-neoforge-2.1.0+26.3.jar` |
-| **26.2** | `hempdustry-fabric-2.1.0+26.2.jar` | `hempdustry-neoforge-2.1.0+26.2.jar` |
-| **1.21.11** | `hempdustry-fabric-2.1.0+1.21.11.jar` | `hempdustry-neoforge-2.1.0+1.21.11.jar` |
-| **1.21.1** | `hempdustry-fabric-2.1.0+1.21.1.jar` | `hempdustry-neoforge-2.1.0+1.21.1.jar` |
+**Minecraft 26.3, 1.21.11 and 1.21.1 keep getting updates.** The other versions have a last build: it works and stays up for download, but gets no more fixes. To keep getting them, [move the world up](#moving-a-world-to-a-newer-minecraft) to a version that does.
+
+| Minecraft | Fabric | NeoForge | |
+|---|---|---|---|
+| **26.3** | `hempdustry-fabric-2.1.1+26.3.jar` | `hempdustry-neoforge-2.1.1+26.3.jar` | updated |
+| **1.21.11** | `hempdustry-fabric-2.1.1+1.21.11.jar` | `hempdustry-neoforge-2.1.1+1.21.11.jar` | updated |
+| **1.21.1** | `hempdustry-fabric-2.1.1+1.21.1.jar` | `hempdustry-neoforge-2.1.1+1.21.1.jar` | updated |
+| **26.2** | `hempdustry-fabric-2.1.1+26.2.jar` | `hempdustry-neoforge-2.1.1+26.2.jar` | last build |
+| **26.1.2** | `hempdustry-fabric-2.1.1+26.1.2.jar` | `hempdustry-neoforge-2.1.1+26.1.2.jar` | last build |
 
 A file name reads `hempdustry-<loader>-<mod version>+<Minecraft version>.jar`.
 
-> **Minecraft 1.18.2, on Forge:** `hempdustry-forge-2.1.0+1.18.2.jar`. It is made so a Hemp-Craft or GanjaCraft world can be kept: it opens one and converts it. It runs on Java 17 and goes without the few things Minecraft 1.18.2 cannot hold. Everything about it: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft).
+> **Minecraft 1.20.1, on Fabric and Forge:** `hempdustry-fabric-2.1.1+1.20.1.jar` and `hempdustry-forge-2.1.1+1.20.1.jar`, the last build for 1.20.1. The same content as on 1.21.1, on Java 17. A 1.20.1 world opens whole on 1.21.1 or newer with 2.1.1 there.
 
-> **Minecraft 1.16.5, on Forge:** `hempdustry-forge-2.1.0+1.16.5.jar`. It is made so a GanjaCraft world can be kept: it opens one and converts it. It runs on Java 8 and goes without the few things Minecraft 1.16.5 cannot hold. Everything about it: [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft).
+> **Minecraft 1.18.2, on Forge:** `hempdustry-forge-2.1.0+1.18.2.jar`, the last build for 1.18.2. It is made so a Hemp-Craft or GanjaCraft world can be kept: it opens one and converts it. It runs on Java 17 and goes without the few things Minecraft 1.18.2 cannot hold. Everything about it: [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft).
 
-Each jar loads only on its own Minecraft version: the 1.21.11 file will not start on 1.21.10 or 1.21.12, nor the 26.2 file on 26.3, and there is no build for 26.1, for 1.21.2 to 1.21.10, for 1.17 to 1.18.1, for 1.19 to 1.20, for 1.16.4 or older, for Forge on any version but 1.18.2 and 1.16.5, or for Bedrock. If you are on one of those, see the [FAQ](FAQ#is-there-a-version-for-bedrock-forge-or-an-older-minecraft).
+> **Minecraft 1.16.5, on Forge:** `hempdustry-forge-2.1.0+1.16.5.jar`, the last build for 1.16.5. It is made so a GanjaCraft world can be kept: it opens one and converts it. It runs on Java 8 and goes without the few things Minecraft 1.16.5 cannot hold. Everything about it: [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft).
 
-> **Minecraft 26.2 and 26.3.** The 26.x builds run on Java 25 and have a few things the older versions cannot: a footbag, jelly legs, powdery mildew and more. Both have all of them. [What is different there](Minecraft-26.x).
+Each jar loads only on its own Minecraft version: the 1.21.11 file will not start on 1.21.10 or 1.21.12, nor the 26.2 file on 26.3, and there is no build for 26.1 or 26.1.1, for 1.21.2 to 1.21.10, for 1.20.2 to 1.21, for 1.17 to 1.18.1, for 1.19 to 1.20, for 1.16.4 or older, for Forge on any version but 1.20.1, 1.18.2 and 1.16.5, or for Bedrock. If you are on one of those, see the [FAQ](FAQ#is-there-a-version-for-bedrock-forge-or-an-older-minecraft).
 
-> **Not on 1.21.1.** The **Hemp Shelf** (vanilla has no shelves before 1.21.9), the **Hemp Harness** (the happy ghast arrived in 1.21.6) and bundles made from canvas (on 1.21.1 the bundle is still an experiment). A 1.21.1 world moved up to 1.21.11 gains them.
+> **Minecraft 26.x.** The 26.x builds run on Java 25 and have a few things the older versions cannot: a footbag, jelly legs, powdery mildew and more. 26.2 and 26.3 have all of them; 26.1.2 has all but the footbag, jelly legs and mildew, which need 26.2. [What is different there](Minecraft-26.x).
+
+> **Not on 1.21.1 and 1.20.1.** The **Hemp Shelf** (vanilla has no shelves before 1.21.9), the **Hemp Harness** (the happy ghast arrived in 1.21.6) and bundles made from canvas (on 1.21.1 the bundle is still an experiment). A 1.21.1 or 1.20.1 world moved up to 1.21.11 gains them.
 
 ## What you need
 
@@ -35,11 +40,13 @@ Each jar loads only on its own Minecraft version: the 1.21.11 file will not star
 | **Minecraft 26.2** | 25 or newer | Fabric Loader 0.20.1 or newer, and Fabric API 0.161.0+26.2 or newer | NeoForge 26.2.0.93 or newer |
 | **Minecraft 1.21.11** | 21 or newer | Fabric Loader 0.18.2 or newer, and Fabric API 0.139.4+1.21.11 or newer | NeoForge 21.11.45 or newer |
 | **Minecraft 1.21.1** | 21 or newer | Fabric Loader 0.16.5 or newer, and Fabric API 0.105.0+1.21.1 or newer | NeoForge 21.1.209 or newer |
+| **Minecraft 26.1.2** | 25 or newer | Fabric Loader 0.20.1 or newer, and Fabric API 0.155.3+26.1.2 or newer | NeoForge 26.1.2.126 or newer |
+| **Minecraft 1.20.1** | 17 or newer | Fabric Loader 0.15.11 or newer, and Fabric API 0.92.2+1.20.1 or newer | no NeoForge build: **Forge** 47.4.0 or newer |
 | **Minecraft 1.18.2** | 17 or newer | no Fabric build | no NeoForge on 1.18.2: **Forge** 40.3.12 or newer |
 | **Minecraft 1.16.5** | 8 or newer | no Fabric build | no NeoForge on 1.16.5: **Forge** 36.2.39 or newer |
 
 - **On NeoForge the mod needs nothing else.** On Fabric it needs [Fabric API](https://modrinth.com/mod/fabric-api), which is a separate download.
-- **Java 21** is what Minecraft 1.21 runs on anyway, **Java 25** what 26.x runs on, **Java 17** what 1.18.2 runs on, and **Java 8** what 1.16.5 runs on. The official launcher, and most others, bring their own; you only need to think about it on a server you set up by hand.
+- **Java 21** is what Minecraft 1.21 runs on anyway, **Java 25** what 26.x runs on, **Java 17** what 1.20.1 and 1.18.2 run on, and **Java 8** what 1.16.5 runs on. The official launcher, and most others, bring their own; you only need to think about it on a server you set up by hand.
 - **Install it on both sides.** In single player, your game is both, so one copy in your `mods` folder is all it takes. On a server, the server needs it and so does every player who joins.
 
 If your loader or Fabric API is too old, the loader says so when the game starts, naming the version it wants.
@@ -57,7 +64,7 @@ The [website](https://hempdustry.fun/) and the [source code](https://github.com/
 
 ## Installing
 
-1. Install **Fabric Loader** or **NeoForge** (**Forge** on 1.18.2 and 1.16.5) for your Minecraft version, using its own installer or your launcher's.
+1. Install **Fabric Loader** or **NeoForge** (**Forge** on 1.20.1, 1.18.2 and 1.16.5) for your Minecraft version, using its own installer or your launcher's.
 2. **On Fabric**, put the Fabric API jar in your `mods` folder.
 3. Put the Hempdustry jar for your loader and version in the same `mods` folder.
 4. Start the game. A Hempdustry tab in the creative inventory is the quickest sign that it loaded. (Its advancement tab appears only once you pick up your first hemp seed, the way vanilla's tabs wait for their first advancement.)
@@ -74,7 +81,7 @@ Optional, but they are the easiest way to learn the mod. Install one alongside i
 | **REI** | yes, both loaders (on NeoForge with Architectury API 22.0.5 or newer) | Fabric only: REI does not run on NeoForge 26.2 | yes, both loaders | yes, both loaders | no |
 | **EMI** | no | no | no: EMI has never been released past 1.21.1 | yes, both loaders | no |
 
-On **Minecraft 1.18.2** the viewers are JEI 10 and REI 8 (REI needs Architectury and Cloth Config beside it); there is no EMI.
+On **Minecraft 26.1.2**, JEI and REI work on both loaders (REI with Architectury API beside it); there is no EMI. On **Minecraft 1.20.1**, JEI, REI and EMI all work on both loaders (REI on Forge needs Architectury and Cloth Config). On **Minecraft 1.18.2** the viewers are JEI 10 and REI 8 (REI needs Architectury and Cloth Config beside it); there is no EMI.
 
 With a viewer you get more than the crafting recipes. Hempdustry adds pages for its machines (the Decarboxylator, the Infuser, the Hemp Press and the Sifting Box), for packing a pipe or a bong, for the cauldron steps, and an **In the World** page for the things that have no recipe at all: trimming a plant, rubbing it for charas, cutting a hash bar, and so on. The Grow Pot, Hydro Tray, Grow Lamp and every bong get an information page. None of this is in the vanilla recipe book.
 
@@ -84,7 +91,7 @@ With a viewer you get more than the crafting recipes. Hempdustry adds pages for 
 
 When a newer Hempdustry exists, the first world you join after starting the game shows one line in chat:
 
-> *Hempdustry 2.1.0+1.21.11 is available. You have 2.0.3+1.21.11.* **Download it**
+> *Hempdustry 2.1.1+1.21.11 is available. You have 2.1.0+1.21.11.* **Download it**
 
 Click **Download it** to open the download page. It appears once each time you start the game, never more, and only when there really is something newer.
 
@@ -107,21 +114,21 @@ It takes effect the next time you start the game. Modpacks usually want this off
 
 ## Updating from 2.0.x
 
-**Swap the jar and open your world. There is nothing else to do.** Since 2.0.2, a world made with any version of Hempdustry 2 opens on every later one, betas included, and so do the datapacks and resource packs that worked with it ([Stability Promise](Stability-Promise)). Keeping a backup before any update is still good sense, with this mod or any other. Your `config/hempdustry.json` keeps your settings; new settings appear in it at their defaults the first time 2.1 starts.
+**Swap the jar and open your world. There is nothing else to do.** That goes for 2.1.0 to 2.1.1 too: the patch changes no setting and nothing in a world, it only fixes things and teaches farmers to grow hemp. Since 2.0.2, a world made with any version of Hempdustry 2 opens on every later one, betas included, and so do the datapacks and resource packs that worked with it ([Stability Promise](Stability-Promise)). Keeping a backup before any update is still good sense, with this mod or any other. Your `config/hempdustry.json` keeps your settings; new settings appear in it at their defaults the first time 2.1 starts.
 
 2.1 is mostly new things: hash and the extraction bench, the Redstone Vaporizer, Beldía, indoor growing, bongs in every colour of glass, schwag, the Hemp Bed and more, and eighteen new advancements. A few things you already know now behave differently. **Three hemp wool over three planks makes a Hemp Bed, not a white bed** (dye it white for the white bed). **A bong hit is drawn**: hold right-click instead of clicking. Level III effects are back, but only when a bud is smoked with a concentrate. Creepers now and then wander into a grown hemp field under open sky. A flowering plant on bone-dry farmland can stress, and now and then a ripe plant gives one of its buds as schwag. The **Hemp Harem Pants** are undyed hemp now (dye them with green and light grey dye together for the old olive), the **Hemp Beanie** and **Flip Flops** no longer take armour trims (a trim already on one stays on the item but is not drawn), and the outfit lasts as long as leather armour. When an edible kicks in depends more on how good the butter was, and Purple Kush is a brighter violet. Everything is in the [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md).
 
-> **Known issues in 2.1.0:** Russian shows some of 2.1's new text in English for now. A hash spliff's name reads one level low: a spliff of two buds and a pinch of hash says II and gives III. A Redstone Vaporizer on a full inventory loses the Scorched Hemp its bowl leaves, and on Minecraft 1.21.1 a standing bong shows only its outline ([FAQ](FAQ#is-anything-known-to-be-wrong-in-210)).
+> **Known issues in 2.1.1:** Russian shows some of 2.1's new text in English for now. A hash spliff's name reads one level low: a spliff of two buds and a pinch of hash says II and gives III ([FAQ](FAQ#is-anything-known-to-be-wrong-in-211)). The vaporizer's lost Scorched Hemp and the invisible standing bong on 1.21.1 are fixed.
 
 ## Moving a world to a newer Minecraft
 
-**Supported**, one step up at a time: **1.21.1 to 1.21.11**, **1.21.11 to 26.2**, **26.2 to 26.3**. Each of these steps has been played through on both loaders. Back the world up, install the newer version's jar for the same loader (and on Fabric, Fabric API for that version), and open the world in that Minecraft. Minecraft upgrades the world as it always does between versions, and Hempdustry's things come through whole:
+**Supported**, one step up at a time: **1.20.1 to 1.21.1**, **1.21.1 to 1.21.11**, **1.21.11 to 26.1.2 or 26.2**, **26.1.2 to 26.2 or 26.3**, **26.2 to 26.3**. Each of these steps has been played through on both loaders (from 1.20.1, Forge goes to NeoForge). Use 2.1.1 or newer on the newer side: 2.1.0 there loses some of what a 1.20.1 world saved. Back the world up, install the newer version's jar for the same loader (and on Fabric, Fabric API for that version), and open the world in that Minecraft. Minecraft upgrades the world as it always does between versions, and Hempdustry's things come through whole:
 
 - the **Decarboxylator**, **Infuser** and **Hemp Press** keep what is inside them and the name you gave them on an anvil;
 - a **Hemp Boat with Chest** keeps its cargo, and a bong you set down stays packed;
 - everything else, from crops to bricks, is simply there.
 
-Coming from 1.21.1, the world gains the three things listed [above](#which-file); reaching 26.x, it gains the [26.x extras](Minecraft-26.x). Minecraft can jump several versions at once, but opening the world once at each step is the route that has been tested. A **1.16.5** world, on Forge, moves up to NeoForge 1.21.1 or any newer version, straight there or one version at a time; what to know first, including which Hempdustry version that needs, is on [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft#moving-on-to-a-newer-minecraft).
+Coming from 1.21.1 or 1.20.1, the world gains the three things listed [above](#which-file); reaching 26.x, it gains the [26.x extras](Minecraft-26.x) (from 26.1.2 to 26.2 or 26.3, the footbag, jelly legs and mildew). Minecraft can jump several versions at once, but opening the world once at each step is the route that has been tested. A **1.16.5** world, on Forge, moves up to NeoForge 1.21.1 or any newer version, straight there or one version at a time; what to know first, including which Hempdustry version that needs, is on [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft#moving-on-to-a-newer-minecraft).
 
 Going the other way, to an older Minecraft, is not something Minecraft supports for any world, with or without mods.
 

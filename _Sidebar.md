@@ -40,6 +40,7 @@
 
 **Servers & modpacks**
 * [Server Guide](Server-Guide)
+* [Server Owners](Server-Owners) *(2.2)*
 * [Configuration](Configuration)
 * [Config builder ↗](https://hempdustry.fun/#config-builder)
 * [Commands](Commands)

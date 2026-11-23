@@ -2,6 +2,8 @@
 
 Every shape of data Hempdustry 2 reads from a datapack, field by field: strains, the smoking devices, the edibles, the green-out, the recipe types, a loot entry, a worldgen filter, two advancement triggers and the item components you can match. For datapack authors and pack makers. A step-by-step walk-through of adding a strain is on [Custom Strains](Custom-Strains); the tags are on [Tags](Tags).
 
+> **Coming in 2.2:** two more datapack files, the grow climate and the genetics, which may leave out any key, and the Sifting Box's rates as `hempdustry:sifting` recipes. They are on [Server Owners](Server-Owners#datapack-registries).
+
 **On this page:** [Before you start](#before-you-start) · [Strains](#strains) · [Devices](#devices) · [Edibles](#edibles) · [Green-outs](#green-outs) · [Recipe types](#recipe-types) · [Loot tables](#loot-tables) · [World generation](#world-generation) · [Advancement triggers](#advancement-triggers) · [Data components](#data-components) · [NeoForge-only data](#neoforge-only-data) · [Differences on Minecraft 26.2 and 26.3](#differences-on-minecraft-262-and-263) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211) · [Minecraft 1.16.5 and 1.18.2](#minecraft-1165-and-1182)
 
 ## Before you start

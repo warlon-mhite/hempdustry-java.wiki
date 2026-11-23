@@ -4,6 +4,8 @@ Every setting in `config/hempdustry.json`: what it does, its default and range, 
 
 > **Tip:** rather click than type? The **[config builder](https://hempdustry.fun/#config-builder)** on the website has every key on this page with its range, the presets from Server Guide, and a file that holds just what you changed, ready to copy or download. Paste your current file into it to pick up where you left off.
 
+> **Coming in 2.2:** each player's `client` keys move to a file of their own, `config/hempdustry-client.json`, so a modpack update no longer wipes them; the settings marked *From 2.2* below are new. Game rules beside five of the switches, the `/hempdustry inspect` and `/hempdustry config` commands, a start-up log line and the new datapack files are on [Server Owners](Server-Owners). None of it has shipped yet.
+
 **On this page:** [The file](#the-file) · [Three kinds of setting](#three-kinds-of-setting) · [client](#client) · [effects](#effects) · [world](#world) · [infuser](#infuser) · [loot](#loot) · [The config and the datapack data](#the-config-and-the-datapack-data) · [The default file](#the-default-file)
 
 ## The file
@@ -34,6 +36,11 @@ Read by each player's game, from their own file, and sent nowhere. A dedicated s
 | `updateCheck` | switch | `true` | — | On start-up the game asks the project's update file on GitHub, and Modrinth, whether a newer Hempdustry exists for the Minecraft version and loader you are running, and says so once in chat when you join a world, with a download link. `false` stops it asking at all. Any failure is silent. **Turn it off in a modpack**, where the update it announces cannot be taken anyway |
 | `biomeTintStrength` | number | `0.35` | 0–1 | How far Purple Kush and Lemon Haze — growing, wild and potted — are pulled towards the local grass colour, so a plant does not clash with its biome. `0` draws them exactly as painted, `1` is the full tint vanilla gives grass (and makes the two strains the same green). Beldía keeps its own colours |
 | `ripeAroma` | switch | `true` | — | The faint wisps that curl off a ripe plant. `false` hides just these; vanilla's **Particles** setting already thins them (Decreased) or hides them (Minimal) with every other particle |
+| `animations` | choice | `auto` | `auto`, `vanilla`, `off` | *From 2.2.* How your game animates a player smoking, coughing, sniffing a jar or kicking a footbag. `auto` follows whatever animates the rest of the body, `vanilla` keeps vanilla's rigid style, `off` shows none of it |
+| `fanPuffs` | switch | `true` | — | *From 2.2.* The puffs of air a running Grow Fan lets off down its lane. The fan blows either way |
+| `terpenePuffs` | switch | `true` | — | *From 2.2.* The puff a Stash Jar lets off when a hand opens it. The smell still gets out either way |
+
+*From 2.2* these keys live in each player's own `config/hempdustry-client.json`, which a modpack update does not replace; the `client` section here only starts that file the first time a game has none ([Server Owners](Server-Owners#the-two-config-files)).
 
 **Applies:** when the player restarts their game. In single player, `/hempdustry reload` re-reads it too; a new `biomeTintStrength` shows once the chunks are redrawn (**F3 + A**).
 
@@ -46,7 +53,7 @@ What smoking and edibles do to a player. All of it applies at once on `/hempdust
 | `enabled` | switch | `true` | — | The master switch. `false` is "hemp only": smoking and edibles apply no effects at all, and there are no green-outs either (see the preset on [Server Guide](Server-Guide#presets)) |
 | `maxLevel` | whole number | `4` | 1–10 | The highest level any effect from the mod can reach, costs included: Weakness, Mining Fatigue, Hunger and Poison as well as the buffs. The PvP setting |
 | `maxBuffLevel` | whole number | `2` | 1–10 | The highest level a **helpful** effect can reach — level II, where a beacon stops. A bud smoked together with a concentrate (a hash spliff, a moon rock) goes one level past it, so III by default. A bud beyond the cap buys time instead: each one adds half the device's duration. Never above `maxLevel`. Raise it for a stronger mod in a kitchen-sink pack |
-| `durationMultiplier` | number | `1.0` | 0.05–10 | Scales how long every effect lasts, smoking and edibles alike |
+| `durationMultiplier` | number | `1.0` | 0.05–10 | Scales how long every effect lasts, smoking and edibles alike. *From 2.2* it also scales an edible's short Regeneration, and so its heal |
 | `cooldownMultiplier` | number | `1.0` | 0–10 | Scales every smokeable's use cooldown, and the minute a full green-out locks you out of smoking. `0` means no cooldown |
 | `greenOutChanceMultiplier` | number | `1.0` | 0–100 | Scales the chance of a green-out: `2.0` makes one twice as likely, `0.5` half as likely, `0` never. A single bud still never greens you out |
 | `onsetMultiplier` | number | `1.0` | 0.05–10 | Scales when an edible kicks in — each quality's earliest, likeliest and latest moment together. At `0.5` a Perfect edible hits after about 45 seconds instead of a minute and a half |
@@ -65,8 +72,9 @@ Coughing is only a sound, so no setting changes it; the odds are in the device d
 | `machineSpeedMultiplier` | number | `1.0` | 0.05–20 | How fast the **Decarboxylator** (25 s a tray at 1.0) and the **Hemp Press** (10 s an item) work; `2.0` is twice as fast. The Infuser has its own section below | `/hempdustry reload`, at once |
 | `creepersSeekHemp` | switch | `true` | — | Whether creepers now and then wander into grown, open-sky hemp fields and lurk there. `false` makes them ordinary creepers again | `/hempdustry reload`, at once — on creepers already in the world too |
 | `mildew` | switch | `true` | — | *Minecraft 26.2 and 26.3 only.* Whether hemp under a roof can catch [powdery mildew](Minecraft-26.x#powdery-mildew). `false`: no plant catches it, and a plant that has it is clean again on its next random tick | `/hempdustry reload`, at once |
+| `plantStress` | switch | `true` | — | *From 2.2.* Whether flowering hemp can be stressed into seeding its own buds. `false`: no overfeeding, overwatering, dry bed, stagnant tray, bone-dry field or lost light does it, and a stressed plant is healthy again on its next random tick | `/hempdustry reload`, at once |
 
-> **Note:** with `machineSpeedMultiplier` changed on a server, a player's game still uses **its own** file for two cosmetic things: the rhythm of the Hemp Press's moving screw, and the times printed on the JEI and REI pages. What the machines actually do, and their progress bars, follow the server.
+> **Note:** with `machineSpeedMultiplier` changed on a server, a player's game still uses **its own** file for two cosmetic things: the rhythm of the Hemp Press's moving screw, and the times printed on the JEI and REI pages. What the machines actually do, and their progress bars, follow the server. *From 2.2* the server sends its machine times to each player as they join, so the screw and the viewer pages follow the server too.
 
 Whether bees pollinate hemp is not a setting: it is the vanilla tag `#minecraft:bee_growables`, which takes hemp in through `#minecraft:crops`. See [Tags](Tags).
 
@@ -89,6 +97,15 @@ The mod's additions to vanilla's loot tables: hemp seeds in tall grass and chest
 |---|---|---|---|---|
 | `enabled` | switch | `true` | — | `false`: the mod adds nothing to vanilla's loot tables |
 | `chanceMultiplier` | number | `1.0` | 0–10 | Scales every added *chance* — 1% from tall grass becomes 2% at `2.0` — each still capped at 100%. `0` removes everything chance-based. The few additions that go into vanilla's own pools as a *weight* (Beldía from desert brushing, toasted hemp seeds in the fisher's chest, hemp fibre in fishing junk) are not scaled; `enabled: false` removes them |
+| `grassSeeds` | switch | `true` | — | *From 2.2.* Hemp seeds from broken tall grass and large ferns |
+| `chestSeeds` | switch | `true` | — | *From 2.2.* Seed stashes in chests, from dungeons to end cities |
+| `chestBuds` | switch | `true` | — | *From 2.2.* Buds in Ancient City chests, buried treasure and bastion treasure, and schwag in shipwrecks |
+| `archaeologySeeds` | switch | `true` | — | *From 2.2.* Seeds in brushed suspicious sand and gravel, and in a sniffer's dig |
+| `barterSeeds` | switch | `true` | — | *From 2.2.* Nether seeds among a piglin's barters |
+| `shipwreckFiber` | switch | `true` | — | *From 2.2.* Hemp fibre and canvas in shipwreck supply chests |
+| `fisherBait` | switch | `true` | — | *From 2.2.* Toasted hemp seeds in a village fisher's chest |
+| `fishingJunk` | switch | `true` | — | *From 2.2.* Hemp fibre among fishing junk |
+| `discs` | switch | `true` | — | *From 2.2.* The music discs in dungeon and mansion chests |
 
 **Applies:** loot tables are built when the world loads and on `/reload`, so run `/hempdustry reload` and then `/reload` — or restart. A chest that has already been opened keeps what it had.
 
@@ -163,4 +180,4 @@ The comments are short on purpose; where they and this page differ in detail (th
 
 ---
 
-**See also:** [Server Guide](Server-Guide) · [Commands](Commands) · [Datapacks](Datapacks) · [Smoking](Smoking)
+**See also:** [Server Owners](Server-Owners) · [Server Guide](Server-Guide) · [Commands](Commands) · [Datapacks](Datapacks) · [Smoking](Smoking)

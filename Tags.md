@@ -2,6 +2,8 @@
 
 Every tag Hempdustry 2 defines, every convention (`c:`) and vanilla tag it adds entries to, and every tag it reads without defining — each with what it holds in 2.1.0 and what reads it. For pack makers and datapack authors; how to use them in a pack is on [Modpack Guide](Modpack-Guide).
 
+> **Coming in 2.2:** new tags that act as switches, among them `#hempdustry:drawn_to_hemp` and `#hempdustry:drawn_to_stash`, the mobs drawn to a hemp field and to a stash, and a biome tag for each new wild plant. They are on [Server Owners](Server-Owners#tags-that-act-as-switches).
+
 **On this page:** [Editing a tag](#editing-a-tag) · [Tags you can add to](#tags-you-can-add-to) · [Tags the mod fills for others](#tags-the-mod-fills-for-others) · [Vanilla tags it joins](#vanilla-tags-it-joins) · [Tags it reads but does not define](#tags-it-reads-but-does-not-define) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211) · [On the Forge builds](#on-the-forge-builds-for-minecraft-1182-and-1165)
 
 Everything here is the same on Fabric and NeoForge, and on every Minecraft version except where [the last three sections](#only-on-minecraft-262-and-263) say otherwise.

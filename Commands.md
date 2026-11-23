@@ -2,6 +2,8 @@
 
 Hempdustry adds one command, `/hempdustry reload`. This page covers it, and the vanilla commands that are most useful with the mod: giving items (including a packed bong or a dosed edible), finding where wild hemp grows, testing loot, and resetting advancements. For server owners, pack makers and anyone testing in a creative world.
 
+> **Coming in 2.2:** two more, `/hempdustry inspect` (everything about one plant or Stash Jar) and `/hempdustry config` (every setting the server runs with, and where each value comes from), both at permission level 2. They are on [Server Owners](Server-Owners#seeing-what-a-server-runs-with).
+
 **On this page:** [/hempdustry reload](#hempdustry-reload) · [Giving items](#giving-items) · [Packed devices and dosed edibles](#packed-devices-and-dosed-edibles) · [The time marker](#the-time-marker) · [Other vanilla commands](#other-vanilla-commands)
 
 ## /hempdustry reload

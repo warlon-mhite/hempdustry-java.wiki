@@ -1,6 +1,6 @@
 [Home](Home) › Servers & modpacks › Server Guide
 
-Running Hempdustry 2 on a multiplayer server: installing it, the config file, applying changes, ready-made presets, what survives a restart, and updating safely. Written for server owners. Every config key is explained on [Configuration](Configuration), and the one command on [Commands](Commands).
+Running Hempdustry 2 on a multiplayer server: installing it, the config file, applying changes, ready-made presets, what survives a restart, and updating safely. Written for server owners. Every config key is explained on [Configuration](Configuration), and the one command on [Commands](Commands). What 2.2 adds for server owners (a client file of its own, game rules, the `inspect` and `config` commands, a start-up log line, the grow climate and genetics files) is on [Server Owners](Server-Owners).
 
 **On this page:** [Install](#install) · [Dedicated-server notes](#dedicated-server-notes) · [The config file](#the-config-file) · [Applying changes](#applying-changes) · [Presets](#presets) · [What survives a logout or a restart](#what-survives-a-logout-or-a-restart) · [In multiplayer](#in-multiplayer) · [Performance](#performance) · [Updating and upgrading worlds](#updating-and-upgrading-worlds) · [Reporting bugs](#reporting-bugs)
 

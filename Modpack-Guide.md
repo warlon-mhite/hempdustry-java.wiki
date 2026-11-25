@@ -104,6 +104,8 @@ A **Garden Cloche or a Botany Pot** gives, each cycle, two Hemp Stem, a bud two 
 "result": { "id": "hempdustry:indica_buds", "count": 1, "components": { "hempdustry:bud_tier": "mids" } }
 ```
 
+**Storage networks.** From 2.2 a bud carries its tier, potency band and resin step, so one strain's buds can be many item types: 4 tiers × 4 bands × 5 resin steps, and a field easily gives 20 or more of them, where an Applied Energistics 2 cell holds 63 types. Nothing merges them outside a Stash Jar. In a jar each strain's buds are one entry, tier, band and resin levelled together, so a **storage bus on a Diamond or Netherite Stash Jar** shows the network one item type per strain (schwag one per chemotype). The Netherite jar's 16 slots make it the bulk buffer: route buds into it, and take blended ones out.
+
 ## Farms, harvesters and seasons
 
 - **A tall plant stays whole.** Hemp is two or three blocks tall, and every block of it answers for the whole plant: a harvester that takes ripe crops waits until the whole plant is ripe; whatever breaks any block of it — a farmer, a harvester, a piston, water, an explosion — brings all of it down and the harvest drops once; bone meal, fertilisers and growth soils grow it from its root, trims and light record kept; a replanting harvester or right-click harvest starts a fresh seedling, untrimmed. [Growing Hemp](Growing-Hemp#harvesting) has the plant's own rules.
@@ -238,6 +240,8 @@ The numbers are the same on both loaders and every version. The hemp wood set �
 - **A world is not promised to move between Fabric and NeoForge.** The mod keeps its own data the same on both; the loader and the other mods in a pack may not.
 - **Fabric on Minecraft 1.21.1:** the oldest supported Fabric API there (0.105.0) has no `#c:sands`. Beldía then grows on sand and red sand, which its own tag names directly, and on modded sand only once something defines the tag. NeoForge, and Fabric on 1.21.11, have it.
 - **Milk cannot go into the Infuser by pipe** — use a dispenser, as above. The Sifting Box takes no automation at all.
+- **From 2.2, a roof is what Minecraft calls one.** Mildew and the Dehumidifier read a grow room as roofed by the blocks in `#minecraft:blocks_motion_no_leaves` (26.3) above the plants. A modded block left out of that tag is no roof: a room built of it reads as open air, with no mildew and a Dehumidifier that does nothing. `/hempdustry inspect` on a plant says what it sees; a maintained mod tags its solid blocks.
+- **Create's encased fans do not count as a Grow Fan.** Only the mod's own Grow Fan stirs a plant's air.
 - **JEI on a 1.21.11 dedicated server** needs to be on the server as well (see [Recipe viewers](#recipe-viewers)).
 - **The tab's language:** Russian may show some of 2.1's new text in English.
 - **On the Forge builds for 1.18.2 and 1.16.5** the data folders keep those versions' older names (`recipes/`, `loot_tables/`, `advancements/`, `tags/items/`, `tags/blocks/`); wild hemp is placed in code, by biome, so no biome tag or biome modifier changes where it grows; compost and fuel are set in code; and a few tags differ ([Tags](Tags#on-the-forge-builds-for-minecraft-1182-and-1165)).

@@ -98,6 +98,12 @@ With these mods in the pack, Hempdustry adds its hemp to them by itself. Each fi
 
 A **Garden Cloche or a Botany Pot** gives, each cycle, two Hemp Stem, a bud two times in three and a seed one time in four. The leaves, the trim and the kief still need a real plant.
 
+**A bud made outside a plant** (a pack's planter or pot recipe, a quest reward, a loot table, `/give`) carries no genetics, and from 2.2 a bud with nothing written on it reads as a **Dank** bud of the Mid band with average resin (Beldía's as very rich), so buds from before 2.2 keep their worth. That is better than an untended field, which gives about two Mids in three. A recipe that should give what a plain plant gives writes the tier on its result:
+
+```json
+"result": { "id": "hempdustry:indica_buds", "count": 1, "components": { "hempdustry:bud_tier": "mids" } }
+```
+
 ## Farms, harvesters and seasons
 
 - **A tall plant stays whole.** Hemp is two or three blocks tall, and every block of it answers for the whole plant: a harvester that takes ripe crops waits until the whole plant is ripe; whatever breaks any block of it — a farmer, a harvester, a piston, water, an explosion — brings all of it down and the harvest drops once; bone meal, fertilisers and growth soils grow it from its root, trims and light record kept; a replanting harvester or right-click harvest starts a fresh seedling, untrimmed. [Growing Hemp](Growing-Hemp#harvesting) has the plant's own rules.

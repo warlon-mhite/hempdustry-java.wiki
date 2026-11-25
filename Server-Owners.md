@@ -247,7 +247,7 @@ A pack that wants mildew twice as rare and a longer fan lane writes only this:
 }
 ```
 
-The Grow Fan's and the Dehumidifier's pages in JEI and REI read their numbers from this file, so they stay true when a pack changes them. `world.mildew` and `world.plantStress` in the config, or their game rules, still switch the whole thing off.
+The Grow Fan's and the Dehumidifier's pages in JEI and REI read their numbers from this file, so they stay true when a pack changes them. A wall in the lane stops the fan's wind, line by line; what lets it through is [`#hempdustry:fan_passes_through`](#tags-that-act-as-switches). `world.mildew` and `world.plantStress` in the config, or their game rules, still switch the whole thing off.
 
 ## The genetics file
 
@@ -339,6 +339,7 @@ Each of these decides a mechanic by what it holds. Add to one in a datapack, or 
 | `#hempdustry:drawn_to_stash` | entity type | `minecraft:creeper` | *From 2.2.* Mobs an opened Stash Jar draws to it, and any storage a player takes buds out of, and that smell loose buds on a player, even sneaking |
 | `#hempdustry:hemp_crops` | block | 13 entries | What counts as a hemp plant: the field creepers seek, *Trim Season*, a Grow Pot or Hydro Tray harvesting the plant on it when broken |
 | `#hempdustry:mildew_resistant` | block | nothing | Crops that never catch powdery mildew |
+| `#hempdustry:fan_passes_through` | block | `#minecraft:bars`, `#minecraft:fences`, `#minecraft:fence_gates`, the eight copper grates, mangrove roots, and `#c:fences` and `#c:fence_gates` (optional) | *From 2.2.* What a Grow Fan's wind blows through whatever its shape. Anything else in the lane stops the wind when its collision shape covers three quarters of the face the wind meets: a full block, leaves, a chest, stairs, a closed door or a pane window across the wind stop it; a slab, a bed, a lantern, a lone pane or post, a closed trapdoor lying flat let it by. A block cuts only its own line of the lane, one block wide and high; the plants beside it are still blown on. A pack adds its own grilles and meshes here |
 | `#hempdustry:leaks_the_smell` | item | `#minecraft:bundles`, and the backpacks of Sophisticated Backpacks, Traveler's Backpack, Nemo's Backpacks and yyz's Backpack (each optional) | *From 2.2.* The bags that let the smell of the buds inside them out: carried, or worn in a Curios or Trinkets slot, a bag of buds gives a player away as loose buds do. Anything else carried that holds items holds the smell in (a chest, a shulker box, a Stash Jar until a hand opens it). A pack adds its own bags here |
 | `#hempdustry:stash_jar_storable` | item | `#hempdustry:buds`, `hempdustry:schwag` | *From 2.2.* What a Stash Jar takes, by hand, hopper or pipe |
 | `#hempdustry:siftable/flower` | item | 10 entries | What the Sifting Box takes as flower; `siftable/resinous`, `siftable/trim` and `siftable/kief` beside it, each the ingredient of one [sifting recipe](#the-sifting-boxs-recipes) |

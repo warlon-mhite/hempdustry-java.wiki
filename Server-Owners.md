@@ -65,8 +65,8 @@ A world can also turn `enabled` and `greenOut` off for itself alone, with [game 
 |---|---|---|---|
 | `cropGrowthMultiplier` | `1.0` | 0.05–20.0 | How fast every strain grows, in fields, Grow Pots and Hydro Trays alike |
 | `machineSpeedMultiplier` | `1.0` | 0.05–20.0 | How fast the Decarboxylator and the Hemp Press work. From 2.2 players' JEI and REI pages and the press's screw follow the server's value |
-| `creepersSeekHemp` | `true` | — | `false`: creepers no longer wander into open-sky hemp fields. From 2.2 the same switch also stops endermen coming to Ender Haze and drowned to ripe Maui Wowie, a harvested Ender Haze provoking the endermen, an opened Stash Jar drawing creepers and loose buds giving a player away from further off; which mobs take the field and stash walks is the [tags](#tags-that-act-as-switches)' say. The key keeps its 2.1 name; its game rule is `hempdustry:mobs_drawn_to_hemp` |
-| `mildew` | `true` | — | `false`: no plant catches powdery mildew, and one that has it is clean on its next random tick |
+| `creepersSeekHemp` | `true` | — | `false`: creepers no longer wander into open-sky hemp fields. From 2.2 the same switch also stops endermen coming to Ender Haze and drowned to ripe Maui Wowie, a harvested Ender Haze provoking the endermen, an opened Stash Jar drawing creepers and the smell of loose buds giving a player away to them, even sneaking; which mobs take the field and stash walks is the [tags](#tags-that-act-as-switches)' say. The key keeps its 2.1 name; its game rule is `hempdustry:mobs_drawn_to_hemp` |
+| `mildew` | `true` | — | From 2.2 hemp catches powdery mildew in the open too, rarely, and more often under glass or a roof. `false`: no plant catches it, and one that has it is clean on its next random tick |
 | `plantStress` | `true` | — | *From 2.2.* `false`: nothing stresses flowering hemp into seeding its own buds (overfeeding, overwatering, a dry bed, a stagnant tray, bone-dry farmland, a lost light); a stressed plant is healthy again on its next random tick |
 
 **Read by:** the server. **Takes effect:** `/hempdustry reload`, at once.
@@ -137,8 +137,8 @@ On NeoForge every pool the mod adds to a table has a name, `hempdustry:<kind>`, 
 |---|---|---|---|
 | `hempdustry:effects` | Hemp effects | `effects.enabled` | Whether smoking, vaping and eating hemp give their effects. Off is industrial hemp only |
 | `hempdustry:green_outs` | Green-outs | `effects.greenOut` | Whether too big a hit can green a smoker out, swapping its effects for a bad turn |
-| `hempdustry:mobs_drawn_to_hemp` | Mobs drawn to hemp | `world.creepersSeekHemp` | Whether mobs are drawn to hemp: creepers wander into grown hemp fields, endermen into Ender Haze and drowned to ripe Maui Wowie; harvesting Ender Haze angers the endermen near it; an opened Stash Jar draws creepers, and loose buds let them notice a player from further away. Which mobs come to the fields and to a stash is set by the entity tags hempdustry:drawn_to_hemp and hempdustry:drawn_to_stash |
-| `hempdustry:mildew` | Powdery mildew | `world.mildew` | Whether hemp grown under a roof can catch powdery mildew. Off, a plant that has it is clean on its next random tick |
+| `hempdustry:mobs_drawn_to_hemp` | Mobs drawn to hemp | `world.creepersSeekHemp` | Whether mobs are drawn to hemp: creepers wander into grown hemp fields, endermen into Ender Haze and drowned to ripe Maui Wowie; harvesting Ender Haze angers the endermen near it; an opened Stash Jar draws creepers, and the smell of loose buds gives a player away to them, even sneaking. Which mobs come to the fields and to a stash is set by the entity tags hempdustry:drawn_to_hemp and hempdustry:drawn_to_stash |
+| `hempdustry:mildew` | Powdery mildew | `world.mildew` | Whether hemp can catch powdery mildew: rarely in the open, more often under glass or a roof. Off, a plant that has it is clean on its next random tick |
 | `hempdustry:plant_stress` | Plant stress | `world.plantStress` | Whether flowering hemp can be stressed into seeding its own buds: overfed, overwatered, a dry bed, still water, a lost light. Off, a stressed plant heals on its next random tick |
 
 Each one defaults to `true`, and the feature runs only where **both** the config key **and** the game rule are on. A rule can only take away what the file leaves on: with `effects.enabled: false` in the file, `/gamerule hempdustry:effects true` brings nothing back. A world keeps its game rules in its save, as vanilla's.
@@ -336,7 +336,7 @@ Each of these decides a mechanic by what it holds. Add to one in a datapack, or 
 | Tag | Kind | Ships with | What it decides |
 |---|---|---|---|
 | `#hempdustry:drawn_to_hemp` | entity type | `minecraft:creeper` | *From 2.2.* Mobs that now and then wander into a grown, open-sky hemp field and lurk there. Only a mob that walks by paths can take the walk |
-| `#hempdustry:drawn_to_stash` | entity type | `minecraft:creeper` | *From 2.2.* Mobs an opened Stash Jar draws to it, and that notice a player carrying loose buds from further away |
+| `#hempdustry:drawn_to_stash` | entity type | `minecraft:creeper` | *From 2.2.* Mobs an opened Stash Jar draws to it, and that smell loose buds on a player, even sneaking |
 | `#hempdustry:hemp_crops` | block | 13 entries | What counts as a hemp plant: the field creepers seek, *Trim Season*, a Grow Pot or Hydro Tray harvesting the plant on it when broken |
 | `#hempdustry:mildew_resistant` | block | nothing | Crops that never catch powdery mildew |
 | `#hempdustry:stash_jar_storable` | item | `#hempdustry:buds`, `hempdustry:schwag` | *From 2.2.* What a Stash Jar takes, by hand, hopper or pipe |

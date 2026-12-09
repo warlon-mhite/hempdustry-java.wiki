@@ -29,10 +29,19 @@ Counted from the files of 2.1.0 on Minecraft 1.21.11, which have **316** strings
 | `de_at` | Deitsch (Österreich) | adapted with an LLM from Gülps'sch420's German, with vanilla's Austrian words for the blocks it shares with vanilla | complete |
 | `de_ch` | Schwiizerdütsch (Schwiiz) | **Gülps'sch420** | complete |
 | `ru_ru` | Русский (Россия) | **MargoxaTheGamer** | 180 of 316: catching up with 2.1 |
+| `es_es` | Español (España) | **Geanator** | from 2.2.0 |
+| `es_cl` | Español (Chile) | **Geanator** | from 2.2.0 |
+| `es_ar` | Español (Argentina) | **Geanator** | from 2.2.0 |
+| `es_ec` | Español (Ecuador) | adapted with an LLM from Geanator's Spanish | from 2.2.0 |
+| `es_mx` | Español (México) | **Geanator** | from 2.2.0 |
+| `es_uy` | Español (Uruguay) | **Geanator** | from 2.2.0 |
+| `es_ve` | Español (Venezuela) | adapted with an LLM from Geanator's Spanish | from 2.2.0 |
+
+**Spanish arrives with 2.2.0**, complete in all seven locales: Spain, Chile, Argentina, Mexico and Uruguay by **Geanator**, each adapted to its country; Ecuador and Venezuela adapted from his Spanish with a Large Language Model.
 
 **Russian is catching up with 2.1.** Nearly everything from before 2.1 is translated (a handful of 2.0 strings are still in English); most of what 2.1 adds (the hash family, the Redstone Vaporizer, indoor growing, Beldía, the furniture, the new advancements) still shows in English there. This is a known issue of 2.1.0, and the most useful place to help.
 
-**The regional locales** were adapted with a Large Language Model, and nobody who grew up speaking them has read them yet. If you are Canadian, British, Australian, a New Zealander, a Quebecer, a French-speaking Swiss or Austrian, a read-through is worth a lot, even if all you find is one word nobody there would say.
+**The regional locales** were adapted with a Large Language Model, and nobody who grew up speaking them has read them yet. If you are Canadian, British, Australian, a New Zealander, a Quebecer, a French-speaking Swiss or Austrian, or from Ecuador or Venezuela, a read-through is worth a lot, even if all you find is one word nobody there would say.
 
 > **Minecraft 1.21.1:** the files have 313 strings there, the same less the Hemp Shelf, the Hemp Harness and one item tag, which only exist on 1.21.11.
 >

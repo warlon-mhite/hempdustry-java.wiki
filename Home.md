@@ -45,6 +45,7 @@ vanilla's numbers, and a few jokes.
 | | |
 |---|---|
 | **Download** | [GitHub releases](https://github.com/warlon-mhite/hempdustry-java/releases) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft) · [NexusMods](https://www.nexusmods.com/minecraft/mods/218) · Modrinth (coming) |
+| **Checked** | [![Modgrade](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodgrade.com%2Fapi%2Fv1%2Fprojects%3Fcurseforge%3D496438&query=%24.results%5B0%5D.project.security&label=Modgrade&color=blue)](https://modgrade.com/minecraft/mods/hempdustry-2) Modgrade reads every released file for signs of harm. |
 | **Needs** | Java 21 (Java 25 on 26.x, Java 17 on 1.18.2, Java 8 on 1.16.5). Fabric Loader and Fabric API, or NeoForge alone; Forge alone on 1.18.2 and 1.16.5. On both the client and the server. [Which file?](Installation) |
 | **Optional** | JEI or REI (and EMI on 1.21.1; JEI only on 1.16.5) for recipe pages, including the machines and the cauldron steps |
 | **Talk** | [Discord](https://discord.gg/2UBEb8PzD3) · [Issues](https://github.com/warlon-mhite/hempdustry-java/issues) · [Website](https://hempdustry.fun/) |

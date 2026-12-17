@@ -7,7 +7,7 @@ and what it does — and why your brownie "isn't working yet".
 **On this page:** [It isn't working!](#it-isnt-working) · [The six edibles](#the-six-edibles) ·
 [Potency: how strong](#potency-how-strong) · [When it hits](#when-it-hits) ·
 [The come-up](#the-come-up) · [What it does](#what-it-does) · [How long it lasts](#how-long-it-lasts) ·
-[Edibles timeline](#edibles-timeline) · [Space Cake](#space-cake) · [Bucket of Bhang](#bucket-of-bhang) ·
+[Edibles timeline](#edibles-timeline) · [CBD edibles](#cbd-edibles) · [Space Cake](#space-cake) · [Bucket of Bhang](#bucket-of-bhang) ·
 [Dawamesk](#dawamesk) · [Eating a second one](#eating-a-second-one) ·
 [Logging out, portals, milk and dying](#logging-out-portals-milk-and-dying) ·
 [Settings and data](#settings-and-data)
@@ -25,6 +25,9 @@ So eat one, and wait. Eating a second because the first "isn't working" is a mis
 let you make — [here is what it does](#eating-a-second-one). Your first edible earns *Give It an
 Hour*, which is the advice.
 
+If the tooltip says *CBD-dominant* and shows no Potency, heavy legs and a little healing are all it
+will ever do: there is no high in it ([CBD edibles](#cbd-edibles)).
+
 ## The six edibles
 
 | | Edible | Made from | Per butter | Potency | Hunger · saturation |
@@ -39,9 +42,11 @@ Hour*, which is the advice.
 One butter spreads over eight cookies or concentrates into a single dawamesk, and that dilution is
 what sets them apart: every edible gives the **same effects**, only the tier and the length move. All
 of them can be eaten on a full stomach — except the Space Cake, which, like any cake, wants you
-hungry. Every edible shows its **Potency** (I–IV) and **Quality** in its tooltip, and stacks only with
-others of the same potency and quality. JEI or REI (and EMI on Minecraft 1.21.1) show every recipe in
-game.
+hungry. Every edible shows its **Potency** (I–IV) and **Quality** in its tooltip, and *since 2.2* its
+chemotype and, when its butter had CBD, a **CBD** tier ([CBD edibles](#cbd-edibles)); it stacks only
+with others that match in all of them. JEI or REI (and EMI on Minecraft 1.21.1) show every recipe in
+game. *Fixed in 2.1.2:* with JEI on Fabric, Minecraft 1.21.11 and 26.x showed none of the edibles,
+bhang or hemp milk.
 
 **Space Cookie** — eight from one butter, the most dilute of the lot:
 ```
@@ -86,7 +91,10 @@ a tier and then nudged by the dish:
 Toast and cookies are the gentle end; brownies and cake keep the butter's tier; Dawamesk is the only
 edible stronger than its butter, so it makes the most of a mediocre batch. Potency never goes below I
 or above IV. The butter's **grade** (Rough, Standard, Clean or Perfect) is copied to the edible
-unchanged.
+unchanged. A butter's **CBD dose** turns into the edible's CBD tier by the same table.
+
+The Dose is the butter's THC: a balanced butter of Dose 12 and CBD dose 12 makes a Potency II brownie
+with CBD II, and a butter with no THC in it an edible with no Potency at all, only its CBD tier.
 
 ## When it hits
 
@@ -136,7 +144,8 @@ Everything but Regeneration then ends **together**, so the high has one clear fi
 
 Absorption I is two extra hearts and II is four; Resistance I takes a fifth off the damage you take.
 The edible bundle is the same whichever strain went into the butter — strain stops mattering at the
-oven door.
+oven door. What the THC does is all of the table; a CBD tier brings only the Slowness and the
+Regeneration ([CBD edibles](#cbd-edibles)).
 
 Absorption stops at II because of the server's `maxBuffLevel` setting (default 2), the same cap
 smoking's helpful effects obey. A server that raises it to 4 gets Absorption III and IV back at
@@ -179,13 +188,32 @@ onset for each grade:
 Slowness II for the three lower grades, Slowness I for Perfect. Shift every row by however much
 earlier or later your edible kicks in.
 
+## CBD edibles
+
+*New in 2.2.* Butter from CBD hemp — Cherry Wine's, Industrial Hemp's leaves, or the balanced
+strains' — gives its edibles a **CBD** tier, I to IV, beside or instead of their Potency
+([Cannabutter](Cannabutter#thc-and-cbd-butter)). CBD makes no high:
+
+- **It brings two effects, both at level I**: the Slowness, lasting as long as a high of that tier
+  and grade would (the [table above](#how-long-it-lasts)), and the Regeneration at +0:30, for 5, 10, 15
+  or 20 seconds by tier. No Absorption, no Resistance, no Hunger.
+- **It kicks in on the same clock** as any edible of its grade, the Slowness first.
+- **With THC in it too**, each of the two effects takes the longer of its two runs and the higher of
+  its two levels, never their sum: CBD adds no strength to a high and takes none away.
+
+| A brownie from Perfect butter | Potency | CBD | What arrives |
+|---|---|---|---|
+| THC-dominant, Dose 24 | IV | — | the full high, 8:00 |
+| balanced, Dose 12 and CBD dose 12 | II | II | the full high at tier II, 6:00 |
+| CBD-dominant, CBD dose 24 | — | IV | Slowness I for 8:00 and 20 seconds of Regeneration |
+
 ## Space Cake
 
 <img src="images/icons/space_cake.png" width="32" height="32" alt=""> The **Space Cake** is a cake
 you place, and it behaves like vanilla's:
 
-- **Seven slices, and every slice is a full dose** at the cake's potency and grade, for whoever eats
-  it. One butter, seven doses: the cake is the one to share.
+- **Seven slices, and every slice is a full dose** at the cake's potency, CBD tier and grade, for
+  whoever eats it. One butter, seven doses: the cake is the one to share.
 - **You have to be hungry to take a slice**, as with any cake. Each slice is 2 hunger and 0.4
   saturation.
 - Clicking it with a candle (or anything else) just takes a slice; it never turns into a candle cake.
@@ -206,6 +234,10 @@ bhang rather than coming back. The hemp has to be **plain** Decarboxylated Hemp:
 hemp does not go in.
 
 - **Always Potency I, always Rough:** it kicks in anywhere from 0:45 to 4:20 and lasts 1:53.
+- *New in 2.2:* **the two hemp may be of different chemotypes**, and the bhang takes their mix:
+  a THC-dominant one with a THC-dominant or balanced one is THC-dominant (Potency I); one of each end,
+  or two balanced, is balanced (Potency I and CBD I); a CBD-dominant one with a CBD-dominant or
+  balanced one is CBD-dominant (CBD I, no high at all — [CBD edibles](#cbd-edibles)).
 - **Immediate where the butter is slow.** No Infuser, no fifteen-minute simmer: it needs nothing
   after the Decarboxylator but a crafting grid.
 - **Drunk, not eaten:** two seconds, on a full stomach if you like, and you get the empty bucket
@@ -226,7 +258,7 @@ Baudelaire and friends — ate in Paris in the 1840s. Eating one earns *Club des
 
 The game lets you. Each edible keeps its own clock, so both land — but they do not add up. When the
 second one's effects arrive they follow vanilla's rule for a second potion: a higher level replaces
-a lower one, and an equal level simply runs on if the new one would last longer.
+a lower one, and an equal level runs on if the new one would last longer.
 
 So a second edible like the first **makes the same high last longer** — the Slowness and the
 munchies included — and never takes any effect above the level of the strongest single edible you
@@ -256,10 +288,13 @@ Server owners can tune edibles in `config/hempdustry.json`, section `effects` (s
 | `enabled` | `true` | `false` turns off every effect the mod gives, edibles included |
 | `maxLevel` | `4` | caps the level of every effect |
 | `maxBuffLevel` | `2` | caps helpful effects only — why Absorption stops at II; `4` brings III and IV back |
-| `durationMultiplier` | `1.0` | scales the length of the high (0.05–10); Regeneration's short burst is not scaled |
+| `durationMultiplier` | `1.0` | scales the length of the high (0.05–10), Regeneration's burst included (*fixed in 2.2*: it used to keep its 5 to 20 seconds at any setting) |
 | `onsetMultiplier` | `1.0` | scales the wait, window and all (0.05–10); the 30-second come-up after it is not scaled |
 | `munchies` | `true` | `false` removes the Hunger |
 | `debuffs` | `true` | `false` removes every harmful effect — the Slowness and the Hunger |
+
+*New in 2.2:* the `hempdustry:effects` game rule turns every effect off too, on a server whose config
+leaves them on ([Server Guide](Server-Guide#game-rules)).
 
 Every number on this page — the onset windows, the lengths, the tier shares and the effect list — is
 data, in `data/hempdustry/hempdustry/edible/default.json`, and a datapack can replace it. It is read
@@ -280,6 +315,10 @@ effect has an `amplifier_by_tier` (Slowness `[0,0,1,1]`, with `amplifier_by_qual
 `[0,0,0,0]`; Absorption `[0,1,2,3]`; Resistance, Hunger and Regeneration `[0,0,0,0]`) and an
 `arrives_ticks` (0, 160, 160, 400, 600); Regeneration alone has a `duration_by_tier` of
 `[100, 200, 300, 400]`. The rest end with the high.
+
+*New in 2.2:* each effect's optional `labels` say what it answers to, `thc` (the default) or `cbd`
+or both. Slowness and Regeneration are `["thc", "cbd"]`; a `cbd` effect runs at level I for its
+length at the CBD tier.
 
 </details>
 

@@ -11,6 +11,8 @@ Why Hempdustry works the way it does. The mod runs on a handful of rules, most o
 - [Colour follows process, never potency](#colour-follows-process-never-potency)
 - [Separation is a vessel, transformation is a machine](#separation-is-a-vessel-transformation-is-a-machine)
 - [The oven takes plant matter, the bowl takes resin](#the-oven-takes-plant-matter-the-bowl-takes-resin)
+- [What a bud is never changes](#what-a-bud-is-never-changes)
+- [Quality buys length, never strength](#quality-buys-length-never-strength)
 - [Plants help you fight and work; hash helps you explore](#plants-help-you-fight-and-work-hash-helps-you-explore)
 - [Plant shape, not folklore](#plant-shape-not-folklore)
 - [Nothing dies of neglect](#nothing-dies-of-neglect)
@@ -29,6 +31,7 @@ The living plant makes THCA, not THC. THCA is an acid form that barely does anyt
 - **Edibles need the oven.** That is what the Decarboxylator *is*. **Decarboxylated Hemp** is the root of the edibles, the **Bucket of Bhang** included, which skips the butter but not the oven.
 - **Smoking needs no oven, because burning is the heat.** That is why raw buds go straight into a spliff, a pipe or a bong. The asymmetry between the two halves of the mod is not a convenience; it is the chemistry.
 - **Too much heat spoils it.** A bud or leaf smelted in a furnace comes out as **Scorched Hemp**: heated, so still activated, and the Infuser takes it, but at a quarter of the worth, dragging the butter's grade down with it.
+- **No THC, no CBD, no edible.** *New in 2.2:* the Decarboxylator and the Infuser turn away what has neither: Dud Weed, which carries no cannabinoid at all, and Echo OG, whose CBG is the one cannabinoid the kitchen does not take. Both still smoke.
 
 One more real fact hides in the kitchen: the activated plant still has to be dissolved in fat, because THC does not dissolve in water. That is a separate step, and it is the **Infuser**'s job. Washing the decarboxylated hemp in a cauldron first costs no strength, for the same reason.
 
@@ -48,7 +51,7 @@ So the bong is not simply "stronger": at one bud it is exactly as strong as a pi
 
 A full beacon stops its effects at II, and so does Hempdustry: a bong of three should not beat a beacon in your first hour. The third bud still buys something, the way redstone buys a potion more time rather than more level: past the cap, extra buds lengthen the high.
 
-The costs are not capped. Mining Fatigue, Weakness and Hunger keep rising with the dose, and a dose of three carries a real chance of a full green-out.
+The costs are not capped. Mining Fatigue, Weakness and Hunger keep rising with the dose, and a dose of three carries a real chance of a full green-out. *New in 2.2:* a bud's potency band weighs in the dose too, so two Extra-High buds count as three. The cap still holds for the helpful effects, and only the costs climb: the strongest bong gives Hunger IV.
 
 **Level III comes only from pairing.** A bud smoked together with a concentrate (a pinch of hash in a spliff, or a moon rock) lifts the bud's helpful effects one level, once: two buds and a pinch, or any moon rock, reach III. Concentrates really are the potent form of the plant, so that is where the extra level lives, and it is paid for in material and in risk, since a load like that sits at the top of the green-out odds. Two concentrates don't make IV.
 
@@ -67,6 +70,8 @@ Server owners and pack makers can move the cap in the config ([Configuration](Co
 | **Charas** | Slow Falling, Resistance | Slowness |
 
 Everything you smoke also gives Hunger. A strain is a trade, not a free potion: Purple Kush makes you hard to hurt and slow to dig, Lemon Haze fast and weak. It also keeps milk honest. Milk clears every effect, the good half with the bad, so drinking it to escape a cost costs you the buff too. See [Strains](Strains).
+
+*New in 2.2:* most of the new plants keep the trade: Warped Kush's Fire Resistance and Jump Boost come with Darkness, Crimson Weed's Strength with Glowing, White Widow's Health Boost with Bad Luck. Two sit outside it on purpose. **Cherry Wine** is a CBD strain, and CBD makes no high: it gives Regeneration and Slowness, and never greens anyone out. **Dud Weed** carries no cannabinoid at all and gives nothing but the cough. The same goes inside every bud: a THC effect follows the THC in a load, so a bong of three balanced buds, part THC and part CBD, is still a dose of one.
 
 ## Colour follows process, never potency
 
@@ -105,6 +110,26 @@ Every kind of hash ends up smoked: packed into a device, rolled into a spliff wi
 
 This one is a design rule rather than chemistry (people do cook with kief and hash in real life), and the reasons are the game's: it keeps the kitchen and the extraction bench as two different uses of a harvest, so that sifting never becomes a way to multiply butter, and it means nobody ever bakes a concentrate down to less than went into it. Your leaves face a real choice instead: the Decarboxylator and the whole edible chain, or the Sifting Box and something to smoke.
 
+## What a bud is never changes
+
+**In game:** *new in 2.2.* A plant rolls its genes once, when it is planted, and keeps them. A bud, a leaf or a pinch of hash carries what its plant gave it from then on, and nothing you do with it later rewrites that. Nothing in your world from before 2.2 changed when the genetics arrived.
+
+Genetics is the biggest thing 2.2 adds, and it is built so that it never takes anything away:
+
+- **Buds from before read as average**: a Mid potency band, the Dank tier, average resin (an old Beldía bud as very resinous), each with its strain's chemotype. They smoke and bake as they always did, and they stack with a new bud of the same kind, because "average" is written as nothing at all.
+- **Things made carry their stamp.** A chemotype goes from the bud into its leaves, kief, hash and butter; kief and hash take the average tier of what went in; the Infuser's butter keeps its THC and its CBD apart.
+- **Mixing is refused, not guessed.** Crafting will not put two chemotypes in one recipe, and a Stash Jar never mixes two strains or two chemotypes. What it does within one strain is **blend**: what comes out is spread as evenly as whole steps allow between the best and the worst that went in, with nothing made and nothing lost.
+
+This is the [Stability Promise](Stability-Promise) carried into the plant: a world, a chest of buds and a datapack strain from 2.1 all keep working. See [Genetics](Genetics) and [Stash Jar](Stash-Jar).
+
+## Quality buys length, never strength
+
+**In game:** *new in 2.2.* A Top Shelf or Epic bud lasts longer and coughs less than a Mids one, but gives the same level. More resin gives more kief from the Sifting Box and better odds at the charas rub, never a stronger hash.
+
+The [two dials](#the-device-sets-the-duration-the-dose-sets-the-strength) stay two. A bud's **potency band** (Low to Extra-High) is part of the dose, so it sits on the strength side: a High bud weighs a little more in the bowl, and the costs climb with it. Its **tier** (Mids, Dank, Top Shelf, Epic) sits on the other side: it changes how long its effects last and how rough the hit is, the cough, the nausea and the odds of greening out, and never the level. **Resin** is quantity: how much hash a plant gives, not how good that hash is.
+
+So a careful grower gets a better smoke, longer and smoother, and never a ladder of stronger and stronger buds that would make the old ones dead weight. A tier also stops at the oven: butter is made from what the heat leaves, and the heat leaves no tier. The tier names wear vanilla's own rarity colours, aqua for Top Shelf and purple for Epic, the way vanilla marks a rare item rather than a stronger one.
+
 ## Plants help you fight and work; hash helps you explore
 
 **In game:** Purple Kush and Lemon Haze give Resistance, Speed and Haste, the effects of fighting and working. Hash's signature effects are Night Vision and Slow Falling, the effects of caves and cliffs.
@@ -123,21 +148,24 @@ Each family has one identity. The plants are for the day's work; hash is what yo
 
 Cannabis culture sorts strains into "indica" (relaxing) and "sativa" (energising), but that split is marketing, not botany: genetic studies find that the labels a strain is sold under do a poor job of predicting its genetics or its chemistry. What researchers classify cannabis by is chemotype, the balance of THC and CBD. The one place the folk split meets real botany is shape: hemp grown for fibre is the tall, stalky plant, which is exactly what the harvests encode.
 
+*New in 2.2*, the mod tracks what researchers track. Every plant has a **chemotype** (THC-dominant, balanced, CBD-dominant, CBG-dominant or cannabinoid-free), shown on its buds and seeds, and the effects follow it. Every plant also has a **terpene**, the smell its strain is known for (Purple Kush linalool, Lemon Haze limonene), named on the bud and tinting its smoke. A terpene changes no effect: the mod makes no claim that a smell steers a high.
+
 So the advancement for each strain describes the plant ("Harvest Purple Kush Buds from a short, leafy plant"), and the different effects are a game's choice, never presented as how the real plants work. The old words survive only in ids (`indica_*` is Purple Kush, `sativa_*` is Lemon Haze), because ids never change. See [Strains](Strains).
 
 ## Nothing dies of neglect
 
 **In game:** a hemp plant left alone never dies. It stops growing, or it grows badly, but it stays.
 
-That is vanilla's own rule: farmland left dry only turns back to dirt when nothing is growing on it, so a forgotten wheat field waits for you. Hempdustry keeps it. Take Beldía's water away and it stops growing and never dies; a dry Grow Pot grows like dry farmland. Neglect does cost you, in quality rather than life: a flowering plant that loses its light, or sits in a dry or overfed bed, can **stress**, which means fewer buds, seeds in their place, and buds that spoil into **Schwag**. A ripe plant waiting for the shears is past all of that. See [Growing Hemp](Growing-Hemp) and [Indoor Growing](Indoor-Growing).
+That is vanilla's own rule: farmland left dry only turns back to dirt when nothing is growing on it, so a forgotten wheat field waits for you. Hempdustry keeps it. Take Beldía's water away and it stops growing and never dies; a dry Grow Pot grows like dry farmland. Neglect does cost you, in quality rather than life: a flowering plant that loses its light, or sits in a dry or overfed bed, can **stress**, which means fewer buds, seeds in their place, and buds that spoil into **Schwag**. A ripe plant waiting for the shears is past all of that. *New in 2.2:* **powdery mildew** follows the same rule: it spreads, it costs buds to schwag, but it never kills a plant, and a ripe one never catches it. See [Growing Hemp](Growing-Hemp), [Indoor Growing](Indoor-Growing) and [Grow Climate](Grow-Climate).
 
 ## Vanilla first
 
 **In game:** the mod should feel like something Mojang shipped. Where vanilla already has a way of doing something, Hempdustry does it that way.
 
 - **Borrowed rules.** Buffs stop at II like a beacon; extra buds buy time, as redstone does in a potion. The **Sifting Box** is crafted like a composter, filled like one, and gives up its batch when broken, the way a full composter gives up its bone meal. The **Grow Lamp** switches on like a redstone lamp. Hemp planks and parquet are fireproof the way Crimson and Warped wood are. **Hemp Canvas** stands in for leather and **Hemp Wool** for wool in vanilla's own recipes, so books, item frames, bundles and paintings need no cow or sheep.
+- **Borrowed in 2.2.** A bud's tier is weighed by luck the way vanilla weighs a loot table, so Luck at harvest helps. The Stash Jar works like a bundle in the inventory and stands like a shulker box, and at Christmas it is gift-wrapped on the days vanilla's chests are. Averted Gaze makes endermen treat you as if you wore a carved pumpkin. Echo OG feeds on experience, from orbs or a sculk catalyst's charge, instead of bone meal. White Widow's wild flower opens at night like an eyeblossom. A Hygrometer talks to a comparator.
 - **Vanilla's way of writing.** Advancement descriptions are plain instructions with no full stop, like vanilla's; the joke lives in the title. Each translation uses Minecraft's own words for things in that language.
-- **Information in the world, not on a HUD.** A stressed plant looks stressed. A hash bar shrinks as you cut pieces off it. The Infuser pours its butter out through a spout you can see, and a Grow Pot's soil shows moist or dry with compost crumbs for the food left.
+- **Information in the world, not on a HUD.** A stressed plant looks stressed. A hash bar shrinks as you cut pieces off it. A mildewed plant wears white powder, a damp room drips with condensation, and a Grow Fan's lane shows in puffs of air. The Infuser pours its butter out through a spout you can see, and a Grow Pot's soil shows moist or dry with compost crumbs for the food left.
 - **Sidegrades, not ladders.** New things give you a choice rather than replacing what came before: a bong is not a better pipe, filtered hash is not stronger hash.
 
 ## Why there is no BHO

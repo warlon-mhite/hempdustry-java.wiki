@@ -18,10 +18,13 @@ edibles that *do* have something in them, see [Edibles](Edibles).
 | <img src="images/icons/hemp_milk_bucket.png" width="32" height="32" alt=""> | **Bucket of Hemp Milk** | — (a drink that clears effects) | 3 hemp seeds + Water Bucket | 1 |
 | <img src="images/icons/hemp_flour.png" width="32" height="32" alt=""> | **Hemp Flour** | — (an ingredient) | 1 hemp seed | 64 |
 
-Hunger is in points, two to a drumstick on the hunger bar. **Hemp seeds** means any of **Purple Kush
-Seeds**, **Lemon Haze Seeds** or **Beldía Seeds** (new in 2.1), mixed as you like. These are ordinary
-foods: unlike the edibles, you cannot eat them on a full hunger bar. JEI or REI (and EMI on Minecraft
-1.21.1) show every recipe in game.
+Hunger is in points, two to a drumstick on the hunger bar. **Hemp seeds** means the seeds of any
+strain, mixed as you like (the `#hempdustry:hemp_seeds` tag): Purple Kush, Lemon Haze and Beldía, and
+*new in 2.2* Industrial Hemp, Ruderalis, Warped Kush, Crimson Weed, Ender Haze, Cherry Wine, White
+Widow, Dud Weed, Echo OG and Maui Wowie. A seed's chemotype changes nothing here: there is nothing
+in a seed to get you high, whatever plant it came from. These are ordinary foods: unlike the
+edibles, you cannot eat them on a full hunger bar. JEI or REI (and EMI on Minecraft 1.21.1) show every
+recipe in game.
 
 ## Toasted Hemp Seeds
 
@@ -31,7 +34,10 @@ each. **Toasted Hemp Seeds** are a snack — 2 hunger, 2.4 saturation — eaten 
 fast as most food, and they go into the [Hemp Seed Bar](#hemp-seed-bar).
 
 *New in 2.1:* a village fisher sometimes keeps a few in their chest — toasted hemp seed is an old
-coarse-fishing bait.
+coarse-fishing bait. *New in 2.2:* a server can take that loot out alone with `loot.fisherBait`
+([Configuration](Configuration)).
+
+Since 2.1.1 they are in the common `c:nuts` tag, so another mod's recipe that takes any nut takes them.
 
 Real hemp seed is one of the most complete plant foods there is, rich in protein and oil.
 
@@ -65,7 +71,7 @@ no effect to clear ([Edibles](Edibles#logging-out-portals-milk-and-dying)).
 | **Bucket of Bhang** | as its milk — [Edibles](Edibles#bucket-of-bhang) |
 | Vanilla's **Cake** | a recipe of its own, below |
 | **Siemieniotka** | the only milk it takes |
-| Other mods | it counts as milk for any recipe written for the common `c:buckets/milk` tag |
+| Other mods | it counts as milk for any recipe written for the common `c:buckets/milk` or `c:milk` tags |
 
 ```
 M M M
@@ -108,6 +114,8 @@ own, makes one **Hemp Flour**. You cannot eat it, but it goes into:
 F F F
 ```
 W = Water Bucket · F = Hemp Flour → **Bread** (the bucket comes back)
+
+Since 2.1.1 Hemp Flour is in the common `c:flour` tag too, so another mod's recipe for any flour takes it.
 
 So a field of hemp alone keeps you in bread. Real hemp flour is ground from the seed, and has no
 gluten in it.

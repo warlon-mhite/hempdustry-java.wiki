@@ -1,23 +1,23 @@
 [Home](Home) › Contributing › Translating
 
-Hempdustry speaks twelve locales, with regional vocabulary rather than one language copied across countries. This page is for anyone who would like to check, fix or finish a translation: which locales exist and how far along each one is, where the files are, how their keys are named, the house style, and how to test and send your work.
+Hempdustry speaks nineteen locales, with regional vocabulary rather than one language copied across countries. This page is for anyone who would like to check, fix or finish a translation: which locales exist and how far along each one is, where the files are, how their keys are named, the house style, and how to test and send your work.
 
 **On this page**
 
-- [The twelve locales](#the-twelve-locales)
+- [The nineteen locales](#the-nineteen-locales)
 - [Where the files are](#where-the-files-are)
 - [How the keys are named](#how-the-keys-are-named)
 - [House style](#house-style)
 - [Testing a translation](#testing-a-translation)
 - [Sending it in](#sending-it-in)
 
-## The twelve locales
+## The nineteen locales
 
-Counted from the files of 2.1.0 on Minecraft 1.21.11, which have **316** strings in English. A string a locale does not have yet shows in English in game.
+Counted from the files of 2.2.0 on Minecraft 1.21.11, which have **559** strings in English. A string a locale does not have yet shows in English in game.
 
 | Locale | In the game's language menu | Translated by | Status |
 |---|---|---|---|
-| `en_us` | English (United States) | Warlon Mhite | complete, 316 of 316: the source every other file is checked against |
+| `en_us` | English (United States) | Warlon Mhite | complete, 559 of 559: the source every other file is checked against |
 | `en_gb` | English (United Kingdom) | adapted with an LLM from Warlon Mhite's American English | complete |
 | `en_ca` | English (Canada) | adapted with an LLM from Warlon Mhite's American English | complete |
 | `en_au` | English (Australia) | adapted with an LLM from Warlon Mhite's American English | complete |
@@ -28,24 +28,26 @@ Counted from the files of 2.1.0 on Minecraft 1.21.11, which have **316** strings
 | `de_de` | Deutsch (Deutschland) | **Gülps'sch420** | complete |
 | `de_at` | Deitsch (Österreich) | adapted with an LLM from Gülps'sch420's German, with vanilla's Austrian words for the blocks it shares with vanilla | complete |
 | `de_ch` | Schwiizerdütsch (Schwiiz) | **Gülps'sch420** | complete |
-| `ru_ru` | Русский (Россия) | **MargoxaTheGamer** | 180 of 316: catching up with 2.1 |
-| `es_es` | Español (España) | **Geanator** | from 2.2.0 |
-| `es_cl` | Español (Chile) | **Geanator** | from 2.2.0 |
-| `es_ar` | Español (Argentina) | **Geanator** | from 2.2.0 |
-| `es_ec` | Español (Ecuador) | adapted with an LLM from Geanator's Spanish | from 2.2.0 |
-| `es_mx` | Español (México) | **Geanator** | from 2.2.0 |
-| `es_uy` | Español (Uruguay) | **Geanator** | from 2.2.0 |
-| `es_ve` | Español (Venezuela) | adapted with an LLM from Geanator's Spanish | from 2.2.0 |
+| `es_es` | Español (España) | **Geanator** | complete |
+| `es_cl` | Español (Chile) | **Geanator** | complete |
+| `es_ar` | Español (Argentina) | **Geanator** | complete |
+| `es_ec` | Español (Ecuador) | adapted with an LLM from Geanator's Spanish | complete |
+| `es_mx` | Español (México) | **Geanator** | complete |
+| `es_uy` | Español (Uruguay) | **Geanator** | complete |
+| `es_ve` | Español (Venezuela) | adapted with an LLM from Geanator's Spanish | complete |
+| `ru_ru` | Русский (Россия) | **MargoxaTheGamer** | incomplete, 194 of 559 |
 
-**Spanish arrives with 2.2.0**, complete in all seven locales: Spain, Chile, Argentina, Mexico and Uruguay by **Geanator**, each adapted to its country; Ecuador and Venezuela adapted from his Spanish with a Large Language Model.
+**Spanish is new in 2.2.0**, complete in all seven locales: Spain, Chile, Argentina, Mexico and Uruguay by **Geanator**, each adapted to its country; Ecuador and Venezuela adapted from his Spanish with a Large Language Model.
 
-**Russian is catching up with 2.1.** Nearly everything from before 2.1 is translated (a handful of 2.0 strings are still in English); most of what 2.1 adds (the hash family, the Redstone Vaporizer, indoor growing, Beldía, the furniture, the new advancements) still shows in English there. This is a known issue of 2.1.0, and the most useful place to help.
+**German covers everything 2.2 adds**, translated by **Gülps'sch420** for Germany and Switzerland; the Austrian file is adapted from his German.
+
+**Russian is incomplete in 2.2.0.** Nearly everything from before 2.1 is translated (a handful of 2.0 strings are still in English), but most of what 2.1 added (the hash family, the Redstone Vaporizer, indoor growing, Beldía, the furniture, the 2.1 advancements) and everything 2.2 adds (the new strains, the genetics, the Stash Jar, the grow climate, the commands) still shows in English there. A patch will bring the translation in once it is done. This is the most useful place to help.
 
 **The regional locales** were adapted with a Large Language Model, and nobody who grew up speaking them has read them yet. If you are Canadian, British, Australian, a New Zealander, a Quebecer, a French-speaking Swiss or Austrian, or from Ecuador or Venezuela, a read-through is worth a lot, even if all you find is one word nobody there would say.
 
-> **Minecraft 1.21.1:** the files have 313 strings there, the same less the Hemp Shelf, the Hemp Harness and one item tag, which only exist on 1.21.11.
+> **Minecraft 1.21.1:** the files have 560 strings there. The Hemp Shelf, the Hemp Harness and the harness's repair tag are missing, since they only exist on 1.21.11 and newer; the game rules are keyed the way 1.21.1 names them (`gamerule.hempdustry:mildew`), without the category heading; and five item tags of other mods the 1.21.1 build works with are named (Bibliocraft, Create, Forbidden Arcanus, Functional Storage, Supplementaries).
 >
-> **Minecraft 26.x** has 319, for its extras; **1.18.2** has 332 and **1.16.5** 331, with names for Forge's own tags and a few keys spelled the way those versions want them (below). Every locale but `ru_ru` is complete on all of them.
+> **Minecraft 26.3** has 561, for its extras (The Munchies and the footbag's tag). The last builds for older versions keep their own counts: 319 on 26.2 with 2.1.2, **332** on 1.18.2 and **331** on 1.16.5 with 2.1.0, with names for Forge's own tags and a few keys spelled the way those versions want them (below). Every locale those builds ship but `ru_ru` is complete there.
 
 ## Where the files are
 
@@ -71,12 +73,15 @@ Each is a flat list of `"key": "text"` pairs in UTF-8. Every key in another loca
 | Tooltips and messages | `hempdustry.<thing>.<what>` | `hempdustry.bong.set_down` → *Sneak to set it down*; `hempdustry.trim.too_young` |
 | Recipe viewer pages | `hempdustry.category.*`, `hempdustry.info.*` | the recipe viewer pages (JEI, REI, and EMI on 1.21.1) for the machines, the cauldron steps, the grow blocks and the bong |
 | The update checker | `hempdustry.update.*` | the chat line saying a new version is out, and its link |
-| The config command | `commands.hempdustry.reload`, `commands.hempdustry.reload.failed` | what `/hempdustry reload` answers |
+| Commands | `commands.hempdustry.reload.*`, `commands.hempdustry.inspect.*`, `commands.hempdustry.config.*` | what `/hempdustry reload`, `/hempdustry inspect` and `/hempdustry config` answer |
+| Game rules | `gamerule.hempdustry.<rule>` and `.description`, and `gamerule.category.hempdustry.hempdustry` for the heading (1.21.11 and 26.3); `gamerule.hempdustry:<rule>` on 1.21.1 | `gamerule.hempdustry.mildew` → *Powdery mildew*, in the Game Rules screen |
+| Effects | `effect.hempdustry.<id>` | `effect.hempdustry.hush` → *Hush* |
+| Jade and WTHIT | `config.jade.plugin_hempdustry.<id>`, `config.waila.plugin_hempdustry.<id>` | the name of the grow climate line in their settings |
 | Paintings | `painting.hempdustry.<id>.title`, `.author` | `painting.hempdustry.hendrix.title` → *Hendrix*; the titles are names and usually stay as they are |
 | Music discs | `jukebox_song.hempdustry.<id>` | `Nefuß - Moonlight` |
 | Boats, sounds, the creative tab | `entity.hempdustry.*`, `subtitles.hempdustry.*`, `itemgroup.hempdustry` | `subtitles.hempdustry.bonghit` → *Bong bubbles* |
 
-In English, the 316 break down as 84 advancement strings (42 advancements), 74 item and 62 block keys (including the sixteen banner colours), 58 of the mod's own strings, 13 item tags, 14 painting strings and the 11 others.
+In English, the 559 break down as 118 advancement strings (59 advancements), 100 item and 87 block keys (including the sixteen banner colours), 120 of the mod's own strings, 58 command strings, 34 item tags, 16 painting strings, 11 game-rule strings, 5 subtitles, 2 effects and the 8 others.
 
 On the 1.18.2 and 1.16.5 builds a few keys differ: the banner pattern's are `block.minecraft.banner.hempdustry_hemp_leaf.<colour>`, and a music disc's title is `item.hempdustry.music_disc_<id>.desc` (`Nefuß - Moonlight`), as those versions name them.
 

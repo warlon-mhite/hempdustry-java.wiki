@@ -2,9 +2,9 @@
 
 ![A weaver's workshop: the cloth chain in item frames under a Canvas and Wool sign](images/screens/homestead-cloth-chain.webp)
 
-Hemp is a fibre crop first, and the mod treats it that way. This page follows the stalk from the field to cloth — retting, fibre, canvas, hemp wool and carpet — and covers the two storage blocks and the two raw building materials, hempcrete and hemp brick: what each costs, what it stands in for, and how it burns and composts.
+Hemp is a fibre crop first, and the mod treats it that way. This page follows the stalk from the field to cloth — Industrial Hemp, retting, fibre, canvas, hemp wool and carpet — and covers the two storage blocks and the two raw building materials, hempcrete and hemp brick: what each costs, what it stands in for, and how it burns and composts.
 
-**On this page:** [The chain at a glance](#the-chain-at-a-glance) · [Hemp Stem](#hemp-stem) · [Retting](#retting) · [Hemp Fiber](#hemp-fiber) · [Hemp Canvas](#hemp-canvas) · [Hemp Wool and Hemp Carpet](#hemp-wool-and-hemp-carpet) · [Hemp wool is not sheep's wool](#hemp-wool-is-not-sheeps-wool) · [Going back a step](#going-back-a-step) · [Storage blocks](#storage-blocks) · [Hempcrete and Hemp Brick](#hempcrete-and-hemp-brick) · [Fire, fuel and compost](#fire-fuel-and-compost) · [For pack makers](#for-pack-makers)
+**On this page:** [The chain at a glance](#the-chain-at-a-glance) · [Industrial Hemp](#industrial-hemp) · [Hemp Stem](#hemp-stem) · [Retting](#retting) · [Hemp Fiber](#hemp-fiber) · [Hemp Canvas](#hemp-canvas) · [Hemp Wool and Hemp Carpet](#hemp-wool-and-hemp-carpet) · [Hemp wool is not sheep's wool](#hemp-wool-is-not-sheeps-wool) · [Going back a step](#going-back-a-step) · [Storage blocks](#storage-blocks) · [Hempcrete and Hemp Brick](#hempcrete-and-hemp-brick) · [Fire, fuel and compost](#fire-fuel-and-compost) · [For pack makers](#for-pack-makers)
 
 ## The chain at a glance
 
@@ -28,9 +28,25 @@ Hemp Stem ──── crafting grid ──────────────�
 
 Retting the stems first brings every cost down by a third; the Hemp Press halves it. JEI or REI (and EMI on Minecraft 1.21.1) show every recipe in game, and their cauldron page shows retting, which is not a recipe.
 
+## Industrial Hemp
+
+*New in 2.2.*
+
+<img src="images/icons/industrial_hemp_seeds.png" width="32" height="32" alt=""> **Industrial Hemp** is hemp grown for its stalk: the fibre crop, with no buds at all. Plant **Industrial Hemp Seeds** on farmland (a Grow Pot or a Hydro Tray will not take them) and it grows three blocks tall, like Lemon Haze.
+
+- **Five stems a harvest**, where Lemon Haze gives four and most strains two. On top comes the random bonus every harvest has, and Industrial Hemp's is the largest: about +1.7 stems on average without Fortune, up to +3, and each level of Fortune adds a chance of one more.
+- **Pack the field tight.** Other hemp grows half as fast when the same plant crowds it; Industrial Hemp never does. It grows at Purple Kush's pace, so a solid field of it ripens twice as fast as a packed Purple Kush field.
+- **Nothing to tend.** It is never stressed, never catches powdery mildew, and has nothing to trim or rub.
+- Besides the stems, a ripe plant gives its seeds, a Hemp Leaf half the time, and now and then a Schwag, its only flower. What it gives is CBD-dominant ([Genetics](Genetics)).
+- **One ripe harvest in 64** also drops a **Dud Weed Seed**, the crop's cannabinoid-free sport ([Strains](Strains)).
+
+**A Grow Fan thickens the stalk.** A plant that grew in a running Grow Fan's wind at every growth step gives **one more stem** when you harvest it ripe. That holds for Industrial Hemp and every other plant except Ruderalis and Ender Haze. The fan is on [Grow Climate](Grow-Climate).
+
+**Where the seeds come from:** **Ditchweed**, Industrial Hemp gone feral, grows two blocks tall along the water in plains and by rivers. Break it for Industrial Hemp Seeds, or shear it to take the plant itself, which goes in a flower pot. Shipwreck supply chests hold a few seeds too ([Finding Hemp](Finding-Hemp)).
+
 ## Hemp Stem
 
-<img src="images/icons/hemp_stem.png" width="32" height="32" alt=""> **Hemp Stem** is what a harvested plant gives you besides buds and leaves; Lemon Haze, the tall strain, pays out more of them. See [Growing Hemp](Growing-Hemp) and [Strains](Strains).
+<img src="images/icons/hemp_stem.png" width="32" height="32" alt=""> **Hemp Stem** is what a harvested plant gives you besides buds and leaves. [Industrial Hemp](#industrial-hemp) is grown for them; among the strains, Lemon Haze and Maui Wowie pay out the most. See [Growing Hemp](Growing-Hemp) and [Strains](Strains).
 
 What a stem does on its own:
 
@@ -72,6 +88,7 @@ What a stem does on its own:
 | Paper | 3 fibre in a row | 2 Paper |
 | Canvas | 4 fibre in a 2×2 square | 1 **Hemp Canvas** |
 | The hemp outfit | 24 fibre for all four pieces | [Hemp Outfit](Hemp-Outfit) |
+| Hygrometer *(new in 2.2)* | 1 fibre between 2 Copper Ingots, a Glass Pane above, Redstone below | 1 **Hygrometer**, its needle moved by the fibre, which swells in damp air — see [Grow Climate](Grow-Climate) |
 | Repair | on an anvil | mends the hemp outfit |
 
 Hemp fibre also turns up in shipwreck supply chests and, now and then, on a fishing line as junk — see [Finding Hemp](Finding-Hemp).
@@ -145,6 +162,8 @@ Two plain storage blocks: nine in, nine back out, with nothing lost either way.
 
 **The Block of Hemp Leaves** never decays (it is crafted, not grown), keeps hemp's own green in every biome, and drops itself with any tool. Like any leaves, a sapling or a huge mushroom that grows into it takes its place.
 
+> **Changed in 2.2:** leaves carry their plant's chemotype, and a leaf from a High or Extra-High plant a mark of its strength. The nine leaves of a block must agree on both, and the block gives the same nine back ([Genetics](Genetics)). Leaves from 2.1 count as unmarked and THC-dominant, so they still make a block together.
+
 Both compost a tier above what they are made of, as vanilla's compacted plant blocks do — but nine loose stems or leaves still fill a composter faster than one block.
 
 > **Note:** **Hemp Flour** comes from hemp seeds, not stems: one seed in the grid makes one flour. It belongs to the kitchen — see [Hemp Food](Hemp-Food).
@@ -183,6 +202,10 @@ The two raw materials of hemp building. The blocks they make are on [Building Bl
 | **Block of Hemp Leaves** | 30 | 60 | leaves 30 / 60 |
 
 *(These are the game's own fire numbers: higher means fire spreads to it more readily, or eats it faster. Planks are 5 / 20.)*
+
+**The plants burn too.** A field of hemp catches at 10 and burns away at 25, where vanilla's crops never catch. Wild Purple Kush, Wild Lemon Haze, Wild Cherry Wine, Wild White Widow and Ditchweed burn as vanilla's flowers do, 60 / 100. The Nether's, the End's and the sea's strains (Warped Kush, Crimson Weed, Ender Haze and Maui Wowie, wild or planted) never burn.
+
+> **Changed in 2.2:** Wild Purple Kush and Wild Lemon Haze used to catch at 20 and burn away at 40, a third and two fifths of a poppy's rate.
 
 Fuel and compost, for everything on this page:
 

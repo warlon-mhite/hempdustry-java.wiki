@@ -9,7 +9,7 @@ afterwards is on [Edibles](Edibles).
 [Why an oven at all?](#why-an-oven-at-all) · [1. Decarboxylator](#1-decarboxylator) ·
 [2. The cauldron wash](#2-the-cauldron-wash) · [3. Infuser](#3-infuser) ·
 [4. Cannabutter](#4-cannabutter) · [Scorched Hemp](#scorched-hemp) ·
-[For pack makers](#for-pack-makers)
+[THC and CBD butter](#thc-and-cbd-butter) · [For pack makers](#for-pack-makers)
 
 ![A kitchen counter: a smoker, a Decarboxylator, a water cauldron and an Infuser in a row](images/screens/kitchen-counter.webp)
 
@@ -18,20 +18,23 @@ buds or leaves ─► Decarboxylator ─► water cauldron (optional) ─► Inf
 ```
 
 JEI or REI (and EMI on Minecraft 1.21.1) show every step on this page in game, the cauldron's
-included.
+included. (With JEI on Fabric, the edibles made from the butter were missing from JEI on Minecraft
+1.21.11 and 26.x until 2.1.2.)
 
 ## The best butter on the first try
 
-**What you need:** a **Decarboxylator** and some furnace fuel · 6 buds of any strain (or anything
-else that makes 24 **Decarboxylated Hemp**) · a water cauldron · an **Infuser** standing on a lit
-campfire · a bucket of milk, cow's or a **Bucket of Hemp Milk** · fifteen minutes near the tub.
+**What you need:** a **Decarboxylator** and some furnace fuel · 6 buds of one THC-dominant strain,
+such as Purple Kush or Lemon Haze, of Mid potency (or anything else that makes 24 **Decarboxylated
+Hemp**) · a water cauldron · an **Infuser** standing on a lit campfire · a bucket of milk, cow's or a
+**Bucket of Hemp Milk** · fifteen minutes near the tub.
 
-1. **Cook the buds in the Decarboxylator.** Each bud gives 4 Decarboxylated Hemp; you want 24.
+1. **Cook the buds in the Decarboxylator.** Each Mid bud gives 4 Decarboxylated Hemp (a High one 5);
+   you want 24.
 2. **Rinse them.** Right-click a full water cauldron with the stack and it comes back as
    **Washed Decarboxylated Hemp**.
 3. **Pour the milk.** Right-click the Infuser with the bucket; you get the empty back.
-4. **Put all 24 washed hemp in the Infuser's hemp slots — and nothing else.** A single unwashed or
-   scorched item anywhere in the batch, and the top grade is off the table.
+4. **Put all 24 washed hemp in the Infuser's four hemp slots — and nothing else.** A single unwashed
+   or scorched item anywhere in the slots, and the top grade is off the table.
 5. **Wait the full fifteen minutes.** The butter appears in the output slot at 5:00 as Standard,
    turns Clean at 11:00 and Perfect at 15:00. Don't take it early, keep the fire lit, and stay close
    enough that the tub's chunk stays loaded.
@@ -41,7 +44,7 @@ campfire · a bucket of milk, cow's or a **Bucket of Hemp Milk** · fifteen minu
 That is Dose 24, Perfect cannabutter: as strong and as good as butter gets. Everything below explains
 why each step is the way it is, and what you can trade away.
 
-> **Tip:** 19 hemp is already enough for the top strength tier — five buds' worth. 24 is simply the
+> **Tip:** 19 hemp is already enough for the top strength tier — five Mid buds' worth. 24 is the
 > most one batch will hold.
 
 ## Why an oven at all?
@@ -71,7 +74,7 @@ Edibles are meant to be a goal you work towards, not a first-day crop, and the p
 crop rather than in some unrelated ore. Building one earns *Activation Energy*. (If you want butter
 before you can afford it, see [Scorched Hemp](#scorched-hemp).)
 
-![The Decarboxylator's screen: fuel and flame on the left, three trays with an arrow each, one collection slot](images/screens/gui-decarboxylator.webp)
+![The Decarboxylator's screen: fuel and flame on the left, three trays with an arrow each, and an output beside each tray](images/screens/gui-decarboxylator.webp)
 
 ### Using it
 
@@ -81,15 +84,16 @@ before you can afford it, see [Scorched Hemp](#scorched-hemp).)
   trays, 3.2 in a single tray.
 - **Each tray cooks on its own timer: 25 seconds per item.** Fill all three and nothing waits on
   anything else. Like a furnace, an item is used up when it finishes, not when it starts.
-- **Everything lands in the one collection slot**, which holds a single stack of 64. When it is
-  full the trays wait — so empty it, or put a hopper underneath.
-- If the fire goes out or the slot fills, a tray's progress cools off rather than freezing, as a
+- **Each tray has its own output**, level with it past its arrow, holding a stack of 64. *Changed
+  in 2.2:* there used to be one collection slot for all three. A full output holds up its own tray
+  and no other — so empty them, or put a hopper underneath.
+- If the fire goes out or an output fills, a tray's progress cools off rather than freezing, as a
   furnace's does.
 
 | In a tray | Out comes | |
 |---|---|---|
-| <img src="images/icons/indica_buds.png" width="32" height="32" alt=""> **Purple Kush Buds**, **Lemon Haze Buds** or **Beldía Buds** | 4 Decarboxylated Hemp | Beldía is new in 2.1 |
-| <img src="images/icons/hemp_leaf.png" width="32" height="32" alt=""> **Hemp Leaf** | 1 Decarboxylated Hemp | from trimming and harvesting — [Growing Hemp](Growing-Hemp) |
+| <img src="images/icons/indica_buds.png" width="32" height="32" alt=""> the buds of any strain that makes THC or CBD | 4 Decarboxylated Hemp for a Mid-potency bud: 3 for Low, 5 for High, 6 for Extra-High | the band is *new in 2.2* — [Genetics](Genetics) |
+| <img src="images/icons/hemp_leaf.png" width="32" height="32" alt=""> **Hemp Leaf** | 1 Decarboxylated Hemp, 2 for a leaf marked *High potency* | from trimming and harvesting — [Growing Hemp](Growing-Hemp) |
 | <img src="images/icons/schwag.png" width="32" height="32" alt=""> **Schwag** | 2 Decarboxylated Hemp (half a bud) | new in 2.1 |
 
 Every strain gives the same <img src="images/icons/decarboxylated_hemp.png" width="32" height="32" alt="">
@@ -97,14 +101,26 @@ Every strain gives the same <img src="images/icons/decarboxylated_hemp.png" widt
 Nothing else goes in — not stems, not seeds, not Scorched Hemp, and never hash: the oven takes plant
 matter, the bowl takes resin ([Hash and Concentrates](Hash-and-Concentrates)).
 
+*New in 2.2:* **the chemotype goes through the oven.** Cherry Wine buds, and Industrial Hemp's leaves
+and schwag, bake into CBD-dominant Decarboxylated Hemp; Beldía, Ruderalis and Ender Haze into balanced;
+the tooltip says which, and two kinds never stack. **What makes neither THC nor CBD stays out**:
+Echo OG (CBG-dominant) and Dud Weed (cannabinoid-free) won't go in a tray, since their butter would
+do nothing. That is why there is an output per tray: one CBD tray would otherwise stall two THC ones.
+
 While it burns the oven glows (light level 13), crackles and smokes from its copper flue. It is
 stone, mined with any pickaxe, and it does not catch fire.
 
 ### Hoppers and comparators
 
 It takes hoppers the way a furnace does: from **above** into the trays, from the **sides** into the
-fuel slot, and **underneath** a hopper pulls out the Decarboxylated Hemp (and the empty bucket a lava
-bucket leaves behind). A comparator reads how full it is, as on a furnace.
+fuel slot, and **underneath** a hopper pulls out the Decarboxylated Hemp, tray 1's output first, then
+2, then 3 (and the empty bucket a lava bucket leaves behind). A comparator reads how full it is, as on
+a furnace, with the three outputs counted as one slot, so it reads what a 2.1 oven read for the same
+load.
+
+On NeoForge a machine that clicks as a player, such as Create's deployer, opens no screen on it.
+*Fixed in 2.1.2:* on NeoForge for Minecraft 1.21.11 and 1.21.1 such a click crashed the server, every
+time the deployer's chunk loaded. The same holds for the Infuser and the Hemp Press.
 
 > **Tip:** A burning Decarboxylator also heats an Infuser stood on top of it — but only while its
 > fire is lit, and the Infuser then sits where the tray hopper would go. A campfire is the steadier
@@ -116,8 +132,9 @@ bucket leaves behind). A comparator reads how full it is, as on a furnace.
 drops still named, like a furnace.
 
 **Setting:** `world.machineSpeedMultiplier` in `config/hempdustry.json` speeds the oven up or slows
-it down (default `1.0`; `2.0` is twice as fast). It drives the Hemp Press too. See
-[Configuration](Configuration).
+it down (default `1.0`; `2.0` is twice as fast). It drives the Hemp Press too. The oven's arrows and
+the recipe viewers show the server's speed, not the one in your own config file (*fixed in 2.2* for
+the viewers). See [Configuration](Configuration).
 
 ## 2. The cauldron wash
 
@@ -129,7 +146,7 @@ Decarboxylated Hemp**, one for one.
   water bucket, three levels) rinses a whole stack of 64. A cauldron that can't cover the stack
   rinses what it can and leaves the rest in your hand.
 - **It costs nothing in strength.** Rinsing takes out the grassy taste; the part that matters does
-  not come out in water.
+  not come out in water, and the chemotype stays as it was.
 - **It is optional, but it decides how good your butter can be.** Only a batch at least 60% washed
   can reach Clean, and only an all-washed one can reach Perfect; washed hemp also reaches Standard
   sooner. See [Strength and quality](#strength-and-quality).
@@ -194,31 +211,38 @@ Right-click the tub with a milk bucket: it fills, and you get the empty bucket b
 
 ### Adding the hemp
 
-The two hemp slots are **interchangeable**: either one takes Decarboxylated Hemp, Washed
-Decarboxylated Hemp or Scorched Hemp. There are two so that you can mix kinds, not so that each kind
-has a home.
+The **four hemp slots**, a 2×2 grid, are **interchangeable**: any of them takes Decarboxylated Hemp,
+Washed Decarboxylated Hemp or Scorched Hemp, of any chemotype that makes THC or CBD. There are four so
+that you can mix kinds and chemotypes, not so that each has a home. *Changed in 2.2:* the tub had two
+slots in 2.1; an old tub's hemp stays where it was, in the right-hand column.
 
 - **A batch holds up to 24.** Hemp dissolves **one item every 12.5 seconds**, and only during the
   **first five minutes** of the simmer. After that the batch is locked: nothing more goes in, and
   whatever is left in the slots waits for the next batch.
 - **So load everything at the start.** Late hemp cannot catch up: hemp added halfway through those
   five minutes only has time for 12 more.
-- **The tub takes scorched first, then unwashed, then washed.** A stray unwashed item sitting in a
-  slot goes in before your washed stack does, so clear the slots before a top-grade batch.
-- A tub with milk and heat but no hemp simply waits. A batch whose slots run dry keeps simmering
+- **The tub takes one item from each filled slot in turn**, top row then bottom row, so four slots of
+  four kinds go in evenly. *Changed in 2.2:* 2.1's tub took scorched first, then unwashed, then
+  washed. Either way a stray unwashed item sitting in a slot goes in, so clear the slots before a
+  top-grade batch.
+- **CBG-dominant and cannabinoid-free hemp stay out**, as at the oven: a slot won't take them.
+- A tub with milk and heat but no hemp waits. A batch whose slots run dry keeps simmering
   what it already has.
 
 ### Strength and quality
 
 Every batch carries two separate things, and the butter keeps both.
 
-**Strength** is how much hemp went in. Decarboxylated Hemp counts 1 whether washed or not, and
-Scorched Hemp counts a quarter. The butter's tooltip calls it **Dose**, from 1 to 24; what your food
-cares about is the tier:
+**Strength** is how much hemp went in. THC-dominant Decarboxylated Hemp counts 1 whether washed or
+not, and Scorched Hemp counts a quarter. The butter's tooltip calls it **Dose**, from 1 to 24; what
+your food cares about is the tier:
 
 | Dose | 1–6 | 7–12 | 13–18 | 19–24 |
 |---|---|---|---|---|
 | **Tier** | I | II | III | IV |
+
+*New in 2.2:* the Dose is the batch's THC. CBD hemp counts towards a **CBD dose** beside it, and
+balanced hemp half to each — [THC and CBD butter](#thc-and-cbd-butter).
 
 **Quality** is how patient and how well prepared you were. Four grades, lowest to highest:
 **Rough**, **Standard**, **Clean** and **Perfect**. The grade comes from two dials, each worth up
@@ -264,7 +288,7 @@ Rough. In the food, strength decides how hard it hits, and quality when it hits 
 
 ### Reading the tub
 
-![The Infuser's screen: the milk picture, two hemp slots, the simmer bar with its notch, the flame, and the output slot](images/screens/gui-infuser.webp)
+![The Infuser's screen: the milk picture, four hemp slots in a square, the simmer bar with its notch, the flame, and the output slot](images/screens/gui-infuser.webp)
 
 The screen has no numbers, but it tells you everything:
 
@@ -309,17 +333,20 @@ A comparator against the Infuser reads the batch's progress, not how full it is:
 
 ### Automating it
 
-Hoppers into the **top or sides** fill the hemp slots (never from underneath — that is where the
-heat goes). A **dispenser** pours the milk, and a comparator reading 0 after a collection tells it
-when. The **spout** empties the tub. A stack of hemp left in the slots feeds batch after batch, up
-to 24 at a time.
+Hoppers into the **top or sides** fill the hemp slots, the right-hand column first (never from
+underneath — that is where the heat goes). A **dispenser** pours the milk, and a comparator reading 0
+after a collection tells it when. The **spout** empties the tub. A stack of hemp left in the slots
+feeds batch after batch, up to 24 at a time.
 
 ### Breaking it
 
 Breaking a running Infuser gives its batch back: the hemp still in the slots *and* the hemp already
-dissolved, as items. The milk is not returned — its bucket came back when you poured it — and butter
-waiting in the output slot is not dropped either; you get its hemp back instead. Use a pickaxe, or
-the tub itself is lost.
+dissolved, as items, each chemotype as it went in. The milk is not returned — its bucket came back
+when you poured it — and butter waiting in the output slot is not dropped either; you get its hemp
+back instead. Use a pickaxe, or the tub itself is lost.
+
+An Infuser saved with more hemp in its batch than a tub can hold (an edited or damaged world) loads
+with 24, its most (*fixed in 2.2*: it used to spill the lot when broken).
 
 ### Naming it
 
@@ -328,54 +355,26 @@ the tub itself is lost.
 **Settings:** `infuser.minTimeTicks` (default `6000`, five minutes) and `infuser.fullTimeTicks`
 (default `18000`, fifteen minutes) in `config/hempdustry.json`, in ticks, up to `32000`. A batch
 still holds 24; hemp dissolves at the minimum divided by 24, so a shorter minimum also dissolves it
-faster. `/hempdustry reload` applies a change, even to a batch already running. See
+faster. `/hempdustry reload` applies a change, even to a batch already running. The tub's screen and
+the recipe viewers show the server's timings, not your own config file's. See
 [Configuration](Configuration).
-
-## Scorched Hemp
-
-*New in 2.1.*
-
-<img src="images/icons/scorched_hemp.png" width="32" height="32" alt=""> **Scorched Hemp** is what a
-plain furnace makes of hemp. Smelt a Hemp Leaf, any strain's buds or a Schwag in a **Furnace** and
-each comes out as one Scorched Hemp, in 10 seconds (a smoker or a campfire won't do it). A Redstone
-Vaporizer also hands one back from a finished bowl of buds — see [Smoking Gear](Smoking-Gear). Your
-first earns *Well Done*.
-
-It is heat gone too far: still activated, but much of it burnt off. That makes it **butter before
-the Decarboxylator** — a furnace and an Infuser are all you need — at a price:
-
-- **Four count as one.** Each Scorched Hemp adds a quarter to the dose, rounded up (one on its own
-  still makes Dose 1). A full batch of 24 is Dose 6: tier I, the weakest butter, however long it
-  simmers.
-- **Every piece drags the grade down.** It counts *against* the prep dial, so an all-scorched batch
-  is Rough however long it simmers, and half washed, half scorched is no better than plain hemp.
-- **It cannot be washed**, and it never goes into the Decarboxylator or a Bucket of Bhang.
-- **It wastes buds.** In the oven a bud makes 4 Decarboxylated Hemp; in a furnace it makes one
-  Scorched Hemp worth a quarter — a sixteenth as much. Scorch your leaves.
-
-| A full batch of 24 | Dose | Tier | Best grade |
-|---|---|---|---|
-| Washed Decarboxylated Hemp | 24 | IV | Perfect |
-| Decarboxylated Hemp | 24 | IV | Standard |
-| 12 washed + 12 scorched | 15 | III | Standard |
-| Scorched Hemp | 6 | I | Rough |
-
-Scorched Hemp also composts, and it will vape one last time — [Smoking](Smoking) has what that
-does.
 
 ## 4. Cannabutter
 
 <img src="images/icons/cannabutter.png" width="32" height="32" alt=""> **Cannabutter** is the end of
-the chain and an ingredient, not a food: you cannot eat it on its own. Its tooltip shows the two
-things the Infuser decided:
+the chain and an ingredient, not a food: you cannot eat it on its own. Its tooltip shows what
+the Infuser decided:
 
 - **the grade**, in colour — Rough in grey, Standard in white, Clean in aqua, Perfect in light
   purple;
-- **Dose: 1–24**, the strength. Only its tier (I–IV, table above) matters to the food.
+- *new in 2.2*, **its chemotype** in a word: THC-dominant, Balanced or CBD-dominant;
+- **Dose: 1–24**, the THC strength, and *new in 2.2* **CBD dose: 1–24** when the batch had CBD. Only
+  their tiers (I–IV, table above) matter to the food. A CBD-dominant butter with no THC in it shows
+  only its CBD dose.
 
-Butter stacks only with butter of the same dose and grade. When you cook with it, the edible takes a
-**potency** tier from the butter's dose (plus or minus a step, depending on the dish) and copies its
-**grade** unchanged. It goes into:
+Butter stacks only with butter of the same doses, chemotype and grade. When you cook with it, the
+edible takes a **potency** tier from the butter's dose and a **CBD** tier from its CBD dose (each
+plus or minus a step, depending on the dish) and copies its **grade** unchanged. It goes into:
 
 | | Edible | Per butter |
 |---|---|---|
@@ -396,8 +395,14 @@ The creative inventory's search tab lists cannabutter at every tier and grade. W
 /give @s hempdustry:cannabutter[hempdustry:strength=24,hempdustry:quality="perfect"]
 ```
 
-`quality` is one of `rough`, `standard`, `clean`, `perfect`. On Minecraft 1.16.5 and 1.18.2 the same
-values go in the item's tag instead:
+`quality` is one of `rough`, `standard`, `clean`, `perfect`. A balanced butter of Dose 12 and CBD dose 12
+(*new in 2.2*):
+
+```
+/give @s hempdustry:cannabutter[hempdustry:strength=12,hempdustry:cbd_strength=12,hempdustry:chemotype="balanced",hempdustry:quality="perfect"]
+```
+
+On Minecraft 1.16.5 and 1.18.2, whose builds are 2.1, the same values go in the item's tag instead:
 
 ```
 /give @s hempdustry:cannabutter{"hempdustry:strength":24,"hempdustry:quality":"perfect"}
@@ -405,15 +410,77 @@ values go in the item's tag instead:
 
 </details>
 
+## Scorched Hemp
+
+*New in 2.1.*
+
+<img src="images/icons/scorched_hemp.png" width="32" height="32" alt=""> **Scorched Hemp** is what a
+plain furnace makes of hemp. Smelt a Hemp Leaf, any strain's buds or a Schwag in a **Furnace** and
+each comes out as one Scorched Hemp, in 10 seconds (a smoker or a campfire won't do it). It keeps the
+chemotype of what went in (*new in 2.2*), and so does another mod's furnace that copies the
+furnace's recipes ([Modpack Guide](Modpack-Guide)). A Redstone Vaporizer also hands one back from a
+finished bowl of buds — see [Smoking Gear](Smoking-Gear). Your first earns *Well Done*.
+
+It is heat gone too far: still activated, but much of it burnt off. That makes it **butter before
+the Decarboxylator** — a furnace and an Infuser are all you need — at a price:
+
+- **Four count as one.** Each Scorched Hemp adds a quarter to the dose, rounded up (one on its own
+  still makes Dose 1). A full batch of 24 is Dose 6: tier I, the weakest butter, however long it
+  simmers.
+- **Every piece drags the grade down.** It counts *against* the prep dial, so an all-scorched batch
+  is Rough however long it simmers, and half washed, half scorched is no better than plain hemp.
+- **It cannot be washed**, and it never goes into the Decarboxylator or a Bucket of Bhang.
+- **It wastes buds.** In the oven a Mid bud makes 4 Decarboxylated Hemp; in a furnace it makes one
+  Scorched Hemp worth a quarter — a sixteenth as much. Scorch your leaves.
+- Echo OG and Dud Weed scorch too, but the tub turns their Scorched Hemp away like the rest of them.
+
+| A full batch of 24 | Dose | Tier | Best grade |
+|---|---|---|---|
+| Washed Decarboxylated Hemp | 24 | IV | Perfect |
+| Decarboxylated Hemp | 24 | IV | Standard |
+| 12 washed + 12 scorched | 15 | III | Standard |
+| Scorched Hemp | 6 | I | Rough |
+
+Scorched Hemp also composts, and it will vape one last time — [Smoking](Smoking) has what that
+does.
+
+## THC and CBD butter
+
+*New in 2.2.* Every plant makes THC, CBD, both, CBG or nothing ([Genetics](Genetics)), and its
+leaves, buds and decarboxylated hemp carry that chemotype in their tooltip. The Infuser mixes them as
+a real dosage would, and keeps two doses:
+
+- **Dose** (the THC): 1 for each THC-dominant hemp, ½ for each balanced one;
+- **CBD dose**: 1 for each CBD-dominant hemp, ½ for each balanced one;
+- Scorched Hemp counts a quarter of that, and each dose is rounded up, so any THC at all is Dose 1.
+
+The butter's chemotype follows the share of THC: two thirds or more is THC-dominant, a third or less
+CBD-dominant, anything between balanced. Washing and scorching grade every chemotype the same way.
+
+| A full batch of 24 | Dose | CBD dose | Butter |
+|---|---|---|---|
+| THC-dominant (Purple Kush, Lemon Haze) | 24 | — | THC-dominant |
+| 16 THC-dominant + 8 CBD-dominant | 16 | 8 | THC-dominant |
+| balanced (Beldía, Ruderalis, Ender Haze), or 12 THC-dominant + 12 CBD-dominant | 12 | 12 | Balanced |
+| CBD-dominant (Cherry Wine, Industrial Hemp's leaves) | — | 24 | CBD-dominant |
+
+CBD makes no high. In an edible it brings only a calm body — Slowness I and a burst of
+Regeneration, for longer the higher its tier, never stronger: [Edibles](Edibles#cbd-edibles). Butter made before 2.2 is
+THC-dominant, as all hemp was.
+
 ## For pack makers
 
 - **`hempdustry:decarboxylating`** is a recipe type, one file per input (`ingredient`, `result`):
   a datapack adds an input or changes a yield. There is no cook time per recipe; the oven's speed is
-  `world.machineSpeedMultiplier`.
+  `world.machineSpeedMultiplier`. *New in 2.2:* a strain's buds carry `"count_from_strain": true`,
+  so a Mid bud bakes into its strain's `potency.base` (4 for every strain the mod ships) and the
+  bud's band moves it by `band_offsets` in the `hempdustry/genetics` file. The output keeps the
+  input's chemotype, and nothing CBG-dominant or cannabinoid-free goes in, whatever the recipes say.
 - **`hempdustry:infusing`** is one recipe for the whole tub: `container` (the milk), `hemp`,
-  `washed_hemp`, an optional `scorched_hemp`, and `result`. Strength and quality are measured by the
-  tub and stamped on the result; they are not part of the recipe. If a pack ships more than one, the
-  first one found is used.
+  `washed_hemp`, an optional `scorched_hemp`, and `result`. Strength, CBD strength, chemotype and
+  quality are measured by the tub and stamped on the result; they are not part of the recipe. If a
+  pack ships more than one, the first one found is used. On 1.21.1, a KubeJS script may leave out the
+  scorched hemp (*fixed in 2.2*).
 - **`#hempdustry:heat_sources`** (blocks) is what heats the Infuser and the Hemp Press; a block with
   a `lit` state has to be lit. **`#hempdustry:milk_buckets`** (items) is what the tub takes as milk,
   and includes `#c:buckets/milk`.

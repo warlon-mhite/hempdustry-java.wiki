@@ -22,23 +22,27 @@ How to build Hempdustry yourself, run it in a development client, regenerate its
 - Nothing else: Gradle comes with the repository (`./gradlew`, or `gradlew.bat` on Windows) and downloads Minecraft, the loaders and the recipe viewers itself.
 
 ```bash
-git clone https://github.com/warlon-mhite/hempdustry-java.git
+git clone -b 1.21.11 https://github.com/warlon-mhite/hempdustry-java.git
 cd hempdustry-java
 ./gradlew build
 ```
+
+Name the branch of the Minecraft version you want (`26.3`, `1.21.11` or `1.21.1`; [below](#the-minecraft-versions)). A plain clone checks out `master`, the default branch, which holds the old 2.0.3 code and the file the update notice reads, not the mod as it is today.
 
 The first build takes a while: it downloads and decompiles Minecraft for both loaders. To work in an IDE, open the folder in IntelliJ IDEA (or any IDE that imports Gradle projects) as a Gradle project.
 
 ## The Minecraft versions
 
-Hempdustry is built for **Minecraft 26.3, 26.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge, and for **1.18.2** and **1.16.5** on Forge ([below](#the-forge-lines)). Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts; pick the one you want from the branch list on GitHub.
+Hempdustry is built for **Minecraft 26.3, 26.2, 26.1.2, 1.21.11** and **1.21.1**, each on Fabric and NeoForge, for **1.20.1** on Fabric and Forge, and for **1.18.2** and **1.16.5** on Forge ([below](#the-forge-lines)). Each Minecraft version is a separate line of the same repository, on its own branch, with the same layout, the same tasks and the same scripts.
 
-**Development happens on the 26.3, 1.21.11 and 1.21.1 lines.** The others ended with their last build: they stay in the repository and still build, but take no more changes. That is the 26.2 line and the two Forge lines below, and two lines with no table here: **26.1.2** (`26.1.2-2.1`, Fabric and NeoForge, Java 25, laid out and built like the 26.2 line) and **1.20.1** (`1.20.1-2.1`, Fabric and Forge as `fabric/` and `forge/`, compiled to Java 17 with Gradle on 21); each one's `gradle.properties` has its versions.
+**Development happens on the 26.3, 1.21.11 and 1.21.1 lines**, on the branches `26.3`, `1.21.11` and `1.21.1`, which carry 2.2. The others ended with their last build, and their branches keep the names they had (`26.2-2.1`, `26.1.2-2.1`, `1.20.1-2.1`, `1.18.2-2.1`, `1.16.5-2.1`): they stay in the repository and still build, but take no more changes. That is the 26.2 line and the two Forge lines below, and two lines with no table here: **26.1.2** (`26.1.2-2.1`, Fabric and NeoForge, Java 25, laid out and built like the 26.2 line) and **1.20.1** (`1.20.1-2.1`, Fabric and Forge as `fabric/` and `forge/`, compiled to Java 17 with Gradle on 21); each one's `gradle.properties` has its versions.
 
 What differs:
 
 | | 26.3 line | 26.2 line | 1.21.11 line | 1.21.1 line |
 |---|---|---|---|---|
+| Branch | `26.3` | `26.2-2.1` | `1.21.11` | `1.21.1` |
+| Mod version | 2.2.0 | 2.1.2, ended | 2.2.0 | 2.2.0 |
 | Java | 25 (and 21 for NeoForge's tools) | 25 (and 21 for NeoForge's tools) | 21 | 21 |
 | Fabric Loader | 0.20.1 | 0.20.1 | 0.18.2 | 0.16.5 |
 | Fabric API | 0.165.0+26.3 | 0.161.0+26.2 | 0.139.4+1.21.11 | 0.105.0+1.21.1 |
@@ -56,6 +60,7 @@ The 1.18.2 and 1.16.5 lines are Forge only, laid out as `common/` and `forge/`, 
 
 | | 1.18.2 line | 1.16.5 line |
 |---|---|---|
+| Branch | `1.18.2-2.1` | `1.16.5-2.1` |
 | Java | 17 (Gradle on 21) | compiled by 17 to Java 8 (Gradle on 21); dev runs on 8 |
 | Forge | 40.3.12 (ModDevGradle's legacy plugin) | 36.2.39 (Architectury Loom) |
 | Names | Parchment 1.18.2 · 2022.11.06 | Parchment 1.16.5 · 2022.03.06 |
@@ -73,6 +78,7 @@ Name the project in every run task: a bare `runClient` starts both loaders, one 
 | `./gradlew :fabric:runClient` | A development client with the mod, on Fabric |
 | `./gradlew :neoforge:runClient` | The same on NeoForge |
 | `-Pviewer=jei`, `-Pviewer=rei`, `-Pviewer=none` | Added to a `runClient`: which recipe viewer the dev client loads. JEI is the default. On the 1.21.1 line `-Pviewer=emi` too, and EMI is the default there |
+| `-Pjade`, `-Pwthit`, `-Pbackpacks`, `-Psereneseasons` | Added to a `runClient` *(2.2 lines)*: the dev client also loads Jade or WTHIT (the grow climate line under the crosshair), the backpack mods (Curios and the backpacks on NeoForge, Trinkets and Traveler's Backpack on Fabric), or Serene Seasons. `-Pbackpacks` on a game test run too, so the worn-bag test reads them |
 | `./gradlew :fabric:runServer` | A development dedicated server on Fabric (`:neoforge:runServer` on NeoForge) |
 | `./gradlew :fabric:runDatagen` | Regenerates the shared data: models, recipes, loot tables, tags, advancements, worldgen, strains and the balance data |
 | `./gradlew :neoforge:runData` | Regenerates the few files only NeoForge reads: compost chances, furnace fuel and the wild patches' biome modifiers (on 26.3 only the biome modifiers: compost and fuel are shared data there) |
@@ -145,6 +151,8 @@ What they hold the mod to:
 | cold data runs | `:fabric:runDatagen` and `:neoforge:runData` from an empty cache, which must leave the committed generated files exactly as they are |
 | build | both jars build |
 | `api_additive.py` | when given a released jar (`--released <jar>`, `--released-neoforge <jar>`): nothing an addon compiled against that release could call has gone |
+
+On the 26.x lines the gates also run `static_stacks.py`, that no class builds an item stack while it loads, which 26.x refuses before a world is open; and on 26.3 `model_keys.py`, that every key in a block or item model is one the game's model reader reads (26.3 renamed one, and the reader skips an unknown key without a word).
 
 - `--quick` leaves out the cold data runs and the build, for while you iterate.
 - **Run a build once before the first gates run.** Two scripts read files from Gradle's cache: `lang_coverage.py` reads Fabric API's own tag names, and the recipe check reads vanilla's recipes out of the game jar.

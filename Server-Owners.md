@@ -1,8 +1,8 @@
 [Home](Home) › Servers & modpacks › Server Owners
 
-Everything a server owner or pack maker can switch, scale or replace in Hempdustry 2.2 without a line of code, in one place: both config files and every key, the game rules, the commands that show what a server runs with, the datapack registries and the files they read, the tags that act as switches, removing wild plants, and the recipes a pack without smoking or edibles drops. The long explanation of each 2.1 setting stays on [Configuration](Configuration); installing and presets are on [Server Guide](Server-Guide).
+Everything a server owner or pack maker can switch, scale or replace in Hempdustry 2.2 without a line of code, in one place: both config files and every key, the game rules, the commands that show what a server runs with, the datapack registries and the files they read, the tags that act as switches, removing wild plants, and the recipes a pack without smoking or edibles drops. The long explanation of each setting is on [Configuration](Configuration); installing and presets are on [Server Guide](Server-Guide).
 
-> **Coming in 2.2:** nothing on this page has shipped yet. It describes the 2.2 build for Minecraft 26.3 on Fabric and NeoForge, ahead of the 2.2.0 release, and may still move before then. The 1.21.11 and 1.21.1 builds of 2.2 are meant to match it; where one differs, this page will say so when it ships. Everything 2.1.1 already has keeps working as [Configuration](Configuration) describes it.
+> **Note:** this page is about Hempdustry 2.2.0, on Fabric and NeoForge for Minecraft 26.3, 1.21.11 and 1.21.1. The three are the same here except where a sentence names one of them. The last builds for older Minecraft versions (2.1.2 and 2.1.0) have only what is not marked *New in 2.2*: one config file, no game rules, and `/hempdustry reload` as the one command.
 
 **On this page:** [What takes effect when](#what-takes-effect-when) · [The two config files](#the-two-config-files) · [hempdustry.json](#hempdustryjson) · [hempdustry-client.json](#hempdustry-clientjson) · [Game rules](#game-rules) · [Seeing what a server runs with](#seeing-what-a-server-runs-with) · [Datapack registries](#datapack-registries) · [The grow climate file](#the-grow-climate-file) · [The genetics file](#the-genetics-file) · [The Sifting Box's recipes](#the-sifting-boxs-recipes) · [Tags that act as switches](#tags-that-act-as-switches) · [Removing wild plants](#removing-wild-plants) · [Refusing a hit from code](#refusing-a-hit-from-code) · [A pack without smoking or edibles](#a-pack-without-smoking-or-edibles)
 
@@ -35,7 +35,7 @@ From 2.2 a typo costs only itself:
 - **A file that is not JSON at all** applies nothing.
 - In all three cases **the file is left exactly as it is**, so the typo can be found and fixed.
 
-Keys added in 2.2 are marked *From 2.2*; the rest are 2.1's, explained at length on [Configuration](Configuration).
+Keys added in 2.2 are marked *New in 2.2*; the rest are 2.1's, explained at length on [Configuration](Configuration).
 
 ### hempdustry.json
 
@@ -66,8 +66,8 @@ A world can also turn `enabled` and `greenOut` off for itself alone, with [game 
 | `cropGrowthMultiplier` | `1.0` | 0.05–20.0 | How fast every strain grows, in fields, Grow Pots and Hydro Trays alike |
 | `machineSpeedMultiplier` | `1.0` | 0.05–20.0 | How fast the Decarboxylator and the Hemp Press work. From 2.2 players' JEI and REI pages and the press's screw follow the server's value |
 | `creepersSeekHemp` | `true` | — | `false`: creepers no longer wander into open-sky hemp fields. From 2.2 the same switch also stops endermen coming to Ender Haze and drowned to ripe Maui Wowie, a harvested Ender Haze provoking the endermen, an opened Stash Jar or storage a player takes buds out of drawing creepers, and the smell of loose buds, or of buds in a bag, giving a player away to them, even sneaking; which mobs take the field and stash walks is the [tags](#tags-that-act-as-switches)' say. The key keeps its 2.1 name; its game rule is `hempdustry:mobs_drawn_to_hemp` |
-| `mildew` | `true` | — | From 2.2 hemp catches powdery mildew in the open too, rarely, and more often under glass or a roof. `false`: no plant catches it, and one that has it is clean on its next random tick |
-| `plantStress` | `true` | — | *From 2.2.* `false`: nothing stresses flowering hemp into seeding its own buds (overfeeding, overwatering, a dry bed, a stagnant tray, bone-dry farmland, a lost light); a stressed plant is healthy again on its next random tick |
+| `mildew` | `true` | — | Hemp catches powdery mildew rarely in the open, more often under glass or a roof. `false`: no plant catches it, and one that has it is clean on its next random tick. *New in 2.2* on 1.21.11 and 1.21.1, where 2.1 had no mildew; 2.1 on 26.3 and 26.2 had it under a roof only |
+| `plantStress` | `true` | — | *New in 2.2.* `false`: nothing stresses flowering hemp into seeding its own buds (overfeeding, overwatering, a dry bed, a stagnant tray, bone-dry farmland, a lost light); a stressed plant is healthy again on its next random tick |
 
 **Read by:** the server. **Takes effect:** `/hempdustry reload`, at once.
 
@@ -90,15 +90,15 @@ A world can also turn `enabled` and `greenOut` off for itself alone, with [game 
 |---|---|---|---|
 | `enabled` | `true` | — | `false`: the mod adds nothing to vanilla's loot tables, whatever the switches below it say |
 | `chanceMultiplier` | `1.0` | 0.0–10.0 | Scales every chance an addition comes with; each stays between 0 and 1 |
-| `grassSeeds` | `true` | — | *From 2.2.* Hemp seeds from broken tall grass and large ferns |
-| `chestSeeds` | `true` | — | *From 2.2.* Seed stashes in chests: dungeons, mineshafts, mansions, outposts, shipwrecks, village houses, the desert temple, the Nether's fortresses and bastions, end cities, camps, the Ancient City's ice box, ocean ruins. Off, most strains that grow wild in one place only are found only there |
-| `chestBuds` | `true` | — | *From 2.2.* Buds in Ancient City chests, buried treasure and bastion treasure, and schwag in shipwreck supply chests |
-| `archaeologySeeds` | `true` | — | *From 2.2.* Seeds in brushed suspicious sand and gravel, and in a sniffer's dig |
-| `barterSeeds` | `true` | — | *From 2.2.* Nether seeds among a piglin's barters |
-| `shipwreckFiber` | `true` | — | *From 2.2.* Hemp fibre and canvas in shipwreck supply chests |
-| `fisherBait` | `true` | — | *From 2.2.* Toasted hemp seeds in a village fisher's chest |
-| `fishingJunk` | `true` | — | *From 2.2.* Hemp fibre among fishing junk |
-| `discs` | `true` | — | *From 2.2.* The mod's music discs in dungeon and mansion chests. Creepers still drop them, by vanilla's tag |
+| `grassSeeds` | `true` | — | *New in 2.2.* Hemp seeds from broken tall grass and large ferns |
+| `chestSeeds` | `true` | — | *New in 2.2.* Seed stashes in chests: dungeons, mineshafts, mansions, outposts, shipwrecks, village houses, the desert temple, the Nether's fortresses and bastions, end cities, the Ancient City's ice box, ocean ruins, and on 26.3 abandoned camps. Off, most strains that grow wild in one place only are found only there |
+| `chestBuds` | `true` | — | *New in 2.2.* Buds in Ancient City chests, buried treasure and bastion treasure, and schwag in shipwreck supply chests |
+| `archaeologySeeds` | `true` | — | *New in 2.2.* Seeds in brushed suspicious sand and gravel, and in a sniffer's dig |
+| `barterSeeds` | `true` | — | *New in 2.2.* Nether seeds among a piglin's barters |
+| `shipwreckFiber` | `true` | — | *New in 2.2.* Hemp fibre and canvas in shipwreck supply chests |
+| `fisherBait` | `true` | — | *New in 2.2.* Toasted hemp seeds in a village fisher's chest |
+| `fishingJunk` | `true` | — | *New in 2.2.* Hemp fibre among fishing junk |
+| `discs` | `true` | — | *New in 2.2.* The mod's music discs in dungeon and mansion chests. Creepers still drop them, by vanilla's tag |
 
 **Read by:** the server. **Takes effect:** `/hempdustry reload`, then `/reload`.
 
@@ -106,7 +106,7 @@ The nine switches from `grassSeeds` down are new in 2.2: each takes away one kin
 
 The loot tables are built when the server starts and by `/reload`, which does not read this file: after a change here, run `/hempdustry reload` **and then** `/reload`. `/hempdustry reload` says so whenever the loot settings it reads are not the ones the tables were built with, until a `/reload` builds them again.
 
-On NeoForge every pool the mod adds to a table has a name, `hempdustry:<kind>`, the same whichever switches are off, so a KubeJS or loot-event script can find it: `seeds`, `pale_seeds`, `grove_seeds`, `desert_seeds`, `nether_seeds`, `stable_seeds`, `end_seeds`, `city_seeds`, `ocean_seeds`, `grass_seeds`, `sniffer_seeds`, `buds`, `fibre`, `schwag`, `industrial_hemp_seeds`, `discs`, and `sport_seeds/<seeds id>`, one per seed item however many strains share it (Dud Weed's: `sport_seeds/hempdustry/dud_weed_seeds`). *Changed in 2.2:* 2.1 numbered them `hempdustry:added_0`, `added_1`… in the order they went in. The rest are entries added inside vanilla's own pools, which have no name of their own. Fabric's pools have no names.
+On NeoForge every pool the mod adds to a table has a name, `hempdustry:<kind>`, the same whichever switches are off, so a KubeJS or loot-event script can find it: `seeds`, `pale_seeds`, `grove_seeds`, `desert_seeds`, `nether_seeds`, `stable_seeds`, `end_seeds`, `city_seeds`, `ocean_seeds`, `grass_seeds`, `sniffer_seeds`, `buds`, `fibre`, `schwag`, `industrial_hemp_seeds`, `discs`, and `sport_seeds/<seeds id>`, one per seed item however many strains share it (Dud Weed's: `sport_seeds/hempdustry/dud_weed_seeds`). `grove_seeds` is on 26.3 only, the one line with abandoned camps. *Changed in 2.2:* 2.1 numbered them `hempdustry:added_0`, `added_1`… in the order they went in. The rest are entries added inside vanilla's own pools, which have no name of their own. Fabric's pools have no names.
 
 > **Watch out:** with `chestSeeds: false`, most strains that grow wild in one place only can still be found there, and nowhere else. With `discs: false`, the two music discs come only from creepers.
 
@@ -115,11 +115,11 @@ On NeoForge every pool the mod adds to a table has a name, `hempdustry:<kind>`, 
 | Key | Default | Range | What it does |
 |---|---|---|---|
 | `updateCheck` | `true` | — | On start-up, ask whether a newer Hempdustry exists and say so once in chat. Turn it off in a modpack |
-| `biomeTintStrength` | `0.35` | 0–1 | How far Purple Kush and Lemon Haze are pulled towards the local grass colour; 0 is as painted, 1 vanilla's full grass tint |
+| `biomeTintStrength` | `0.35` | 0–1 | How far the field strains (Purple Kush, Lemon Haze, Industrial Hemp and Ditchweed, Ruderalis, Cherry Wine, Dud Weed) are pulled towards the local grass colour; 0 is as painted, 1 vanilla's full grass tint |
 | `ripeAroma` | `true` | — | The wisps that curl off a ripe plant |
-| `animations` | `auto` | `auto`, `vanilla`, `off` | *From 2.2.* How the game animates a player smoking, coughing, sniffing a jar or kicking a footbag: `auto` follows whatever animates the rest of the body, `vanilla` keeps vanilla's rigid style, `off` shows none |
-| `fanPuffs` | `true` | — | *From 2.2.* The puffs of air a running Grow Fan lets off down its lane. The fan blows either way |
-| `terpenePuffs` | `true` | — | *From 2.2.* The puff a Stash Jar lets off when a hand opens it. The smell still gets out either way |
+| `animations` | `auto` | `auto`, `vanilla`, `off` | *New in 2.2.* How the game animates a player smoking, coughing, sniffing a jar or (on 26.3) kicking a footbag: `auto` follows whatever animates the rest of the body, `vanilla` keeps vanilla's rigid style, `off` shows none |
+| `fanPuffs` | `true` | — | *New in 2.2.* The puffs of air a running Grow Fan lets off down its lane. The fan blows either way |
+| `terpenePuffs` | `true` | — | *New in 2.2.* The puff a Stash Jar lets off when a hand opens it. The smell still gets out either way |
 
 **Read by:** each player's own game, from `config/hempdustry-client.json`; a server never reads it. **Takes effect:** the player's game starts; in a game hosting its own world, `/hempdustry reload`.
 
@@ -127,7 +127,7 @@ On NeoForge every pool the mod adds to a table has a name, `hempdustry:<kind>`, 
 
 ## Game rules
 
-*From 2.2.* 5 boolean game rules let a world turn a switch off for itself alone, while the config turns it off everywhere. They sit under the heading **Hempdustry** on the Game Rules screen when a world is created, and `/gamerule` sets them in a running world:
+*New in 2.2.* 5 boolean game rules let a world turn a switch off for itself alone, while the config turns it off everywhere. They sit under the heading **Hempdustry** on the Game Rules screen when a world is created (on Minecraft 1.21.1, whose screen has only vanilla's headings, under **Miscellaneous**), and `/gamerule` sets them in a running world:
 
 ```
 /gamerule hempdustry:effects false
@@ -145,7 +145,7 @@ Each one defaults to `true`, and the feature runs only where **both** the config
 
 ## Seeing what a server runs with
 
-*From 2.2.* Two commands under `/hempdustry`, at permission level 2 beside `reload` (operators, command blocks, functions and the console), and one line in the log.
+*New in 2.2.* Two commands under `/hempdustry`, at permission level 2 beside `reload` (operators, command blocks, functions and the console), and one line in the log.
 
 ### /hempdustry config
 
@@ -186,13 +186,13 @@ It is what to look for in a log someone sends when hemp "does not work". It is w
 
 | Registry | Folder in a datapack | Shipped entries | A partial file | Holds |
 |---|---|---|---|---|
-| `hempdustry:terpene` | `data/<namespace>/hempdustry/terpene/` | 12 (`borneol` … `terpinolene`) | no: write every field | *From 2.2.* Each terpene's colour and name, which a strain's chemotype names |
+| `hempdustry:terpene` | `data/<namespace>/hempdustry/terpene/` | 12 (`borneol` … `terpinolene`) | no: write every field | *New in 2.2.* Each terpene's colour and name, which a strain's `terpene` key names |
 | `hempdustry:strain` | `data/<namespace>/hempdustry/strain/` | 18 (`beldia` … `white_widow`) | no: write every field | [Every strain and every smokeable resin; 2.2 adds potency, genes, resin, resistances and a chemotype to the sheet](Datapacks#strains) |
 | `hempdustry:device` | `data/<namespace>/hempdustry/device/` | `bong`, `spliff`, `vaporizer`, `wooden_pipe` | no: write every field | [The spliff, pipe, bong and vaporizer: duration, cooldown, cough, nausea and green-out odds](Datapacks#devices) |
 | `hempdustry:edible` | `data/<namespace>/hempdustry/edible/` | `default` | no: write every field | [The edibles' effects by dose and quality, onset and length](Datapacks#edibles) |
 | `hempdustry:green_out` | `data/<namespace>/hempdustry/green_out/` | `default` | no: write every field | [The green-out's odds by dose, its effects and lock-out](Datapacks#green-outs) |
-| `hempdustry:grow_climate` | `data/<namespace>/hempdustry/grow_climate/` | `default` | yes: leave out any key | *From 2.2.* [Powdery mildew's odds by air and humidity, the Grow Fan's lane, the Dehumidifier's reach, the plant-stress odds, bone meal's failures](#the-grow-climate-file) |
-| `hempdustry:genetics` | `data/<namespace>/hempdustry/genetics/` | `default` | yes: leave out any key | *From 2.2.* [What bud tiers, potency bands, resin steps and resistance steps are worth](#the-genetics-file) |
+| `hempdustry:grow_climate` | `data/<namespace>/hempdustry/grow_climate/` | `default` | yes: leave out any key | *New in 2.2.* [Powdery mildew's odds by air and humidity, the Grow Fan's lane, the Dehumidifier's reach, the plant-stress odds, bone meal's failures](#the-grow-climate-file) |
+| `hempdustry:genetics` | `data/<namespace>/hempdustry/genetics/` | `default` | yes: leave out any key | *New in 2.2.* [What bud tiers, potency bands, resin steps and resistance steps are worth](#the-genetics-file) |
 
 - **Where the files go:** `data/<namespace>/hempdustry/<registry>/<id>.json` inside a datapack — note the extra `hempdustry/` folder after the namespace. A file put straight under `data/<namespace>/<registry>/` is silently ignored. The mod reads one entry, `default`, from `grow_climate`, `genetics`, `edible` and `green_out`; to change it, put your file at the mod's own path, `data/hempdustry/hempdustry/grow_climate/default.json`, in a pack above the mod's.
 - **A datapack** is a folder or zip in the world's `datapacks/` folder (`world/datapacks/` on a server). A modpack can also ship it through a mod that loads global datapacks.
@@ -204,7 +204,7 @@ It is what to look for in a log someone sends when hemp "does not work". It is w
 
 ## The grow climate file
 
-*From 2.2.* `data/hempdustry/hempdustry/grow_climate/default.json`: powdery mildew's odds and what scales them, the Grow Fan's lane, the Dehumidifier's reach, the odds of each cause of plant stress, and bone meal's failures. 29 numbers; a key ending in `_one_in` is odds, so a larger number is rarer. The `stress` odds are for a plant of neutral resistance; a plant's own resistance then scales them.
+*New in 2.2.* `data/hempdustry/hempdustry/grow_climate/default.json`: powdery mildew's odds and what scales them, the Grow Fan's lane, the Dehumidifier's reach, the UV-C Lamp's work at night, the odds of each cause of plant stress, and bone meal's failures. 32 numbers; a key ending in `_one_in` is odds, so a larger number is rarer. The `stress` odds are for a plant of neutral resistance; a plant's own resistance then scales them.
 
 | Key | Shipped | Range | What it is |
 |---|---|---|---|
@@ -231,6 +231,9 @@ It is what to look for in a log someone sends when hemp "does not work". It is w
 | `dehumidifier.above` | `2` | 0–8 | how far above it |
 | `dehumidifier.dries` | `2` | 0–3 | humidity steps it takes off a roofed plant in reach |
 | `dehumidifier.steps_per_level` | `64` | 1 or more | growth steps of the plants it dries that make one level of condensate in its tank |
+| `uvc_lamp.reach` | `2` | 0–8 | the UV-C Lamp's reach to each side (a square 2 × reach + 1 across), in the three blocks over a plant's top, as a Grow Lamp's |
+| `uvc_lamp.cure_one_in` | `16` | 1–1,000,000 | a mildewed plant under a lit lamp, in the dark, comes clean on 1 in this many of its random ticks, ripe or not |
+| `uvc_lamp.night_factor` | `0.5` | 0–64 | factor on the mildew odds, catching it and being reached, for a plant in the dark under a lit lamp |
 | `stress.overfed_one_in` | `9` | 1–1,000,000 | bone meal on a plant in a fed Grow Pot or Hydro Tray stresses it 1 in this many times |
 | `stress.overwatered_one_in` | `4` | 1–1,000,000 | a bottle poured into a pot that is still wet |
 | `stress.dry_bed_one_in` | `3` | 1–1,000,000 | a growth step in a dry pot or tray |
@@ -251,7 +254,7 @@ The Grow Fan's and the Dehumidifier's pages in JEI and REI read their numbers fr
 
 ## The genetics file
 
-*From 2.2.* `data/hempdustry/hempdustry/genetics/default.json`: what each bud tier, potency band, resin step and resistance step is worth. 51 numbers. A value out of its range refuses the file, and with it the world.
+*New in 2.2.* `data/hempdustry/hempdustry/genetics/default.json`: what each bud tier, potency band, resin step and resistance step is worth. 51 numbers. A value out of its range refuses the file, and with it the world.
 
 **Bud tiers.** They sit in the file's `tiers` object, one object per tier (`mids`, `dank`, `top_shelf`, `epic`), so a pack that only lowers Mids' weight writes `{ "tiers": { "mids": { "weight": 50 } } }`; a `mids` object at the top of the file is not read. `weight` and `quality` decide a harvest's tier as vanilla weighs a loot entry: `weight + quality × luck`, never below 0, where luck is the plant's grow luck plus the harvester's Luck attribute. The other four multiply what the bud does when smoked: the device's `cough`, `nausea` and `green_out` odds, and the `duration` of its own effects.
 
@@ -301,7 +304,7 @@ The middle of each ladder is not in the file and cannot move: a mid band adds no
 
 ## The Sifting Box's recipes
 
-*From 2.2.* The Sifting Box's rates are recipes of the type `hempdustry:sifting`, one per input, in `data/<namespace>/recipe/`, so `/reload` reads them and JEI and REI show them. The shipped four:
+*New in 2.2.* The Sifting Box's rates are recipes of the type `hempdustry:sifting`, one per input, in `data/<namespace>/recipe/`, so `/reload` reads them and JEI and REI show them. The shipped four:
 
 | Recipe | Ingredient | `screen` | `levels` | `resin_levels` |
 |---|---|---|---|---|
@@ -320,7 +323,7 @@ The middle of each ladder is not in the file and cannot move: a mid band adds no
 }
 ```
 
-- `ingredient` (required): any ingredient. The shipped recipes name the `#hempdustry:siftable/*` tags, which stay the easiest way to add an item at an existing rate.
+- `ingredient` (required): any ingredient. The shipped recipes name the `#hempdustry:siftable/*` tags, which stay the easiest way to add an item at an existing rate. On Minecraft 1.21.1 an ingredient is written in that version's form, `{"tag": "hempdustry:siftable/flower"}` or `{"item": "…"}`, as the mod's own files there are.
 - `screen` (default `plant`): `plant` for buds and leaves, `kief` for the finer second pass. The two never share a batch.
 - `levels` (required, 0 to 7): how far one piece fills the screen, which takes 7 levels. The whole part is certain and the fraction is a chance: `0.15` is a 15% chance of a level. A wash in iced water multiplies it by the kind of ice around the box.
 - `resin_levels` (optional, 0 to 7): for a bud that carries a resin step, used instead of `levels`, times that step's `resin.sieve` factor from [the genetics file](#the-genetics-file) for its strain's texture. A strain's bud with no step written on it carries the step its harvest leaves unwritten: very rich in `#hempdustry:siftable/resinous` (a very rich Beldía, or one from 2.1), average in any other tag. So every bud of a strain is read by its step, and a recipe's `levels` reaches only what is not a strain's bud (a leaf, kief, an item a pack adds): to move a strain's buds, move `resin_levels`.
@@ -335,16 +338,16 @@ Each of these decides a mechanic by what it holds. Add to one in a datapack, or 
 
 | Tag | Kind | Ships with | What it decides |
 |---|---|---|---|
-| `#hempdustry:drawn_to_hemp` | entity type | `minecraft:creeper` | *From 2.2.* Mobs that now and then wander into a grown, open-sky hemp field and lurk there. Only a mob that walks by paths can take the walk |
-| `#hempdustry:drawn_to_stash` | entity type | `minecraft:creeper` | *From 2.2.* Mobs an opened Stash Jar draws to it, and any storage a player takes buds out of, and that smell loose buds on a player, even sneaking |
+| `#hempdustry:drawn_to_hemp` | entity type | `minecraft:creeper` | *New in 2.2.* Mobs that now and then wander into a grown, open-sky hemp field and lurk there. Only a mob that walks by paths can take the walk |
+| `#hempdustry:drawn_to_stash` | entity type | `minecraft:creeper` | *New in 2.2.* Mobs an opened Stash Jar draws to it, and any storage a player takes buds out of, and that smell loose buds on a player, even sneaking |
 | `#hempdustry:hemp_crops` | block | 13 entries | What counts as a hemp plant: the field creepers seek, *Trim Season*, a Grow Pot or Hydro Tray harvesting the plant on it when broken |
 | `#hempdustry:mildew_resistant` | block | nothing | Crops that never catch powdery mildew |
-| `#hempdustry:fan_passes_through` | block | `#minecraft:bars`, `#minecraft:fences`, `#minecraft:fence_gates`, the eight copper grates, mangrove roots, and `#c:fences` and `#c:fence_gates` (optional) | *From 2.2.* What a Grow Fan's wind blows through whatever its shape. Anything else in the lane stops the wind when its collision shape covers three quarters of the face the wind meets: a full block, leaves, a chest, stairs, a closed door or a pane window across the wind stop it; a slab, a bed, a lantern, a lone pane or post, a closed trapdoor lying flat let it by. A block cuts only its own line of the lane, one block wide and high; the plants beside it are still blown on. A pack adds its own grilles and meshes here |
-| `#hempdustry:leaks_the_smell` | item | `#minecraft:bundles`, and the backpacks of Sophisticated Backpacks, Traveler's Backpack, Nemo's Backpacks and yyz's Backpack (each optional) | *From 2.2.* The bags that let the smell of the buds inside them out: carried, or worn in a Curios or Trinkets slot, a bag of buds gives a player away as loose buds do. Anything else carried that holds items holds the smell in (a chest, a shulker box, a Stash Jar until a hand opens it). A pack adds its own bags here |
-| `#hempdustry:stash_jar_storable` | item | `#hempdustry:buds`, `hempdustry:schwag` | *From 2.2.* What a Stash Jar takes, by hand, hopper or pipe |
+| `#hempdustry:fan_passes_through` | block | `#minecraft:bars`, `#minecraft:fences`, `#minecraft:fence_gates`, the eight copper grates, mangrove roots, and `#c:fences` and `#c:fence_gates` (optional) | *New in 2.2.* What a Grow Fan's wind blows through whatever its shape. Anything else in the lane stops the wind when its collision shape covers three quarters of the face the wind meets: a full block, leaves, a chest, stairs, a closed door or a pane window across the wind stop it; a slab, a bed, a lantern, a lone pane or post, a closed trapdoor lying flat let it by. A block cuts only its own line of the lane, one block wide and high; the plants beside it are still blown on. A pack adds its own grilles and meshes here. On Minecraft 1.21.1 it ships with `minecraft:iron_bars` where the newer lines name `#minecraft:bars` |
+| `#hempdustry:leaks_the_smell` | item | `#minecraft:bundles`, and the backpacks of Sophisticated Backpacks, Traveler's Backpack, Nemo's Backpacks and yyz's Backpack (each optional) | *New in 2.2.* The bags that let the smell of the buds inside them out: carried, or worn in a Curios or Trinkets slot, a bag of buds gives a player away as loose buds do. Anything else carried that holds items holds the smell in (a chest, a shulker box, a Stash Jar until a hand opens it). A pack adds its own bags here. On Minecraft 1.21.1, which has one bundle, it ships with `minecraft:bundle` where the newer lines name `#minecraft:bundles` |
+| `#hempdustry:stash_jar_storable` | item | `#hempdustry:buds`, `hempdustry:schwag` | *New in 2.2.* What a Stash Jar takes, by hand, hopper or pipe |
 | `#hempdustry:siftable/flower` | item | 10 entries | What the Sifting Box takes as flower; `siftable/resinous`, `siftable/trim` and `siftable/kief` beside it, each the ingredient of one [sifting recipe](#the-sifting-boxs-recipes) |
-| `#hempdustry:counts_as_harmful` | effect | `minecraft:glowing` | *From 2.2.* Effects `effects.debuffs: false` takes away although vanilla does not count them as harmful |
-| `#hempdustry:hush_silences` | game event | 14 entries | *From 2.2.* The vibrations Hush, Echo OG's effect, silences: those a body makes by itself (steps, swimming, eating, putting armour on). Whatever a body does to the world is still heard |
+| `#hempdustry:counts_as_harmful` | effect | `minecraft:glowing` | *New in 2.2.* Effects `effects.debuffs: false` takes away although vanilla does not count them as harmful |
+| `#hempdustry:hush_silences` | game event | 14 entries | *New in 2.2.* The vibrations Hush, Echo OG's effect, silences: those a body makes by itself (steps, swimming, eating, putting armour on). Whatever a body does to the world is still heard |
 
 - **The two mob tags are new in 2.2** and replace a rule written into the creeper itself. A mob put into one by `/reload` takes the walk once it is made again (a chunk loaded, a new spawn); one taken out stops at once. A modded creeper takes neither walk unless a pack lists it, even if it is a creeper underneath; listed in a tag, it takes that tag's walk (both, if it is in both), whatever goals of its own it has. Only mobs moved by goals take a walk: a mob a Brain walks (a villager, a piglin, a goat, an axolotl) takes none, whatever the tags say. A mob with a target never starts a walk and stops one under way, the shipped ones too: an enderman angry at a player it cannot reach, a drowned hit on land by day, or a creeper whose target is out of its path does not go to the plants while it hunts. A mod that lists its creepers in `#c:creepers` is added in one entry: `{"id": "#c:creepers", "required": false}`.
 - **`world.creepersSeekHemp`**, and the game rule `hempdustry:mobs_drawn_to_hemp` beside it, stay the one switch over both tags: with either off, no listed mob takes either walk.
@@ -365,19 +368,21 @@ Every wild plant generates in the biomes of one biome tag, on Fabric and NeoForg
 | `#hempdustry:beldia_gen` | wild Beldía (a ripe crop) | 1 |
 | `#hempdustry:cherry_wine_gen` | Wild Cherry Wine | 3 |
 | `#hempdustry:crimson_gen` | wild Crimson Weed (a ripe crop) | 1 |
-| `#hempdustry:ditchweed_gen` | Ditchweed | 6 |
+| `#hempdustry:ditchweed_gen` | Ditchweed | 7 |
 | `#hempdustry:echo_og_gen` | wild Echo OG (a ripe crop) | 1 |
 | `#hempdustry:ender_haze_gen` | wild Ender Haze (a ripe crop) | 1 |
 | `#hempdustry:indica_flower_gen_cave` | Wild Purple Kush, underground | 3 |
 | `#hempdustry:indica_flower_gen` | Wild Purple Kush | 27 |
 | `#hempdustry:maui_wowie_gen` | Wild Maui Wowie | 3 |
-| `#hempdustry:ruderalis_gen` | wild Ruderalis (a ripe crop) | 1 |
-| `#hempdustry:ruderalis_snowy_gen` | wild Ruderalis (a ripe crop), in snowy biomes | 1 |
+| `#hempdustry:ruderalis_gen` | wild Ruderalis (a ripe crop) | 4 |
+| `#hempdustry:ruderalis_snowy_gen` | wild Ruderalis (a ripe crop), in snowy biomes | 8 |
 | `#hempdustry:sativa_flower_gen` | Wild Lemon Haze | 18 |
 | `#hempdustry:sativa_flower_gen_rare` | Wild Lemon Haze, rarest | 2 |
 | `#hempdustry:sativa_flower_gen_sparse` | Wild Lemon Haze, thinner | 5 |
 | `#hempdustry:warped_kush_gen` | wild Warped Kush (a ripe crop) | 1 |
 | `#hempdustry:white_widow_gen` | Wild White Widow | 1 |
+
+On Minecraft 1.21.1, which has no pale garden, `#hempdustry:white_widow_gen` names it as an optional entry, so wild White Widow grows nowhere there unless a pack adds a biome to the tag.
 
 To remove Wild Lemon Haze from every badlands, for example, a datapack writes `data/hempdustry/tags/worldgen/biome/sativa_flower_gen_rare.json`:
 

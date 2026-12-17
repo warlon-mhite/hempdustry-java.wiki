@@ -18,7 +18,7 @@ H = Hempcrete → 1 **Block of Hemp Planks**
 
 Hempcrete is 4 Hemp Stems for 2 ([Hemp Materials](Hemp-Materials#hempcrete-and-hemp-brick)), so **one plank costs 12 stems**. Hemp wood is a material you grow into, not a first-night shelter.
 
-<img src="images/icons/hemp_planks.png" width="32" height="32" alt=""> A **Block of Hemp Planks** counts as planks everywhere vanilla asks for "any planks": crafting tables, chests, sticks (two planks make four), bowls, barrels, bookshelves, beds, wooden tools, shields — and the mod's **Wooden Pipe**. The **Hemp Planks Slab** counts as a wooden slab (composters, barrels, lecterns, daylight detectors, chiseled bookshelves). Those things come out as ordinary vanilla items: a chest made of hemp planks is a chest, and burns like one.
+<img src="images/icons/hemp_planks.png" width="32" height="32" alt=""> A **Block of Hemp Planks** counts as planks everywhere vanilla asks for "any planks": crafting tables, chests, sticks (two planks make four), bowls, barrels, bookshelves, beds, wooden tools, shields — and the mod's **Wooden Pipe**. The **Hemp Planks Slab** counts as a wooden slab (composters, barrels, lecterns, daylight detectors, chiseled bookshelves). Those things come out as ordinary vanilla items: a chest made of hemp planks is a chest, and burns like one. The slab also tops the mod's own **Stash Jar** *(new in 2.2)*, which takes no other slab ([Stash Jar](Stash-Jar)).
 
 > **Tip:** for more sticks out of hemp, skip the planks: two Hemp Stems stacked make a stick.
 
@@ -68,7 +68,7 @@ The whole hemp plank set is **fireproof**, exactly as Crimson and Warped wood ar
 
 **Also fireproof:** hemp bricks and hempcrete, placed as blocks ([below](#block-properties)).
 
-**What does burn** is the hemp *cloth* and loose plant: Hemp Wool, Hemp Carpet, the Hemp Bed, the Hemp Bale and the Block of Hemp Leaves — and hemp cloth catches more readily than sheep's wool. Numbers on [Hemp Materials](Hemp-Materials#fire-fuel-and-compost).
+**What does burn** is the hemp *cloth* and loose plant: Hemp Wool, Hemp Carpet, the Hemp Bed, the Hemp Bale and the Block of Hemp Leaves — and hemp cloth catches more readily than sheep's wool. So do the hemp plants in the field and the wild. Numbers on [Hemp Materials](Hemp-Materials#fire-fuel-and-compost).
 
 > **Watch out:** the fireproofing belongs to the hemp blocks, not to what you craft from them. Sticks, chests, crafting tables and bookshelves made from hemp planks are ordinary vanilla items and burn like any wood.
 

@@ -12,10 +12,11 @@ Check these in order:
 
 1. **Light.** Like wheat, hemp grows only at light level 9 or more. A plant in a dark room just sits there.
 2. **Headroom.** Purple Kush grows two blocks tall and Lemon Haze three. A plant with anything above it (a slab, a torch, a leaf block, even a carpet) stops at the height it can fit, and carries on by itself once you clear the space.
-3. **The ground.** Purple Kush and Lemon Haze need farmland, Beldía needs sand with water in reach, and any strain grows in a **Grow Pot** or a **Hydro Tray**. Dry farmland grows slowly, as it does for wheat, and a dry pot or tray grows like dry farmland however well it is fed. Beldía with no water in reach does not grow at all.
-4. **Patience.** Hemp grows at about wheat's pace, and Lemon Haze about a third slower than that.
+3. **The ground.** Purple Kush and Lemon Haze need farmland, Beldía needs sand with water in reach, and all three grow in a **Grow Pot** or a **Hydro Tray**. Several of the plants 2.2 adds have their own ground and light: Warped Kush on warped nylium, Ender Haze on end stone, Echo OG on sculk and only in the dark, Maui Wowie in water ([Strains](Strains)). Dry farmland grows slowly, as it does for wheat, and a dry pot or tray grows like dry farmland however well it is fed. Beldía with no water in reach does not grow at all.
+4. **Patience.** Hemp grows at about wheat's pace, and Lemon Haze about a third slower than that. Ruderalis cannot be hurried at all, and Echo OG feeds on experience instead of bone meal.
+5. **The season**, if Serene Seasons is installed: hemp rests in winter like the vanilla crops, unless it has glass over it ([Modpack Guide](Modpack-Guide)).
 
-On a server the owner can change the speed for everyone (`cropGrowthMultiplier`, [Configuration](Configuration)). More: [Growing Hemp](Growing-Hemp).
+On a server the owner can change the speed for everyone (`cropGrowthMultiplier`, [Configuration](Configuration)), and an operator can look at the plant and run `/hempdustry inspect`: it says what holds it back ([Commands](Commands#hempdustry-inspect)). More: [Growing Hemp](Growing-Hemp).
 
 ### Lemon Haze stopped growing halfway
 
@@ -65,6 +66,7 @@ Because raw cannabis does nothing, in the game as in life: the plant makes the i
 - **Chests:** dungeons, mineshafts, woodland mansions, pillager outposts and shipwreck supply chests, about one in three; plains and taiga village houses, rarely.
 - **Tall grass** and large ferns: one in a hundred, and not with shears.
 - **Beldía:** never from grass. Desert temple chests, desert village houses, suspicious sand at desert wells and pyramids, and wild plants along desert rivers.
+- **The plants 2.2 adds** each have places of their own: Cherry Wine in cherry groves, Ditchweed (Industrial Hemp's seeds) along water in plains and rivers, Ruderalis in taigas, trail ruins and from sniffers, and the rest in the Nether, the End, the Ancient Cities and the sea. Dud Weed is never wild: one ripe Industrial Hemp harvest in 64 drops its seed, and shipwreck supply chests sometimes hold one or two.
 
 Every place and every chance: [Finding Hemp](Finding-Hemp).
 
@@ -79,7 +81,7 @@ On Minecraft 1.21.11 and 26.x, a server no longer sends players its recipes (tha
 ### The bong won't stand on the table
 
 - **An empty bong** stands where you right-click a block with it.
-- **A packed bong** smokes on a plain right-click, so **sneak and right-click** to set it down. Its tooltip says so.
+- **A packed bong** smokes when you hold right-click, so **sneak and right-click** to set it down. Its tooltip says so.
 - Only bongs stand. The pipe and the vaporizer have nothing to stand as.
 
 A standing bong is for show: break it (one hit) and it comes back exactly as it went down, packed, worn, enchanted or named. Then smoke it from your hand. More: [Smoking Gear](Smoking-Gear).
@@ -88,14 +90,43 @@ A standing bong is for show: break it (one hit) and it comes back exactly as it 
 
 That is on purpose. A creeper is green and so is a grown hemp field, so now and then one wanders in, prowls between the plants for a while, and moves on. It is a wander, not a hunt:
 
-- only about half of all creepers care about hemp, and a field draws one at a time;
-- only plants at least two blocks tall count, and only under **open sky**. A roof, glass included, hides a field completely, and so does a crop that is still short.
+- only plants at least two blocks tall count, and only under **open sky**. A roof, glass included, hides a field completely, and so does a crop that is still short;
+- *changed in 2.2:* the riper the field, the more creepers notice it: about half of them once it is grown, three quarters once it flowers, all of them once it is ripe;
+- a field draws one creeper at a time, two once it is ripe.
 
-Wall and light a big field, or grow under glass. A server owner can turn it off with `creepersSeekHemp` in the `world` section of the config ([Configuration](Configuration)). More: [Growing Hemp](Growing-Hemp).
+Wall and light a big field, or grow under glass. A server owner can turn it off with `creepersSeekHemp` in the `world` section of the config, or in one world with the `hempdustry:mobs_drawn_to_hemp` game rule ([Configuration](Configuration)). More: [Growing Hemp](Growing-Hemp).
 
-### Is anything known to be wrong in 2.1.1?
+### Why do creepers come to my chest?
 
-Two things. **A hash spliff's name reads one level low**: two buds and a pinch of hash say II and give III. **Russian is not finished**: most of 2.1's new text shows in English there for now ([Translating](Translating)). The Redstone Vaporizer that lost its Scorched Hemp on a full inventory and the standing bong drawn only as an outline on Minecraft 1.21.1 are fixed in 2.1.1, and in the last 1.18.2 and 1.16.5 builds.
+*New in 2.2.* Because you took buds out of it. A stash opened by hand, a [Stash Jar](Stash-Jar) or any chest, barrel or other storage you take buds or schwag out of, **smells for two minutes**, and the creepers near it may come and wait by it until the smell fades: the more full stacks inside, the further it carries. Putting buds in does not open the smell, nor do hoppers and pipes, and an ender chest never smells.
+
+**Loose buds give you away too.** Carried in your inventory, a bundle or a backpack, they let a creeper notice you sooner, even sneaking. Buds in a shut Stash Jar, a shulker box or a chest carried as an item stay hidden. So keep the stash in a jar, and light the ground around it. The same switches as for hemp fields turn all of this off. More: [Stash Jar](Stash-Jar).
+
+### Why are my buds Mids?
+
+*New in 2.2.* Every bud gets a tier at harvest: **Mids**, **Dank**, **Top Shelf** or **Epic**. A plant left to itself gives mostly Mids and Dank. What raises the odds is the plant's **grow luck**: its hidden quality gene, each trim window you used, the light it grew under from start to finish (a Grow Lamp indoors counts most, then the sky), a working Hydro Tray at every step, and your own Luck when you harvest. A **stressed** or **mildewed** plant gives nothing but Mids. Mids still smokes, only shorter and with more coughing; Epic lasts half again as long and barely coughs.
+
+Not to be confused with the **Mid** potency band, which is how strong a bud is, not how good. Buds from before 2.2 read as Mid and Dank. More: [Genetics](Genetics).
+
+### My plants have white powder on them
+
+That is **powdery mildew** (*new in 2.2* on every Minecraft version). It starts rarely in a field and more often under glass or a roof, worst in a sealed, damp room, and spreads to a plant right beside it, never across a gap. It never kills a plant, and a ripe plant never catches it, but at harvest a quarter of a mildewed plant's buds come out as **Schwag** and the rest as Mids.
+
+To clear it, **shear the plant in a trim window**: the cut is the trim, and the sick leaf is thrown away. To keep it away, space your plants, stir the air with a **Grow Fan**, dry it with a **Dehumidifier**, and hang a **UV-C Lamp** over the plants for the night. On Minecraft 26.3, vanilla's sulfur gas clears it as well. Industrial Hemp, Ruderalis, Warped Kush, Crimson Weed, Ender Haze and Maui Wowie never catch it. More: [Grow Climate](Grow-Climate).
+
+### Can I turn mildew off?
+
+Yes. On a server or in single player, set `mildew` to `false` in the `world` section of `config/hempdustry.json` and run `/hempdustry reload`: no plant catches it, and a plant that has it is clean again on its next random tick. To turn it off in one world only, use the `hempdustry:mildew` game rule. A game rule can only turn off what the config leaves on. A datapack can also make one crop immune with the block tag `#hempdustry:mildew_resistant` ([Configuration](Configuration), [Tags](Tags)).
+
+### Why won't the Decarboxylator take my buds?
+
+*New in 2.2.* Because they have neither THC nor CBD in them. The Decarboxylator and the Infuser turn away **cannabinoid-free** buds (Dud Weed) and **CBG-dominant** ones (Echo OG): there is nothing in them for butter to carry. Both still smoke. Crafting also refuses to mix two chemotypes in one recipe. The chemotype is on every bud's tooltip ([Genetics](Genetics)).
+
+### Is anything known to be wrong?
+
+In 2.2.0, two things. **Russian is incomplete**: everything 2.2 adds, and most of what 2.1 added, shows in English there until a patch brings the translation in ([Translating](Translating)). **A hash spliff's name reads one level low**: two buds and a pinch of hash say II and give III.
+
+The older versions' last builds carry the known issues of their release: 2.1.2 on 26.2, 26.1.2 and 1.20.1 has the same spliff name, and its Russian shows part of 2.1's text in English.
 
 ## Servers
 
@@ -105,7 +136,7 @@ On the **server and on every player's game**: the same jar on both, there is no 
 
 ### How do I turn the effects off?
 
-In the server's `config/hempdustry.json`, in the `effects` section, set `"enabled": false`, then run `/hempdustry reload`. That one switch removes every effect and the green-outs with them: no hit can end other effects, empty a player's saturation or lock them out of smoking. Farming, building and food are untouched. Finer switches (nausea, the munchies, debuffs, the level caps) are on [Configuration](Configuration). The **Hemp only** preset on the website's [config builder](https://hempdustry.fun/#config-builder) writes this file for you.
+In the server's `config/hempdustry.json`, in the `effects` section, set `"enabled": false`, then run `/hempdustry reload`. That one switch removes every effect and the green-outs with them: no hit can end other effects, empty a player's saturation or lock them out of smoking. Farming, building and food are untouched. Finer switches (nausea, the munchies, debuffs, the level caps) are on [Configuration](Configuration). *New in 2.2:* to turn the effects off in one world alone, use the `hempdustry:effects` game rule (and `hempdustry:green_outs` for the green-outs only); a game rule can only turn off what the config leaves on. The **Hemp only** preset on the website's [config builder](https://hempdustry.fun/#config-builder) writes this file for you.
 
 ### Do I need `/reload`, `/hempdustry reload` or a restart?
 
@@ -113,9 +144,11 @@ In the server's `config/hempdustry.json`, in the `effects` section, set `"enable
 |---|---|
 | `config/hempdustry.json` | `/hempdustry reload` (operators only) |
 | recipes, loot tables, tags or advancements in a datapack | `/reload`, as in vanilla |
-| strains, or the device, edible or green-out data | **restart the server**: `/reload` does not re-read them |
+| the config's `loot` section | `/hempdustry reload`, then `/reload` or a restart: the loot tables are read again only then. `/hempdustry reload` says so when the loot changed |
+| a Hempdustry game rule | nothing: `/gamerule` takes effect at once |
+| strains, the device, edible or green-out data, or *(new in 2.2)* the grow climate or genetics files | **restart the server**: `/reload` does not re-read them |
 
-The config's loot settings act on the loot tables, so they show at the next `/reload` or restart. Commands: [Commands](Commands). Data: [Datapacks](Datapacks).
+The Sifting Box's rates are `hempdustry:sifting` recipes *(new in 2.2)*, so `/reload` reaches them like any recipe. Commands: [Commands](Commands). Data: [Datapacks](Datapacks).
 
 ### Is it heavy on a server?
 
@@ -123,7 +156,7 @@ It is built from vanilla's own parts: crops grow on random ticks like wheat, the
 
 ### Do players need my config file?
 
-No. Everything in it is applied by the server. The one exception is the `client` section (the update notice, how strongly hemp takes the biome's colour, the ripe-plant wisps), which each player sets in their own game.
+No. Everything in it is applied by the server. *Changed in 2.2:* each player's own preferences (the update notice, how strongly hemp takes the biome's colour, the ripe-plant wisps, the smoking animations, the puffs from a fan or a jar) live in their own `config/hempdustry-client.json`, which a server never reads ([Installation](Installation#the-update-notice)).
 
 ## Modpacks
 
@@ -135,15 +168,17 @@ Yes, monetised packs included, when the launcher downloads the mod. Embedding or
 
 Yes, for the three machines with an inventory. The **Decarboxylator**, the **Infuser** and the **Hemp Press** are ordinary containers on both loaders: on Fabric through Fabric's Transfer API, on NeoForge through NeoForge's item capability, which is what most pipe, conveyor and storage mods use. Hoppers feed them from above and from the sides, like a furnace, and empty the Decarboxylator from below. The other two also push their own output: the Infuser pours a finished batch from its spout into whatever stands there (a pipe takes a batch only once it has reached its best grade), and the Hemp Press pours over its back, since the heat sits underneath it.
 
-What stays hands-on: the Infuser's milk is poured by hand, the **Sifting Box** takes no hoppers or pipes, and rubbing a plant for charas is a right-click with shears. A **Grow Pot** or a **Hydro Tray** can be watered and fed from a dispenser. We test against each loader's API, not against every mod.
+What stays hands-on: the Infuser's milk is poured by hand, the **Sifting Box** takes no hoppers or pipes, and rubbing a plant for charas is a right-click with shears. A **Grow Pot** or a **Hydro Tray** can be watered and fed from a dispenser.
+
+*New in 2.2:* a **Stash Jar** lets hoppers and pipes put buds and schwag in and take them out, and tells a pipe or storage network how much room it has left for each kind, so nothing is sent that it would refuse; a comparator reads how full it is. The **Dehumidifier**'s tank empties into a pipe a level at a time. A dispenser holding shears trims hemp in an unused trim window and cures its mildew, but the charas rub stays a hand's work. We test against each loader's API, not against every mod.
 
 ### Can I change the recipes?
 
-Yes. The crafting recipes and the three machine recipe types (decarboxylating, infusing, pressing) are ordinary datapack recipes, so a datapack, KubeJS or CraftTweaker can change them. Strains, devices, edibles and green-outs are datapack data too. See [Datapacks](Datapacks) and [Custom Strains](Custom-Strains).
+Yes. The crafting recipes and the three machine recipe types (decarboxylating, infusing, pressing) are ordinary datapack recipes, so a datapack, KubeJS or CraftTweaker can change them. The Sifting Box's rates are `hempdustry:sifting` recipes *(new in 2.2)*. Strains, devices, edibles and green-outs are datapack data too, and so, since 2.2, are the grow climate and what the genetics are worth. See [Datapacks](Datapacks) and [Custom Strains](Custom-Strains).
 
 ### Should I turn off the update notice?
 
-Usually, yes: a pack decides when the mod updates. Set `updateCheck` to `false` in the `client` section of the config you ship ([Installation](Installation#the-update-notice)).
+Usually, yes: a pack decides when the mod updates. Set `updateCheck` to `false` in the `client` section of the `config/hempdustry.json` you ship: since 2.2, a player's game starts its own `hempdustry-client.json` from that section the first time ([Installation](Installation#the-update-notice)).
 
 ## Mod history
 
@@ -161,7 +196,7 @@ Hempdustry 2 is for **Minecraft Java Edition**: **26.3, 1.21.11 and 1.21.1** on 
 
 ### Which versions still get updates?
 
-**Minecraft 26.3, 1.21.11 and 1.21.1**, on Fabric and NeoForge: every fix, and 2.2 when it comes ([Roadmap](Roadmap)). The others ended with 2.1.1: **26.2**, **26.1.2** and **1.20.1** have 2.1.1 as their last build, **1.18.2** and **1.16.5** have 2.1.0. Those builds keep working and stay up for download, but get no more fixes. A world moves up to a version that is still updated as any Minecraft world does ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
+**Minecraft 26.3, 1.21.11 and 1.21.1**, on Fabric and NeoForge: they have 2.2.0, and every fix and update after it ([Roadmap](Roadmap)). The others have none of 2.2: **26.2**, **26.1.2** and **1.20.1** ended with 2.1.2, **1.18.2** and **1.16.5** with 2.1.0. Those builds keep working and stay up for download, but get no more fixes. A world moves up to a version that is still updated as any Minecraft world does ([Installation](Installation#moving-a-world-to-a-newer-minecraft)).
 
 ### Is EMI supported?
 

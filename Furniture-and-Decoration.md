@@ -1,6 +1,6 @@
 [Home](Home) › Building › Furniture and Decoration
 
-The things that make a hemp house a home: the Hemp Bed, the Hemp Harness for a happy ghast, hemp carpet for llamas, the cannabis leaf banner pattern, seven paintings and two music discs — plus pointers to the smoking gear and food you can set out on display.
+The things that make a hemp house a home: the Hemp Bed, the Hemp Harness for a happy ghast, hemp carpet for llamas, the cannabis leaf banner pattern, eight paintings and two music discs — plus pointers to the smoking gear and food you can set out on display.
 
 **On this page:** [Hemp Bed](#hemp-bed) · [Hemp Harness](#hemp-harness) · [Hemp Carpet on llamas](#hemp-carpet-on-llamas) · [Cannabis leaf banner pattern](#cannabis-leaf-banner-pattern) · [Paintings](#paintings) · [Music discs](#music-discs) · [More to put on display](#more-to-put-on-display)
 
@@ -69,7 +69,7 @@ The layer is named after its colour (*Green Cannabis Leaf*, *Black Cannabis Leaf
 
 ## Paintings
 
-Seven paintings by Warlon Mhite hang among vanilla's. There is no special item: craft a vanilla Painting — 8 Sticks around any wool, or around **Hemp Wool** — and hang it.
+Eight paintings hang among vanilla's, seven by Warlon Mhite and one by Geanator. There is no special item: craft a vanilla Painting — 8 Sticks around any wool, or around **Hemp Wool** — and hang it.
 
 ![Six of the paintings on a gallery wall](images/screens/wall.webp)
 
@@ -81,13 +81,16 @@ Seven paintings by Warlon Mhite hang among vanilla's. There is no special item: 
 | Pineapple Express | Warlon Mhite | 2 × 3 | `hempdustry:pineapple_express` |
 | Hendrix | Warlon Mhite | 2 × 2 | `hempdustry:hendrix` |
 | Marley *(new in 2.1)* | Warlon Mhite | 2 × 2 | `hempdustry:marley` |
+| Gondwana *(new in 2.2)* | Geanator | 2 × 2 | `hempdustry:gondwana` |
 | Rihanna | Warlon Mhite | 1 × 2 | `hempdustry:rihanna` |
+
+<img src="images/icons/gondwana.png" width="64" height="64" alt="The painting Gondwana"> *Gondwana*, new in 2.2, is a band portrait in a carved frame between green, gold and red. It hangs from any Painting like the others: a 2 × 2 space can give it, or Hendrix, Marley or one of vanilla's.
 
 > **Tip:** when you hang a painting, the game picks at random among the **largest** paintings that fit the space — vanilla's and these alike. To get a particular size, frame off a patch of wall exactly that size before you hang it; break it and try again for another of the same size.
 
 A painting item carrying one of them shows its title and artist in its tooltip, as vanilla's do. *(On Minecraft 1.21.11 they were missing in 2.0.x; fixed in 2.1.)*
 
-The paintings are pixel art by Warlon Mhite. The art is the mod's; the people depicted are not ours to license — see [About](About).
+The paintings are pixel art, *Gondwana* by Geanator and the rest by Warlon Mhite. The art is the mod's; the people depicted are not ours to license — see [About](About).
 
 ## Music discs
 
@@ -110,6 +113,7 @@ The music is Nefuß's, licensed CC BY-NC-SA 4.0; the game shows the artist and t
 ## More to put on display
 
 - **Bongs stand up.** Right-click with an empty bong to stand it on a surface; sneak and right-click to put down a packed one. Break it and it comes back exactly as it went down.
+- **A Stash Jar stands where you set it** *(new in 2.2)*, a glass jar with a lid, and from 24 to 26 December every jar comes gift-wrapped with a red ribbon and a bow. [Stash Jar](Stash-Jar).
 - **A hashish bar is a block.** Set it down and cut pieces off it with a sword or a knife, and watch it shrink. [Hash and Concentrates](Hash-and-Concentrates).
 - **Space Cake** is placed and eaten a slice at a time, like vanilla's cake — every bite dosed. [Edibles](Edibles).
 - **The Hemp Shelf** shows whatever you put on it (Minecraft 1.21.11 and 26.x). [Building Blocks](Building-Blocks#hemp-shelf).

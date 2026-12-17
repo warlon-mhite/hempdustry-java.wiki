@@ -1,13 +1,13 @@
 [Home](Home) › Reference › Items and Blocks
 
-Every item and block Hempdustry 2.1 adds, grouped the way you meet them, with the ID you need for
+Every item and block Hempdustry 2.2 adds, grouped the way you meet them, with the ID you need for
 `/give`, a datapack or a recipe script. Follow the links for how each one works.
 
 > **Tip:** in game, JEI or REI (and EMI on Minecraft 1.21.1) show every recipe and every use of an
 > item. Everything below is also in the **Hempdustry** creative tab.
 
 **On this page:** [Plants, seeds and buds](#plants-seeds-and-buds) · [Indoor growing](#indoor-growing) ·
-[Smoking gear](#smoking-gear) · [Hash and concentrates](#hash-and-concentrates) ·
+[Smoking gear](#smoking-gear) · [Stash Jars](#stash-jars) · [Hash and concentrates](#hash-and-concentrates) ·
 [The cannabutter kitchen](#the-cannabutter-kitchen) · [Edibles](#edibles) · [Hemp food](#hemp-food) ·
 [Fibre and cloth](#fibre-and-cloth) · [Building blocks](#building-blocks) ·
 [Furniture and decoration](#furniture-and-decoration) · [The hemp outfit](#the-hemp-outfit) ·
@@ -17,31 +17,61 @@ Every item and block Hempdustry 2.1 adds, grouped the way you meet them, with th
 
 ## Plants, seeds and buds
 
-More on: [Strains](Strains) · [Growing Hemp](Growing-Hemp) · [Finding Hemp](Finding-Hemp)
+More on: [Strains](Strains) · [Growing Hemp](Growing-Hemp) · [Finding Hemp](Finding-Hemp) · [Genetics](Genetics)
 
 | | Item | ID | Notes |
 |---|---|---|---|
 | <img src="images/icons/indica_seeds.png" width="32" height="32" alt=""> | **Purple Kush Seeds** | `hempdustry:indica_seeds` |  |
 | <img src="images/icons/sativa_seeds.png" width="32" height="32" alt=""> | **Lemon Haze Seeds** | `hempdustry:sativa_seeds` |  |
 | <img src="images/icons/beldia_seeds.png" width="32" height="32" alt=""> | **Beldía Seeds** | `hempdustry:beldia_seeds` | **new in 2.1** |
+| <img src="images/icons/warped_kush_seeds.png" width="32" height="32" alt=""> | **Warped Kush Seeds** | `hempdustry:warped_kush_seeds` | **new in 2.2**; from the Nether |
+| <img src="images/icons/ruderalis_seeds.png" width="32" height="32" alt=""> | **Ruderalis Seeds** | `hempdustry:ruderalis_seeds` | **new in 2.2** |
+| <img src="images/icons/crimson_seeds.png" width="32" height="32" alt=""> | **Crimson Weed Seeds** | `hempdustry:crimson_seeds` | **new in 2.2**; from the Nether |
+| <img src="images/icons/ender_haze_seeds.png" width="32" height="32" alt=""> | **Ender Haze Seeds** | `hempdustry:ender_haze_seeds` | **new in 2.2**; from the End |
+| <img src="images/icons/cherry_wine_seeds.png" width="32" height="32" alt=""> | **Cherry Wine Seeds** | `hempdustry:cherry_wine_seeds` | **new in 2.2** |
+| <img src="images/icons/white_widow_seeds.png" width="32" height="32" alt=""> | **White Widow Seeds** | `hempdustry:white_widow_seeds` | **new in 2.2** |
+| <img src="images/icons/dud_weed_seeds.png" width="32" height="32" alt=""> | **Dud Weed Seeds** | `hempdustry:dud_weed_seeds` | **new in 2.2**; one ripe Industrial Hemp harvest in 64 drops one |
+| <img src="images/icons/echo_og_seeds.png" width="32" height="32" alt=""> | **Echo OG Seeds** | `hempdustry:echo_og_seeds` | **new in 2.2**; from Ancient Cities |
+| <img src="images/icons/maui_wowie_seeds.png" width="32" height="32" alt=""> | **Maui Wowie Seeds** | `hempdustry:maui_wowie_seeds` | **new in 2.2**; planted under water |
+| <img src="images/icons/industrial_hemp_seeds.png" width="32" height="32" alt=""> | **Industrial Hemp Seeds** | `hempdustry:industrial_hemp_seeds` | **new in 2.2**; the fibre crop, with no buds ([Hemp Materials](Hemp-Materials#industrial-hemp)) |
 | <img src="images/icons/indica_buds.png" width="32" height="32" alt=""> | **Purple Kush Buds** | `hempdustry:indica_buds` |  |
 | <img src="images/icons/sativa_buds.png" width="32" height="32" alt=""> | **Lemon Haze Buds** | `hempdustry:sativa_buds` |  |
 | <img src="images/icons/beldia_buds.png" width="32" height="32" alt=""> | **Beldía Buds** | `hempdustry:beldia_buds` | **new in 2.1** |
+| <img src="images/icons/warped_kush_buds.png" width="32" height="32" alt=""> | **Warped Kush Buds** | `hempdustry:warped_kush_buds` | **new in 2.2** |
+| <img src="images/icons/ruderalis_buds.png" width="32" height="32" alt=""> | **Ruderalis Buds** | `hempdustry:ruderalis_buds` | **new in 2.2** |
+| <img src="images/icons/crimson_buds.png" width="32" height="32" alt=""> | **Crimson Weed Buds** | `hempdustry:crimson_buds` | **new in 2.2** |
+| <img src="images/icons/ender_haze_buds.png" width="32" height="32" alt=""> | **Ender Haze Buds** | `hempdustry:ender_haze_buds` | **new in 2.2** |
+| <img src="images/icons/cherry_wine_buds.png" width="32" height="32" alt=""> | **Cherry Wine Buds** | `hempdustry:cherry_wine_buds` | **new in 2.2**; CBD, no high |
+| <img src="images/icons/white_widow_buds.png" width="32" height="32" alt=""> | **White Widow Buds** | `hempdustry:white_widow_buds` | **new in 2.2** |
+| <img src="images/icons/dud_weed_buds.png" width="32" height="32" alt=""> | **Dud Weed Buds** | `hempdustry:dud_weed_buds` | **new in 2.2**; no cannabinoid, no effect |
+| <img src="images/icons/echo_og_buds.png" width="32" height="32" alt=""> | **Echo OG Buds** | `hempdustry:echo_og_buds` | **new in 2.2**; CBG |
+| <img src="images/icons/maui_wowie_buds.png" width="32" height="32" alt=""> | **Maui Wowie Buds** | `hempdustry:maui_wowie_buds` | **new in 2.2** |
+| <img src="images/icons/schwag.png" width="32" height="32" alt=""> | **Schwag** | `hempdustry:schwag` | **new in 2.1**; the only flower of Industrial Hemp and Ditchweed |
 | <img src="images/icons/hemp_leaf.png" width="32" height="32" alt=""> | **Hemp Leaf** | `hempdustry:hemp_leaf` |  |
 | <img src="images/icons/hemp_stem.png" width="32" height="32" alt=""> | **Hemp Stem** | `hempdustry:hemp_stem` |  |
-| <img src="images/icons/schwag.png" width="32" height="32" alt=""> | **Schwag** | `hempdustry:schwag` | **new in 2.1** |
 | <img src="images/icons/indica_flower.png" width="32" height="32" alt=""> | **Wild Purple Kush** | `hempdustry:indica_flower` | wild plant; shear it to pick it up |
 | <img src="images/icons/sativa_flower.png" width="32" height="32" alt=""> | **Wild Lemon Haze** | `hempdustry:sativa_flower` | wild plant; shear it to pick it up |
+| <img src="images/icons/cherry_wine_flower.png" width="32" height="32" alt=""> | **Wild Cherry Wine** | `hempdustry:cherry_wine_flower` | **new in 2.2**; wild plant of the cherry groves; shear it to pick it up |
+| <img src="images/icons/white_widow_flower.png" width="32" height="32" alt=""> | **Wild White Widow** | `hempdustry:white_widow_flower` | **new in 2.2**; wild plant of the pale garden, open at night; shear it to pick it up. None grows wild on Minecraft 1.21.1, which has no pale garden |
+| <img src="images/icons/maui_wowie_flower.png" width="32" height="32" alt=""> | **Wild Maui Wowie** | `hempdustry:maui_wowie_flower` | **new in 2.2**; wild plant of warm shallows, holding its own water; shear it to pick it up; no flower pot takes it |
+| <img src="images/icons/ditchweed.png" width="32" height="32" alt=""> | **Ditchweed** | `hempdustry:ditchweed` | **new in 2.2**; feral Industrial Hemp, two blocks tall, by water in plains and rivers; shear it to pick it up, or break it for Industrial Hemp Seeds |
+
+Buds, seeds, leaves and what is made from them carry their plant's genetics as data on the item (*new in 2.2*),
+so two stacks of one item merge only when that data matches. [Genetics](Genetics) says what it means.
 
 ## Indoor growing
 
-More on: [Indoor Growing](Indoor-Growing)
+More on: [Indoor Growing](Indoor-Growing) · [Grow Climate](Grow-Climate)
 
 | | Item | ID | Notes |
 |---|---|---|---|
 | <img src="images/icons/grow_pot.png" width="32" height="32" alt=""> | **Grow Pot** | `hempdustry:grow_pot` | **new in 2.1** |
-| <img src="images/icons/hydro_tray.png" width="32" height="32" alt=""> | **Hydro Tray** | `hempdustry:hydro_tray` | **new in 2.1** |
 | <img src="images/icons/grow_lamp.png" width="32" height="32" alt=""> | **Grow Lamp** | `hempdustry:grow_lamp` | **new in 2.1** |
+| <img src="images/icons/hydro_tray.png" width="32" height="32" alt=""> | **Hydro Tray** | `hempdustry:hydro_tray` | **new in 2.1** |
+| <img src="images/icons/grow_fan.png" width="32" height="32" alt=""> | **Grow Fan** | `hempdustry:grow_fan` | **new in 2.2**; stirs the plants' air; [Grow Climate](Grow-Climate) |
+| <img src="images/icons/dehumidifier.png" width="32" height="32" alt=""> | **Dehumidifier** | `hempdustry:dehumidifier` | **new in 2.2**; dries a roofed room; [Grow Climate](Grow-Climate) |
+| <img src="images/icons/hygrometer.png" width="32" height="32" alt=""> | **Hygrometer** | `hempdustry:hygrometer` | **new in 2.2**; reads how damp the plants near it are; [Grow Climate](Grow-Climate) |
+| <img src="images/icons/uvc_lamp.png" width="32" height="32" alt=""> | **UV-C Lamp** | `hempdustry:uvc_lamp` | **new in 2.2**; keeps powdery mildew down at night; [Grow Climate](Grow-Climate) |
 
 ## Smoking gear
 
@@ -71,6 +101,22 @@ More on: [Smoking Gear](Smoking-Gear) · [Smoking](Smoking)
 | <img src="images/icons/pink_bong.png" width="32" height="32" alt=""> | **Pink Bong** | `hempdustry:pink_bong` | **new in 2.1** |
 | <img src="images/icons/vaporizer.png" width="32" height="32" alt=""> | **Redstone Vaporizer** | `hempdustry:vaporizer` | **new in 2.1** |
 | <img src="images/icons/scorched_hemp.png" width="32" height="32" alt=""> | **Scorched Hemp** | `hempdustry:scorched_hemp` | **new in 2.1** |
+
+The strains 2.2 adds need no gear of their own: each rolls into the same Spliff and packs the same pipe, bongs
+and vaporizer, which keep the strain as part of what they hold.
+
+## Stash Jars
+
+More on: [Stash Jar](Stash-Jar)
+
+| | Item | ID | Notes |
+|---|---|---|---|
+| <img src="images/icons/stash_jar.png" width="32" height="32" alt=""> | **Stash Jar** | `hempdustry:stash_jar` | **new in 2.2**; holds 128 buds and schwag |
+| <img src="images/icons/gilded_stash_jar.png" width="32" height="32" alt=""> | **Gilded Stash Jar** | `hempdustry:gilded_stash_jar` | **new in 2.2**; holds 256 |
+| <img src="images/icons/diamond_stash_jar.png" width="32" height="32" alt=""> | **Diamond Stash Jar** | `hempdustry:diamond_stash_jar` | **new in 2.2**; holds 512 |
+| <img src="images/icons/netherite_stash_jar.png" width="32" height="32" alt=""> | **Netherite Stash Jar** | `hempdustry:netherite_stash_jar` | **new in 2.2**; holds 1,024; survives fire and lava |
+
+Each jar is an item you carry like a bundle and a block you set down; what it holds is data on it.
 
 ## Hash and concentrates
 
@@ -186,6 +232,9 @@ More on: [Furniture and Decoration](Furniture-and-Decoration)
 | <img src="images/icons/music_disc_moonlight.png" width="32" height="32" alt=""> | **Music Disc (Moonlight)** | `hempdustry:music_disc_moonlight` | Nefuß — *Moonlight* |
 | <img src="images/icons/music_disc_robadob.png" width="32" height="32" alt=""> | **Music Disc (Robadob)** | `hempdustry:music_disc_robadob` | Nefuß — *Robadob* |
 
+The mod's eight paintings, *Gondwana* new in 2.2, have no item of their own: they hang from vanilla's Painting.
+[Furniture and Decoration](Furniture-and-Decoration#paintings) lists them with their IDs.
+
 ## The hemp outfit
 
 More on: [Hemp Outfit](Hemp-Outfit)
@@ -205,11 +254,16 @@ datapacks and resource packs.
 | Block | ID | What it is |
 |---|---|---|
 | **Purple Kush Crop**, **Lemon Haze Crop**, **Beldía Crop** | `hempdustry:indica_crop`, `hempdustry:sativa_crop`, `hempdustry:beldia_crop` | the growing plants; you plant them with their seeds |
+| **Industrial Hemp Crop**, **Warped Kush Crop**, **Ruderalis Crop**, **Crimson Weed Crop**, **Ender Haze Crop**, **Cherry Wine Crop**, **White Widow Crop**, **Dud Weed Crop**, **Echo OG Crop**, **Maui Wowie Crop** *(new in 2.2)* | `hempdustry:industrial_hemp_crop`, `hempdustry:warped_kush_crop`, `hempdustry:ruderalis_crop`, `hempdustry:crimson_crop`, `hempdustry:ender_haze_crop`, `hempdustry:cherry_wine_crop`, `hempdustry:white_widow_crop`, `hempdustry:dud_weed_crop`, `hempdustry:echo_og_crop`, `hempdustry:maui_wowie_crop` | the growing plants of the 2.2 strains |
 | **Potted Wild Purple Kush**, **Potted Wild Lemon Haze** | `hempdustry:potted_indica_flower`, `hempdustry:potted_sativa_flower` | a wild plant in a flower pot |
+| **Potted Wild Cherry Wine**, **Potted Wild White Widow**, **Potted Ditchweed** *(new in 2.2)* | `hempdustry:potted_cherry_wine_flower`, `hempdustry:potted_white_widow_flower`, `hempdustry:potted_ditchweed` | a wild plant in a flower pot |
 | **Hemp Wall Sign**, **Hemp Wall Hanging Sign** | `hempdustry:hemp_planks_wall_sign`, `hempdustry:hemp_planks_wall_hanging_sign` | a sign placed on a wall |
+
+Six strains have no wild plant of their own: Beldía, Warped Kush, Ruderalis, Crimson Weed, Ender Haze and
+Echo OG grow wild as their crop, already ripe. Industrial Hemp's wild form is Ditchweed; Dud Weed never grows wild.
 
 > **Note:** the IDs say `indica` for Purple Kush and `sativa` for Lemon Haze. The IDs are older than
 > the names and never change, so worlds and datapacks keep working; the game only ever shows the
-> names.
+> names. Crimson Weed's IDs say plain `crimson`.
 
 See also: [Strains](Strains) · [Tags](Tags) · [Datapacks](Datapacks) · [Resource Packs](Resource-Packs)

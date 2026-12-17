@@ -15,7 +15,7 @@ Hempdustry is mostly one person's work, and help is welcome: a bug report, an id
 
 Open an issue on [GitHub](https://github.com/warlon-mhite/hempdustry-java/issues), or post in the [Discord](https://discord.gg/2UBEb8PzD3), which the website calls "the easiest place to report a bug, suggest a feature, or tell me the Lemon Haze grow time is too slow". Either is fine.
 
-Before you do, look at the known issues in the [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/2.1/CHANGELOG.md) and the [FAQ](FAQ): in 2.1.1, Russian still shows much of 2.1's text in English, and a hash spliff's name reads one level lower than the high it gives.
+Before you do, look at the [changelog](https://github.com/warlon-mhite/hempdustry-java/blob/1.21.11/CHANGELOG.md) and the known issues in the [FAQ](FAQ#is-anything-known-to-be-wrong): in 2.2.0, Russian shows what 2.2 adds in English, and a hash spliff's name reads one level lower than the high it gives.
 
 A report that can be acted on says:
 
@@ -23,14 +23,14 @@ A report that can be acted on says:
 |---|---|
 | **Minecraft version** | 26.3, 1.21.11 or 1.21.1 (26.2, 26.1.2, 1.20.1, 1.18.2 and 1.16.5 get no more fixes: say if the bug is on one of the three as well) |
 | **Loader and its version** | Fabric Loader *and* Fabric API, NeoForge, or Forge, with their version numbers |
-| **Hempdustry version** | the jar's name says it, e.g. `hempdustry-neoforge-2.1.1+1.21.11.jar` |
+| **Hempdustry version** | the jar's name says it, e.g. `hempdustry-neoforge-2.2.0+1.21.11.jar` |
 | **Everything else in your mods folder** | a list is enough; recipe viewers (JEI, REI, EMI) and shader packs count |
 | **The log** | `logs/latest.log` in your game folder, from the run where it happened (the game starts a new one each launch) |
 | **The crash report**, if it crashed | `crash-reports/` in your game folder, the newest file |
 | **What you did, what you expected, what happened** | step by step, as short as it can be and still go wrong |
 | **Single player or a server** | and, on a server, whether the server has the same mods |
 
-Upload logs and crash reports to a paste site or a GitHub Gist and link them, rather than pasting thousands of lines into the issue. If you changed `config/hempdustry.json` or run datapacks that touch the mod, say so: a lot of what the mod does is data, and a pack can change it (see [Configuration](Configuration) and [Datapacks](Datapacks)).
+Upload logs and crash reports to a paste site or a GitHub Gist and link them, rather than pasting thousands of lines into the issue. If you changed `config/hempdustry.json` or `config/hempdustry-client.json`, set a Hempdustry game rule, or run datapacks that touch the mod, say so: a lot of what the mod does is data, and a pack can change it (see [Configuration](Configuration) and [Datapacks](Datapacks)). On a server, `/hempdustry config` lists every setting and where it came from, and `/hempdustry inspect` tells what a plant or a Stash Jar holds ([Commands](Commands)).
 
 > **Tip:** the best bug report is one the maintainer can reproduce in a fresh world. If yours only happens in one save, say so, and keep a copy of that save.
 
@@ -45,17 +45,17 @@ What makes an idea land:
 - **It respects the rules the mod already runs on**, which are explained in [Design Notes](Design-Notes). An idea that breaks one needs to answer that rule's reasons first.
 - **It is a sidegrade, not a ladder.** A new item that is simply better than an old one makes the old one dead weight.
 
-The [Roadmap](Roadmap) lists what is already planned, so check it before you suggest a Nether strain.
+The [Roadmap](Roadmap) lists what is already planned, so check it before you suggest an idea.
 
 ## Sending code
 
 Pull requests are welcome, for fixes especially. For anything bigger than a fix, talk first (above).
 
-1. **Fork** the repository on GitHub and **make a branch** for your change.
+1. **Fork** the repository on GitHub and **make a branch** for your change, starting from the branch of your Minecraft version (`1.21.11`, `26.3` or `1.21.1`; see step 5).
 2. **Set up the build**: [Building from Source](Building-from-Source) covers the JDK, the Gradle tasks, the project layout and where new code goes.
 3. **Make the change**, following the conventions below.
 4. **Run the gates** (`python3 scripts/gates.py`, explained in [Building from Source](Building-from-Source#the-gates)) and fix what they find. The same gates run on every pull request in CI.
-5. **Open the pull request**, saying what it changes, why, and how you tested it in game. If it applies to one Minecraft version only, say which; the mod is developed for 26.3, 1.21.11 and 1.21.1, from separate lines of the same repository. The lines for 26.2, 26.1.2, 1.20.1, 1.18.2 and 1.16.5 stay in it but take no more changes.
+5. **Open the pull request** against the branch of the Minecraft version it is for, saying what it changes, why, and how you tested it in game. The mod is developed on three branches of the same repository, one per Minecraft version: `26.3`, `1.21.11` and `1.21.1`. A change usually belongs on all three; if you made it on one only, say which. The branches of the versions that ended (`26.2-2.1`, `26.1.2-2.1`, `1.20.1-2.1`, `1.18.2-2.1`, `1.16.5-2.1`) stay in the repository but take no more changes. `master`, the default branch, holds the 2.0.3 code and the file the update notice reads; send no code there.
 
 ### The conventions, in plain words
 
@@ -82,7 +82,7 @@ Resource pack authors who want to retexture the mod rather than contribute to it
 
 ## Translations
 
-The mod ships in twelve locales, and Russian is catching up with 2.1. [Translating](Translating) lists each locale's status, where the files are and the house style, and says how to send your work.
+The mod ships in nineteen locales, and Russian is catching up with 2.1 and 2.2. [Translating](Translating) lists each locale's status, where the files are and the house style, and says how to send your work.
 
 ## What the mod will not take
 

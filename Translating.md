@@ -41,7 +41,9 @@ Counted from the files of 2.2.0 on Minecraft 1.21.11, which have **559** strings
 
 **German covers everything 2.2 adds**, translated by **Gülps'sch420** for Germany and Switzerland; the Austrian file is adapted from his German.
 
-**Russian is incomplete in 2.2.0.** Nearly everything from before 2.1 is translated (a handful of 2.0 strings are still in English), but most of what 2.1 added (the hash family, the Redstone Vaporizer, indoor growing, Beldía, the furniture, the 2.1 advancements) and everything 2.2 adds (the new strains, the genetics, the Stash Jar, the grow climate, the commands) still shows in English there. A patch will bring the translation in once it is done. This is the most useful place to help.
+**Russian is incomplete in 2.2.0.** Nearly everything from before 2.1 is translated (a handful of 2.0 strings are still in English), but most of what 2.1 added (the hash family, the Redstone Vaporizer, indoor growing, Beldía, the furniture, the 2.1 advancements) and everything 2.2 adds (the new strains, the genetics, the Stash Jar, the grow climate, the commands) still shows in English there. **MargoxaTheGamer** translated it by hand, and that work goes on; a patch will bring it in. Russian is a big job for one person, so help is welcome: if you speak Russian and would like to lend a hand, say hello on [Discord](https://discord.gg/2UBEb8PzD3) or in an [issue](https://github.com/warlon-mhite/hempdustry-java/issues) and we will share the work out, so nobody translates the same lines twice.
+
+**Every language that is already here** welcomes help too: a word that sounds off, a line still in English, a typo. Small fixes are as useful as big ones ([Sending it in](#sending-it-in)).
 
 **The regional locales** were adapted with a Large Language Model, and nobody who grew up speaking them has read them yet. If you are Canadian, British, Australian, a New Zealander, a Quebecer, a French-speaking Swiss or Austrian, or from Ecuador or Venezuela, a read-through is worth a lot, even if all you find is one word nobody there would say.
 

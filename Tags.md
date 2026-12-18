@@ -1,6 +1,6 @@
-[Home](Home) › Servers & modpacks › Tags
+[Home](Home) › Modpacks and data › Tags
 
-Every tag Hempdustry 2 defines, every convention (`c:`) and vanilla tag it adds entries to, and every tag it reads without defining — each with what it holds in 2.2.0 and what reads it. For pack makers and datapack authors; how to use them in a pack is on [Modpack Guide](Modpack-Guide). The tags that switch a mechanic on or off for a whole server (which mobs smell a stash, which bags leak the smell, what the fan blows through) are explained at more length on [Server Owners](Server-Owners#tags-that-act-as-switches).
+Every tag Hempdustry 2 defines, every convention (`c:`) and vanilla tag it adds entries to, and every tag it reads without defining — each with what it holds in 2.2.0 and what reads it. For pack makers and datapack authors; how to use them in a pack is on [Modpack Guide](Modpack-Guide).
 
 **On this page:** [Editing a tag](#editing-a-tag) · [Tags you can add to](#tags-you-can-add-to) · [Tags the mod fills for others](#tags-the-mod-fills-for-others) · [Vanilla tags it joins](#vanilla-tags-it-joins) · [Tags it reads but does not define](#tags-it-reads-but-does-not-define) · [Only on Minecraft 26.2 and 26.3](#only-on-minecraft-262-and-263) · [Differences on Minecraft 1.21.1](#differences-on-minecraft-1211) · [On Minecraft 1.20.1](#on-minecraft-1201) · [On the Forge builds](#on-the-forge-builds-for-minecraft-1182-and-1165)
 
@@ -46,7 +46,7 @@ The mod's own tags. Each one is an integration hook: put an item or block in it 
 | `#hempdustry:fertilizers` | `#c:fertilizers`, Immersive Engineering's fertiliser and Farming for Blockheads' red, green and yellow fertilisers, all optional | what feeds a **Grow Pot** or a **Hydro Tray**, one charge each whatever it is. On 1.20.1 it holds bone meal, `#c:fertilizers` and `#forge:fertilizers`. *Not on 26.2*, which reads `#c:fertilizers` directly | Fertilizers |
 | `#hempdustry:hash_cutters` | `#minecraft:swords` and `#c:tools/knife`, both optional | what cuts a **Hashish Bar** or a **Filtered Hashish Bar** into pieces; the advancement *Cloud Nine*. Shears are left out on purpose: in this mod they trim plants | Hash Cutters |
 
-The three plant tags (`flower`, `resinous`, `trim`) are sifted dry into kief or washed in iced water into bubble hash; the rates above are the dry ones, and the ice around a wash scales them. Plant matter and kief never share a screen. Bubble hash and filtered kief are in no siftable tag: they are already the clean end of their road. *Since 2.2* each tag is the ingredient of one `hempdustry:sifting` recipe, which sets its rate; a datapack changes a rate there and adds a fifth input with a recipe of its own ([Server Owners](Server-Owners#the-sifting-boxs-recipes)).
+The three plant tags (`flower`, `resinous`, `trim`) are sifted dry into kief or washed in iced water into bubble hash; the rates above are the dry ones, and the ice around a wash scales them. Plant matter and kief never share a screen. Bubble hash and filtered kief are in no siftable tag: they are already the clean end of their road. *Since 2.2* each tag is the ingredient of one `hempdustry:sifting` recipe, which sets its rate; a datapack changes a rate there and adds a fifth input with a recipe of its own ([Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen#sifting)).
 
 ### Block tags
 
@@ -68,12 +68,16 @@ The three plant tags (`flower`, `resinous`, `trim`) are sifted dry into kief or 
 
 ### Entity type tags
 
-*New in 2.2.* Which mobs take the mod's walks. Before 2.2 the creeper's walk was written into the creeper itself; now a mob takes it by being listed. Both walks sit under the one switch `world.creepersSeekHemp` and the game rule `hempdustry:mobs_drawn_to_hemp` ([Server Owners](Server-Owners#tags-that-act-as-switches) has the rules in full).
+*New in 2.2.* Which mobs take the mod's walks. Before 2.2 the creeper's walk was written into the creeper itself; now a mob takes it by being listed. Both walks sit under the one switch `world.creepersSeekHemp` and the game rule `hempdustry:mobs_drawn_to_hemp` (with either off, no listed mob takes either walk).
 
 | Tag | Holds | Read by |
 |---|---|---|
 | `#hempdustry:drawn_to_hemp` | Creeper | the mobs that now and then wander into a grown, open-sky hemp field and lurk there. Only a mob moved by goals and walking by paths takes the walk. A creeper from another mod is not drawn just by being a creeper: list it here (`{"id": "#c:creepers", "required": false}` takes every mod that files its creepers there) |
 | `#hempdustry:drawn_to_stash` | Creeper | the mobs an opened [Stash Jar](Stash-Jar), or storage a player has just taken buds out of, draws to it, and that notice a player carrying loose buds sooner |
+
+**How the two tags behave.** A mob put into one by `/reload` takes the walk once it is made again (a chunk loaded, a new spawn); one taken out stops at once. A modded creeper takes neither walk unless a pack lists it, even if it is a creeper underneath; listed in a tag, it takes that tag's walk (both, if it is in both), whatever goals of its own it has. Only mobs moved by goals take a walk: a mob a Brain walks (a villager, a piglin, a goat, an axolotl) takes none, whatever the tags say. A mob with a target never starts a walk and stops one under way, the shipped ones too: an enderman angry at a player it cannot reach, a drowned hit on land by day, or a creeper whose target is out of its path does not go to the plants while it hunts. A mod that lists its creepers in `#c:creepers` is added in one entry: `{"id": "#c:creepers", "required": false}`.
+
+To stop creepers being drawn to a stash while keeping the fields, a datapack writes `data/hempdustry/tags/entity_type/drawn_to_stash.json` with `{ "replace": true, "values": [] }`.
 
 The endermen of an Ender Haze patch and the drowned of a Maui Wowie patch are walks of their own, in no tag.
 
@@ -311,4 +315,4 @@ Their last build is 2.1.0. The mod's own tags keep their ids, and the `c:` tags 
 
 ---
 
-**See also:** [Modpack Guide](Modpack-Guide) · [Server Owners](Server-Owners) · [Datapacks](Datapacks) · [Finding Hemp](Finding-Hemp) · [Stability Promise](Stability-Promise)
+**See also:** [Modpack Guide](Modpack-Guide) · [Datapacks](Datapacks) · [Finding Hemp](Finding-Hemp) · [Stability Promise](Stability-Promise)

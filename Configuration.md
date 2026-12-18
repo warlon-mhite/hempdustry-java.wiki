@@ -1,6 +1,6 @@
-[Home](Home) › Servers & modpacks › Configuration
+[Home](Home) › Running a server › Configuration
 
-Every setting in `config/hempdustry.json` and each player's `config/hempdustry-client.json`: what it does, its default and range, and when a change takes effect. For server owners and pack makers. Ready-made presets and what a broken file does are on [Server Guide](Server-Guide); the balance *data* the settings sit on top of is on [Datapacks](Datapacks); the game rules, the `inspect` and `config` commands, the start-up log line and the grow climate and genetics files are on [Server Owners](Server-Owners).
+Every setting in `config/hempdustry.json` and each player's `config/hempdustry-client.json`: what it does, its default and range, and when a change takes effect. For server owners and pack makers. Ready-made presets and what a broken file does are on [Server Guide](Server-Guide); the balance *data* the settings sit on top of is on [Datapacks](Datapacks); the game rules and the start-up log line are on [Server Guide](Server-Guide), the `inspect` and `config` commands on [Commands](Commands), and the grow climate and genetics files on [Datapacks](Datapacks#grow-climate).
 
 > **Tip:** rather click than type? The **[config builder](https://hempdustry.fun/#config-builder)** on the website has every key on this page with its range, the presets from Server Guide, and a file that holds just what you changed, ready to copy or download. Paste your current file into it to pick up where you left off.
 
@@ -73,13 +73,13 @@ Coughing is only a sound, so no setting changes it; the odds are in the device d
 |---|---|---|---|---|---|
 | `cropGrowthMultiplier` | number | `1.0` | 0.05–20 | How fast every strain grows, in fields, Grow Pots and Hydro Trays alike. It scales the chance that a random tick grows the plant, so `2.0` really is twice as fast — up to the point where every random tick grows it. Dry ground still never grows anything, and wild plants do not grow | `/hempdustry reload`, at once |
 | `machineSpeedMultiplier` | number | `1.0` | 0.05–20 | How fast the **Decarboxylator** (25 s a tray at 1.0) and the **Hemp Press** (10 s an item) work; `2.0` is twice as fast. The Infuser has its own section below | `/hempdustry reload`, at once |
-| `creepersSeekHemp` | switch | `true` | — | Whether creepers now and then wander into grown, open-sky hemp fields and lurk there. `false` makes them ordinary creepers again. *From 2.2* it covers every mob hemp draws: endermen to Ender Haze, drowned to ripe Maui Wowie, a harvested Ender Haze provoking the endermen near it, creepers to an opened Stash Jar or to any storage a player takes buds out of, and the smell of buds carried loose or in a bag giving a player away to them, even sneaking. Which mobs come is set by two entity tags ([Server Owners](Server-Owners#tags-that-act-as-switches)). The key keeps its 2.1 name; its game rule is `hempdustry:mobs_drawn_to_hemp` | `/hempdustry reload`, at once — on mobs already in the world too |
+| `creepersSeekHemp` | switch | `true` | — | Whether creepers now and then wander into grown, open-sky hemp fields and lurk there. `false` makes them ordinary creepers again. *From 2.2* it covers every mob hemp draws: endermen to Ender Haze, drowned to ripe Maui Wowie, a harvested Ender Haze provoking the endermen near it, creepers to an opened Stash Jar or to any storage a player takes buds out of, and the smell of buds carried loose or in a bag giving a player away to them, even sneaking. Which mobs come is set by two entity tags ([Tags](Tags#entity-type-tags)). The key keeps its 2.1 name; its game rule is `hempdustry:mobs_drawn_to_hemp` | `/hempdustry reload`, at once — on mobs already in the world too |
 | `mildew` | switch | `true` | — | Whether hemp can catch [powdery mildew](Grow-Climate): rarely in the open, more often under glass or a roof. `false`: no plant catches it, and a plant that has it is clean again on its next random tick. Its game rule is `hempdustry:mildew`. *New in 2.2* on 1.21.11 and 1.21.1; on 26.3 and 26.2, 2.1 already had it, under a roof only | `/hempdustry reload`, at once |
 | `plantStress` | switch | `true` | — | *New in 2.2.* Whether flowering hemp can be stressed into seeding its own buds. `false`: no overfeeding, overwatering, dry bed, stagnant tray, bone-dry field or lost light does it, a plant that loses its lamp only falls back to the sun's light, and a stressed plant is healthy again on its next random tick. Its game rule is `hempdustry:plant_stress` | `/hempdustry reload`, at once |
 
 > **Note:** up to 2.1, with `machineSpeedMultiplier` changed on a server, a player's game used **its own** file for two cosmetic things: the rhythm of the Hemp Press's moving screw, and the times printed on the JEI and REI pages. *From 2.2* the server sends its machine times to each player as they join, so both follow the server. After `/hempdustry reload` changes one, the command says so: the viewers keep their old pages until `/reload` or a rejoin. What the machines actually do, and their progress bars, always follow the server.
 
-Whether bees pollinate hemp is not a setting: it is the vanilla tag `#minecraft:bee_growables`, which takes hemp in through `#minecraft:crops`. See [Tags](Tags). The odds of mildew and of each cause of stress are numbers in the grow climate file, a datapack file ([Server Owners](Server-Owners#the-grow-climate-file)); these two switches turn the whole thing off.
+Whether bees pollinate hemp is not a setting: it is the vanilla tag `#minecraft:bee_growables`, which takes hemp in through `#minecraft:crops`. See [Tags](Tags). The odds of mildew and of each cause of stress are numbers in the grow climate file, a datapack file ([Datapacks](Datapacks#grow-climate)); these two switches turn the whole thing off.
 
 ## infuser
 
@@ -110,7 +110,7 @@ The mod's additions to vanilla's loot tables: hemp seeds in tall grass and chest
 | `fishingJunk` | switch | `true` | — | *New in 2.2.* Hemp fibre among fishing junk |
 | `discs` | switch | `true` | — | *New in 2.2.* The music discs in dungeon and mansion chests |
 
-Each of the nine switches takes away one kind of addition and leaves the others; `enabled: false` still takes everything. Which chests each one reaches is listed on [Server Owners](Server-Owners#loot).
+Each of the nine switches takes away one kind of addition and leaves the others; `enabled: false` still takes everything. Which chests each one reaches is listed on [Modpack Guide](Modpack-Guide#loot-injection).
 
 **Applies:** loot tables are built when the world loads and on `/reload`, so run `/hempdustry reload` and then `/reload` — or restart. *From 2.2*, `/hempdustry reload` reminds you when the loot settings changed, until a `/reload` builds the tables again. A chest that has already been opened keeps what it had.
 
@@ -134,7 +134,7 @@ The balance has two layers. The **data** — strains, the four device files, the
 
 An example: the shipped edible data gives Absorption up to level IV at the top dose, and `maxBuffLevel` holds it at II. Raise `maxBuffLevel` to 4 and the data's IV comes through.
 
-Some numbers are in neither layer's reach: the base growth speed of each strain and the machines' base times are the mod's own (the config's multipliers scale them), recipes decide yields, and tags decide what the Sifting Box takes, what heats the Infuser and the Hemp Press, and what feeds a Grow Pot or Hydro Tray ([Tags](Tags)). [Datapacks](Datapacks), [Custom Strains](Custom-Strains) and [Server Owners](Server-Owners#datapack-registries) cover the data side; data changes need a restart.
+Some numbers are in neither layer's reach: the base growth speed of each strain and the machines' base times are the mod's own (the config's multipliers scale them), recipes decide yields, and tags decide what the Sifting Box takes, what heats the Infuser and the Hemp Press, and what feeds a Grow Pot or Hydro Tray ([Tags](Tags)). [Datapacks](Datapacks), [Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen) and [Custom Strains](Custom-Strains) cover the data side; data changes need a restart.
 
 ## The default file
 
@@ -215,4 +215,4 @@ On 1.21.1 the sections may come out in another order; the order means nothing, a
 
 ---
 
-**See also:** [Server Owners](Server-Owners) · [Server Guide](Server-Guide) · [Commands](Commands) · [Datapacks](Datapacks) · [Smoking](Smoking)
+**See also:** [Server Guide](Server-Guide) · [Commands](Commands) · [Datapacks](Datapacks) · [Smoking](Smoking)

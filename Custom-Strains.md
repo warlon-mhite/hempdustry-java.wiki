@@ -1,4 +1,4 @@
-[Home](Home) › Servers & modpacks › Custom Strains
+[Home](Home) › Modpacks and data › Custom Strains
 
 How to change a strain, or add one, with nothing but a datapack: a rebalanced Lemon Haze, then a smokable resin of your own, then the whole datapack folder and how to test it, then the genetics a strain file sets since 2.2. For pack makers and server owners. Every field is described on [Datapacks](Datapacks#strains); this page is the walk-through.
 
@@ -186,7 +186,7 @@ A hash spliff is a crafting recipe whose result carries both strains. This one i
 }
 ```
 
-`hempdustry:stamped_shaped` is vanilla's `minecraft:crafting_shaped`, field for field, that also hands the bud's genes to the spliff: the Purple Kush entry takes the weakest tier and the sum of the bands of the buds that went in, as the mod's own spliffs do *(new in 2.2)*. With `minecraft:crafting_shaped` the recipe still works, but the spliff comes out exactly as written: Dank and Mid, whatever buds you used. ([Datapacks](Datapacks#recipes-that-carry-a-strain).)
+`hempdustry:stamped_shaped` is vanilla's `minecraft:crafting_shaped`, field for field, that also hands the bud's genes to the spliff: the Purple Kush entry takes the weakest tier and the sum of the bands of the buds that went in, as the mod's own spliffs do *(new in 2.2)*. With `minecraft:crafting_shaped` the recipe still works, but the spliff comes out exactly as written: Dank and Mid, whatever buds you used. ([Datapacks](Recipes-Loot-and-Worldgen#recipes-that-carry-a-strain).)
 
 **Minecraft 26.3** takes the 1.21.11 file as it is; 26.2 has no `hempdustry:stamped_shaped` (it stays on 2.1.2), so use `minecraft:crafting_shaped` there. (The mod's own recipes there leave out `category` and `count`, which default to `misc` and 1.)
 

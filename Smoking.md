@@ -1,4 +1,4 @@
-[Home](Home) › Smoking › How smoking works
+[Home](Home) › Smoking and hash › Smoking
 
 What a hit does in Hempdustry 2: how strong it is and how long it lasts, what each strain gives and takes, what a plant's genes change in the smoke, and what smoking too much costs you. Written for players; server owners will find the switches at the end. The spliff, pipe, bong and vaporizer themselves — recipes, durability, bowls, the poses — are on [Smoking Gear](Smoking-Gear).
 

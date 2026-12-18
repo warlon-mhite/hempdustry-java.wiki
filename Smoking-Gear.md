@@ -1,4 +1,4 @@
-[Home](Home) › Smoking › Smoking Gear
+[Home](Home) › Smoking and hash › Smoking Gear
 
 Every way to smoke in Hempdustry 2, one by one: the recipe, how many hits it lasts, what its bowl holds, its timings and odds, and how to enchant and mend it. For what a hit does — levels, strains, pairing, greening out — read [How smoking works](Smoking) first.
 

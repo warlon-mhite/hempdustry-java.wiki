@@ -1,4 +1,4 @@
-[Home](Home) › Reference › Design Notes
+[Home](Home) › About › Design Notes
 
 Why Hempdustry works the way it does. The mod runs on a handful of rules, most of them borrowed either from vanilla Minecraft or from how hemp really behaves, and once you know them you can guess how a block you have never used will act. This page explains each rule for a curious player, with what it means in game. It is also the page to read before [suggesting an idea](Contributing#suggesting-an-idea).
 

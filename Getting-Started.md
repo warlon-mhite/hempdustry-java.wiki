@@ -1,6 +1,6 @@
 [Home](Home) › Getting started › Getting Started
 
-Your first hour with Hempdustry, from the first seed to the first hit, and then a map of where the mod goes after that. If the mod is not installed yet, start with [Installation](Installation).
+Your first hour with Hempdustry, from the first seed to the first hit, and then a map of where the mod goes after that. If the mod is not installed yet, start with [Installation](Installation). Here to run a server, build a modpack or write an addon instead? [Home](Home#find-your-way) has a start for each.
 
 > **The short version:** find hemp seeds → plant them on farmland → shear the plant twice while it grows → break it when it is ripe → put a bud over a sheet of paper in a crafting grid → hold the **Spliff** and hold right-click while you draw.
 

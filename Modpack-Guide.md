@@ -1,6 +1,6 @@
-[Home](Home) › Servers & modpacks › Modpack Guide
+[Home](Home) › Modpacks and data › Modpack Guide
 
-Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the mod hooks into the rest of a pack without a line of code — convention tags, pipes and hoppers, datapack recipes, loot, worldgen, compost and fuel, and quests. For pack makers. Every tag is listed on [Tags](Tags), every setting on [Configuration](Configuration). What 2.2 adds for pack makers (a client file a pack update leaves alone, a switch per kind of loot, game rules, datapack files that may leave out any key, a start-up log line naming what a pack changed) is on [Server Owners](Server-Owners).
+Putting Hempdustry 2 in a modpack: the licence, which jars, and every place the mod hooks into the rest of a pack without a line of code — convention tags, pipes and hoppers, datapack recipes, loot, worldgen, compost and fuel, and quests. For pack makers. Every tag is listed on [Tags](Tags), every setting on [Configuration](Configuration). What 2.2 adds for pack makers: a client file a pack update leaves alone ([Configuration](Configuration)), a switch per kind of loot ([Loot injection](#loot-injection)), game rules and a start-up log line naming what a pack changed ([Server Guide](Server-Guide)), datapack files that may leave out any key ([Datapacks](Datapacks)).
 
 **On this page:** [Can I include it?](#can-i-include-it) · [Jars and dependencies](#jars-and-dependencies) · [Recipe viewers](#recipe-viewers) · [Hooks that need no code](#hooks-that-need-no-code) · [Other mods it works with](#other-mods-it-works-with) · [Farms, harvesters and seasons](#farms-harvesters-and-seasons) · [Pipes, hoppers and dispensers](#pipes-hoppers-and-dispensers) · [Balance](#balance) · [Recipes](#recipes) · [Loot injection](#loot-injection) · [Worldgen](#worldgen) · [Compost, fuel and fire](#compost-fuel-and-fire) · [Quests and advancements](#quests-and-advancements) · [Caveats](#caveats) · [Stability](#stability)
 
@@ -171,9 +171,9 @@ Three layers, from the broadest to the finest:
    - *new in 2.2:* **genetics** — what each bud tier, potency band, resin step and resistance step is worth: `data/hempdustry/hempdustry/genetics/default.json`;
    - *new in 2.2:* **terpenes** — each terpene's colour and name: `data/<namespace>/hempdustry/terpene/<id>.json`.
 
-   The grow climate and genetics files may leave out any key, so a pack writes only the numbers it changes ([Server Owners](Server-Owners#datapack-registries)).
+   The grow climate and genetics files may leave out any key, so a pack writes only the numbers it changes ([Datapacks](Datapacks#grow-climate)).
 
-   Formats on [Datapacks](Datapacks) and [Server Owners](Server-Owners); a walk-through on [Custom Strains](Custom-Strains).
+   Formats on [Datapacks](Datapacks) and [Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen); a walk-through on [Custom Strains](Custom-Strains).
 3. **Recipes, loot tables and tags** — ordinary datapack files, re-read by `/reload`.
 
 Not reachable without code: each strain's base growth speed, the machines' base times (the config scales both), and the cauldron's yields. *Since 2.2* the Sifting Box's rates are recipes ([below](#recipes)).
@@ -190,7 +190,7 @@ Every recipe is a datapack recipe in `data/hempdustry/recipe/`, so KubeJS, Craft
 | `hempdustry:infused_shaped`, `hempdustry:infused_shapeless` | crafting that carries the Cannabutter's strength and quality onto the edible | as vanilla's shaped and shapeless, plus `offset` (the edible's potency against the butter's) |
 | `hempdustry:container_carried` | shapeless crafting where the bucket goes into the result instead of coming back (hemp milk, bhang) | as vanilla's shapeless |
 | `hempdustry:packing` | packing a pipe, a bong or the vaporizer; every combination comes from the strain and device data, so there is nothing to edit in it | `category` only |
-| `hempdustry:sifting` | *New in 2.2.* one Sifting Box input and its rate — `recipe/sifting/` | `ingredient`, `screen` (`plant` or `kief`), `levels`, optional `resin_levels` ([Server Owners](Server-Owners#the-sifting-boxs-recipes)) |
+| `hempdustry:sifting` | *New in 2.2.* one Sifting Box input and its rate — `recipe/sifting/` | `ingredient`, `screen` (`plant` or `kief`), `levels`, optional `resin_levels` ([Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen#sifting)) |
 | `hempdustry:stamped_shaped`, `hempdustry:stamped_shapeless` | *New in 2.2.* crafting over hemp matter that carries a chemotype (leaves, schwag, hash): it matches only when every piece shares one chemotype, and the result carries it | as vanilla's shaped and shapeless |
 | `hempdustry:stamped_smelting` | *New in 2.2.* smelting whose result keeps the chemotype of what burned (scorched hemp). Every furnace takes it as smelting | as vanilla's smelting, plus an optional `chemotype` that narrows the ingredient to that chemotype |
 | `hempdustry:stash_jar_upgrade` | *New in 2.2.* the gold and diamond Stash Jar upgrades in the grid, the jar's buds carried over; written by the mod, nothing to edit in it | none |
@@ -198,6 +198,190 @@ Every recipe is a datapack recipe in `data/hempdustry/recipe/`, so KubeJS, Craft
 Spliffs are ordinary `minecraft:crafting_shaped` recipes whose result carries a `hempdustry:smoke_contents` component. The machines measure strength and quality themselves; neither is part of a recipe.
 
 **Not recipes, so not in any recipe tool:** the cauldron's retting and washing, trimming and charas, cutting a hash bar, and what the vaporizer hands back. JEI and REI still show all of them.
+
+### A pack without smoking or edibles
+
+For a pack that wants hemp as a crop and a building material and nothing to smoke or eat, `effects.enabled: false` already takes every effect away. To take the items out of reach as well, drop these recipes. Every id below is a recipe the 2.2 build ships.
+
+| What | Recipe ids |
+|---|---|
+| the 20 smoking devices: every bong, the pipe, the vaporizer | `hempdustry:black_bong`, `hempdustry:blue_bong`, `hempdustry:bong`, `hempdustry:brown_bong`, `hempdustry:cyan_bong`, `hempdustry:gray_bong`, `hempdustry:green_bong`, `hempdustry:light_blue_bong`, `hempdustry:light_gray_bong`, `hempdustry:lime_bong`, `hempdustry:magenta_bong`, `hempdustry:orange_bong`, `hempdustry:pink_bong`, `hempdustry:purple_bong`, `hempdustry:red_bong`, `hempdustry:tinted_bong`, `hempdustry:vaporizer`, `hempdustry:white_bong`, `hempdustry:wooden_pipe`, `hempdustry:yellow_bong` |
+| packing a pipe, a bong or the vaporizer | `hempdustry:packing` |
+| the 111 spliff recipes | every `hempdustry:spliff_…` (listed below) |
+| the 36 moon rock recipes | every `hempdustry:moon_rock_…` (listed below) |
+| the edibles | `hempdustry:bhang_bucket`, `hempdustry:cannabutter_toast`, `hempdustry:dawamesk`, `hempdustry:space_brownie`, `hempdustry:space_cake`, `hempdustry:space_cookie` |
+| cannabutter, the Infuser's only recipe | `hempdustry:infusing` |
+
+<details><summary>Every spliff and moon rock recipe id</summary>
+
+```
+hempdustry:spliff_beldia_1
+hempdustry:spliff_beldia_2
+hempdustry:spliff_beldia_3
+hempdustry:spliff_beldia_with_charas_2
+hempdustry:spliff_beldia_with_charas_3
+hempdustry:spliff_beldia_with_filtered_hashish_2
+hempdustry:spliff_beldia_with_filtered_hashish_3
+hempdustry:spliff_beldia_with_hashish_2
+hempdustry:spliff_beldia_with_hashish_3
+hempdustry:spliff_cherry_wine_1
+hempdustry:spliff_cherry_wine_2
+hempdustry:spliff_cherry_wine_3
+hempdustry:spliff_cherry_wine_with_charas_2
+hempdustry:spliff_cherry_wine_with_charas_3
+hempdustry:spliff_cherry_wine_with_filtered_hashish_2
+hempdustry:spliff_cherry_wine_with_filtered_hashish_3
+hempdustry:spliff_cherry_wine_with_hashish_2
+hempdustry:spliff_cherry_wine_with_hashish_3
+hempdustry:spliff_crimson_1
+hempdustry:spliff_crimson_2
+hempdustry:spliff_crimson_3
+hempdustry:spliff_crimson_with_charas_2
+hempdustry:spliff_crimson_with_charas_3
+hempdustry:spliff_crimson_with_filtered_hashish_2
+hempdustry:spliff_crimson_with_filtered_hashish_3
+hempdustry:spliff_crimson_with_hashish_2
+hempdustry:spliff_crimson_with_hashish_3
+hempdustry:spliff_dud_weed_1
+hempdustry:spliff_dud_weed_2
+hempdustry:spliff_dud_weed_3
+hempdustry:spliff_dud_weed_with_charas_2
+hempdustry:spliff_dud_weed_with_charas_3
+hempdustry:spliff_dud_weed_with_filtered_hashish_2
+hempdustry:spliff_dud_weed_with_filtered_hashish_3
+hempdustry:spliff_dud_weed_with_hashish_2
+hempdustry:spliff_dud_weed_with_hashish_3
+hempdustry:spliff_echo_og_1
+hempdustry:spliff_echo_og_2
+hempdustry:spliff_echo_og_3
+hempdustry:spliff_echo_og_with_charas_2
+hempdustry:spliff_echo_og_with_charas_3
+hempdustry:spliff_echo_og_with_filtered_hashish_2
+hempdustry:spliff_echo_og_with_filtered_hashish_3
+hempdustry:spliff_echo_og_with_hashish_2
+hempdustry:spliff_echo_og_with_hashish_3
+hempdustry:spliff_ender_haze_1
+hempdustry:spliff_ender_haze_2
+hempdustry:spliff_ender_haze_3
+hempdustry:spliff_ender_haze_with_charas_2
+hempdustry:spliff_ender_haze_with_charas_3
+hempdustry:spliff_ender_haze_with_filtered_hashish_2
+hempdustry:spliff_ender_haze_with_filtered_hashish_3
+hempdustry:spliff_ender_haze_with_hashish_2
+hempdustry:spliff_ender_haze_with_hashish_3
+hempdustry:spliff_indica_1
+hempdustry:spliff_indica_2
+hempdustry:spliff_indica_3
+hempdustry:spliff_indica_with_charas_2
+hempdustry:spliff_indica_with_charas_3
+hempdustry:spliff_indica_with_filtered_hashish_2
+hempdustry:spliff_indica_with_filtered_hashish_3
+hempdustry:spliff_indica_with_hashish_2
+hempdustry:spliff_indica_with_hashish_3
+hempdustry:spliff_maui_wowie_1
+hempdustry:spliff_maui_wowie_2
+hempdustry:spliff_maui_wowie_3
+hempdustry:spliff_maui_wowie_with_charas_2
+hempdustry:spliff_maui_wowie_with_charas_3
+hempdustry:spliff_maui_wowie_with_filtered_hashish_2
+hempdustry:spliff_maui_wowie_with_filtered_hashish_3
+hempdustry:spliff_maui_wowie_with_hashish_2
+hempdustry:spliff_maui_wowie_with_hashish_3
+hempdustry:spliff_ruderalis_1
+hempdustry:spliff_ruderalis_2
+hempdustry:spliff_ruderalis_3
+hempdustry:spliff_ruderalis_with_charas_2
+hempdustry:spliff_ruderalis_with_charas_3
+hempdustry:spliff_ruderalis_with_filtered_hashish_2
+hempdustry:spliff_ruderalis_with_filtered_hashish_3
+hempdustry:spliff_ruderalis_with_hashish_2
+hempdustry:spliff_ruderalis_with_hashish_3
+hempdustry:spliff_sativa_1
+hempdustry:spliff_sativa_2
+hempdustry:spliff_sativa_3
+hempdustry:spliff_sativa_with_charas_2
+hempdustry:spliff_sativa_with_charas_3
+hempdustry:spliff_sativa_with_filtered_hashish_2
+hempdustry:spliff_sativa_with_filtered_hashish_3
+hempdustry:spliff_sativa_with_hashish_2
+hempdustry:spliff_sativa_with_hashish_3
+hempdustry:spliff_schwag_1
+hempdustry:spliff_schwag_2
+hempdustry:spliff_schwag_3
+hempdustry:spliff_warped_kush_1
+hempdustry:spliff_warped_kush_2
+hempdustry:spliff_warped_kush_3
+hempdustry:spliff_warped_kush_with_charas_2
+hempdustry:spliff_warped_kush_with_charas_3
+hempdustry:spliff_warped_kush_with_filtered_hashish_2
+hempdustry:spliff_warped_kush_with_filtered_hashish_3
+hempdustry:spliff_warped_kush_with_hashish_2
+hempdustry:spliff_warped_kush_with_hashish_3
+hempdustry:spliff_white_widow_1
+hempdustry:spliff_white_widow_2
+hempdustry:spliff_white_widow_3
+hempdustry:spliff_white_widow_with_charas_2
+hempdustry:spliff_white_widow_with_charas_3
+hempdustry:spliff_white_widow_with_filtered_hashish_2
+hempdustry:spliff_white_widow_with_filtered_hashish_3
+hempdustry:spliff_white_widow_with_hashish_2
+hempdustry:spliff_white_widow_with_hashish_3
+hempdustry:moon_rock_beldia_charas
+hempdustry:moon_rock_beldia_filtered_hashish
+hempdustry:moon_rock_beldia_hashish
+hempdustry:moon_rock_cherry_wine_charas
+hempdustry:moon_rock_cherry_wine_filtered_hashish
+hempdustry:moon_rock_cherry_wine_hashish
+hempdustry:moon_rock_crimson_charas
+hempdustry:moon_rock_crimson_filtered_hashish
+hempdustry:moon_rock_crimson_hashish
+hempdustry:moon_rock_dud_weed_charas
+hempdustry:moon_rock_dud_weed_filtered_hashish
+hempdustry:moon_rock_dud_weed_hashish
+hempdustry:moon_rock_echo_og_charas
+hempdustry:moon_rock_echo_og_filtered_hashish
+hempdustry:moon_rock_echo_og_hashish
+hempdustry:moon_rock_ender_haze_charas
+hempdustry:moon_rock_ender_haze_filtered_hashish
+hempdustry:moon_rock_ender_haze_hashish
+hempdustry:moon_rock_indica_charas
+hempdustry:moon_rock_indica_filtered_hashish
+hempdustry:moon_rock_indica_hashish
+hempdustry:moon_rock_maui_wowie_charas
+hempdustry:moon_rock_maui_wowie_filtered_hashish
+hempdustry:moon_rock_maui_wowie_hashish
+hempdustry:moon_rock_ruderalis_charas
+hempdustry:moon_rock_ruderalis_filtered_hashish
+hempdustry:moon_rock_ruderalis_hashish
+hempdustry:moon_rock_sativa_charas
+hempdustry:moon_rock_sativa_filtered_hashish
+hempdustry:moon_rock_sativa_hashish
+hempdustry:moon_rock_warped_kush_charas
+hempdustry:moon_rock_warped_kush_filtered_hashish
+hempdustry:moon_rock_warped_kush_hashish
+hempdustry:moon_rock_white_widow_charas
+hempdustry:moon_rock_white_widow_filtered_hashish
+hempdustry:moon_rock_white_widow_hashish
+```
+
+</details>
+
+**How to drop one with a datapack:** recipes are ordinary datapack files, `data/hempdustry/recipe/<path>.json`. Copy the mod's file to the same path in your datapack and add both loaders' "never load" conditions to it, beside its `type`; one file then works on Fabric and NeoForge:
+
+```json
+  "fabric:load_conditions": [
+    { "condition": "fabric:not", "value": { "condition": "fabric:true" } }
+  ],
+  "neoforge:conditions": [
+    { "type": "neoforge:false" }
+  ],
+```
+
+On a Minecraft version KubeJS runs on, `ServerEvents.recipes(event => event.remove({ id: 'hempdustry:wooden_pipe' }))` does the same per id.
+
+What stays: plants still grow and drop buds, the Sifting Box, the Hemp Press and the Stash Jar still work, and buds and hash do nothing with effects off. With cannabutter gone, the Decarboxylator and the Infuser have nothing left to make; drop `hempdustry:decarboxylator` and `hempdustry:infuser` too if you would rather not show them. The advancements about smoking and edibles can then no longer be earned.
+
+A mod can also refuse any single hit before anything is spent, to make smoking depend on a region, a rank or a dimension: on Fabric the `HempdustryEvents.ALLOW_SMOKE` callback, on NeoForge `AllowSmokeEvent` ([Addon Development](Addon-Development#the-addon-events)). KubeJS has no build for Minecraft 26.3, so there a small addon mod does it.
 
 ## Loot injection
 
@@ -249,7 +433,7 @@ All table ids are `minecraft:`. Seeds in grass come from Purple Kush and Lemon H
 
 ## Worldgen
 
-Wild hemp is placed by biome tag on both loaders. Edit a tag to move a plant; empty it (`"replace": true` with no values) to stop it generating. Changes need a restart and apply only to newly generated chunks.
+Wild hemp is placed by biome tag on both loaders. Edit a tag to move a plant; empty it (`"replace": true` with no values) to stop it generating. Changes need a restart and apply only to newly generated chunks. Removing a wild plant can leave a strain's seeds to loot alone; with the [loot switches](Configuration) off as well, that strain may not be had in survival at all.
 
 | Wild plant | Biome tag | Vanilla biomes in it |
 |---|---|---|
@@ -323,4 +507,4 @@ Every public release, betas included, keeps what the last one had: item and bloc
 
 ---
 
-**See also:** [Tags](Tags) · [Datapacks](Datapacks) · [Configuration](Configuration) · [Server Owners](Server-Owners) · [Server Guide](Server-Guide) · [Stash Jar](Stash-Jar)
+**See also:** [Tags](Tags) · [Datapacks](Datapacks) · [Configuration](Configuration) · [Server Guide](Server-Guide) · [Stash Jar](Stash-Jar)

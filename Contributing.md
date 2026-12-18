@@ -82,7 +82,7 @@ Resource pack authors who want to retexture the mod rather than contribute to it
 
 ## Translations
 
-The mod ships in nineteen locales, and Russian is catching up with 2.1 and 2.2. [Translating](Translating) lists each locale's status, where the files are and the house style, and says how to send your work.
+The mod ships in nineteen locales, and help is welcome on any of them, the ones already done included: Russian especially is catching up with 2.1 and 2.2, and a second pair of hands there is welcome. [Translating](Translating) lists each locale's status, where the files are and the house style, and says how to send your work.
 
 ## What the mod will not take
 

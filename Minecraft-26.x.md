@@ -1,4 +1,4 @@
-[Home](Home) › Getting started › Minecraft 26.x
+[Home](Home) › Minecraft versions › Minecraft 26.x
 
 What the Minecraft 26.x builds do that the 1.21.11 and 1.21.1 builds cannot. Everything else in the mod is the same as on 1.21.11 and 1.21.1; this page is only the difference. On this wiki, **26.x** means 26.1.2, 26.2 and 26.3: there is no build for 26.1 or 26.1.1. Only **26.3** keeps getting updates, and it has **2.2.0**; **2.1.2** is the last build for 26.2 and 26.1.2, which have none of what 2.2 adds.
 

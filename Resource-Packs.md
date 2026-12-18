@@ -1,4 +1,4 @@
-[Home](Home) › Servers & modpacks › Resource Packs
+[Home](Home) › Modpacks and data › Resource Packs
 
 Where Hempdustry 2 keeps its art, models, block states and sounds, and the rules a replacement has to keep so it draws right. For resource pack artists. The paths are the same on Fabric and NeoForge; where Minecraft 26.2 and 26.3 or 1.21.1 differ, [the last two sections](#differences-on-minecraft-262-and-263) say how.
 

@@ -1,4 +1,4 @@
-[Home](Home) › Getting started › Minecraft 1.18.2 and Hemp-Craft
+[Home](Home) › Minecraft versions › Minecraft 1.18.2 and Hemp-Craft
 
 Hempdustry 2 on **Minecraft 1.18.2, for Forge**, and how it opens a **Hemp-Craft** world (or a **GanjaCraft** 1.16.5 one) so you can keep playing in it. It is the same mod as on the newer versions, minus the few things Minecraft 1.18.2 itself cannot hold.
 
@@ -59,7 +59,7 @@ Moving a 1.18.2 world on to a newer Minecraft version has not been tried yet. Ke
 | **Needs** | Minecraft 1.18.2, Forge **40.3.12** or newer, Java 17. JEI 10 or REI 8 is optional |
 | **`pack.mcmeta`** | `pack_format` **9** for data packs, **8** for resource packs |
 | **Config** | the same file and the same keys as 2.1 has on every other version; the settings 2.2 added are not in it ([Configuration](Configuration)) |
-| **Datapacks** | the same `hempdustry:` ids, but 1.18.2's folders, recipes and loot are written the old way ([Datapacks](Datapacks#minecraft-1165-and-1182)) |
+| **Datapacks** | the same `hempdustry:` ids, but 1.18.2's folders, recipes and loot are written the old way ([Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen#minecraft-1165-and-1182)) |
 | **Hemp-Craft** | nothing to set up. Take the Hemp-Craft jar out of the server's `mods` folder and start the server |
 
 See also: [Installation](Installation) · [About](About) · [FAQ](FAQ) · [Stability Promise](Stability-Promise)

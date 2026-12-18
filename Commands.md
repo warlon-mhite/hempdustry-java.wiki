@@ -1,4 +1,4 @@
-[Home](Home) › Servers & modpacks › Commands
+[Home](Home) › Running a server › Commands
 
 Hempdustry adds one command, `/hempdustry`, with three subcommands: `reload` re-reads the config, and *new in 2.2* `inspect` tells everything about one plant or Stash Jar, and `config` lists every setting the server runs with and where each comes from. This page covers them, and the vanilla commands that are most useful with the mod: giving items (including a packed bong, a dosed edible or a bud of a given tier), finding where wild hemp grows, testing loot, and resetting advancements. For server owners, pack makers and anyone testing in a creative world.
 
@@ -79,7 +79,7 @@ It reads the plant without changing it, and never loads a chunk: a plant whose s
 2. In a game that hosts its own world, the same for that game's own `config/hempdustry-client.json`, and whether it could be read in full. A dedicated server says it reads none: client preferences are each player's own.
 3. Each datapack registry (strains, terpenes, devices, edibles, the green-out, the grow climate, the genetics): how many entries it holds, and any that came from a pack other than the mod's own, each named with the pack that **replaced** a file the mod ships or **added** a new one.
 
-It reports the registries as the world loaded them: after `/reload` with a changed datapack, a restart is still what brings a registry change in. The server writes the same facts once to its log when it starts, in one line, and only when something differs from the mod's defaults ([Server Owners](Server-Owners#the-start-up-line)).
+It reports the registries as the world loaded them: after `/reload` with a changed datapack, a restart is still what brings a registry change in. The server writes the same facts once to its log when it starts, in one line, and only when something differs from the mod's defaults ([Server Guide](Server-Guide#dedicated-server-notes)).
 
 ## Giving items
 
@@ -168,7 +168,7 @@ It puts the Overworld at 4:20 in the afternoon (tick 10333). It tab-completes, n
 |---|---|
 | `/reload` | re-reads recipes, tags, loot tables and advancements, and puts the mod's loot additions back in with the current config. **Not** the datapack registries (strains, terpenes, the device, edible and green-out data, the grow climate, the genetics): those need a restart |
 | `/gamerule hempdustry:mildew false` | *New in 2.2.* turns one of the mod's five switches off in this world alone; the others are `hempdustry:effects`, `green_outs`, `mobs_drawn_to_hemp` and `plant_stress` ([Server Guide](Server-Guide#game-rules)) |
-| `/locate biome #hempdustry:indica_flower_gen` | the nearest biome where wild Purple Kush grows. There is no structure to `/locate`; a biome tag is the closest you can get. The others: `#hempdustry:indica_flower_gen_cave` (Purple Kush in lush caves), `#hempdustry:sativa_flower_gen`, `#hempdustry:sativa_flower_gen_sparse` and `#hempdustry:sativa_flower_gen_rare` (Lemon Haze, from common to rare), `#hempdustry:beldia_gen` (Beldía), and *from 2.2* one per wild strain, all listed on [Server Owners](Server-Owners#removing-wild-plants). On 1.18.2 and 1.16.5 these tags do not exist (the wild plants are placed by biome in code there) and the command is `/locatebiome` with a single biome |
+| `/locate biome #hempdustry:indica_flower_gen` | the nearest biome where wild Purple Kush grows. There is no structure to `/locate`; a biome tag is the closest you can get. The others: `#hempdustry:indica_flower_gen_cave` (Purple Kush in lush caves), `#hempdustry:sativa_flower_gen`, `#hempdustry:sativa_flower_gen_sparse` and `#hempdustry:sativa_flower_gen_rare` (Lemon Haze, from common to rare), `#hempdustry:beldia_gen` (Beldía), and *from 2.2* one per wild strain, all listed on [Tags](Tags#biome-tags). On 1.18.2 and 1.16.5 these tags do not exist (the wild plants are placed by biome in code there) and the command is `/locatebiome` with a single biome |
 | `/loot give @s loot minecraft:chests/desert_pyramid` | rolls a chest's loot table into your inventory — a quick way to check what the mod adds, and that `loot.enabled`, a loot switch or `loot.chanceMultiplier` did what you meant. Any vanilla table works: `chests/shipwreck_supply`, `chests/simple_dungeon`, `chests/village/village_plains_house`… |
 | `/advancement revoke @s from hempdustry:hempdustry` | resets the whole Hempdustry tab for a player. Its root is `hempdustry:hempdustry` (*High Hopes*); `grant` instead of `revoke` gives the whole tab, hidden advancements included. *New in 2.2:* the Strains tab's root is `hempdustry:strain_gauge`. Single ones are `only hempdustry:<id>` — see [Advancements](Advancements) |
 | `/datapack list enabled` | checks that a datapack with your own strain or balance files is switched on |
@@ -176,4 +176,4 @@ It puts the Overworld at 4:20 in the afternoon (tick 10333). It tab-completes, n
 
 ---
 
-**See also:** [Server Owners](Server-Owners) · [Configuration](Configuration) · [Server Guide](Server-Guide) · [Items and Blocks](Items-and-Blocks) · [Datapacks](Datapacks)
+**See also:** [Configuration](Configuration) · [Server Guide](Server-Guide) · [Items and Blocks](Items-and-Blocks) · [Datapacks](Datapacks)

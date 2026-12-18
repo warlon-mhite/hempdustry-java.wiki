@@ -25,11 +25,12 @@ and a few jokes.
 
 | I want to… | Start here | Then |
 |---|---|---|
-| **play** | [Installation](Installation) → [Getting Started](Getting-Started) | the pages under Growing, Smoking, Hash, Kitchen and Building in the sidebar; [FAQ](FAQ) when stuck |
-| **run a server** | [Server Guide](Server-Guide) | [Configuration](Configuration) · [Commands](Commands) · [Config builder ↗](https://hempdustry.fun/#config-builder) |
-| **put it in a modpack** | [Modpack Guide](Modpack-Guide) | [Tags](Tags) · [Datapacks](Datapacks) · [Custom Strains](Custom-Strains) |
-| **write an addon, a datapack or a resource pack** | [Addon Development](Addon-Development) · [Datapacks](Datapacks) · [Resource Packs](Resource-Packs) | [Stability Promise](Stability-Promise) |
-| **help make the mod** | [Contributing](Contributing) | [Building from Source](Building-from-Source) · [Translating](Translating) |
+| **play** | [Installation](Installation) → [Getting Started](Getting-Started) | the pages under Growing, Smoking and hash, Kitchen and Building in the sidebar; [FAQ](FAQ) when stuck |
+| **run a server** | [Server Guide](Server-Guide) | [Configuration](Configuration) · [Commands](Commands) · [Config builder ↗](https://hempdustry.fun/#config-builder) · [Datapacks](Datapacks) for the grow climate and genetics numbers |
+| **put it in a modpack** | [Modpack Guide](Modpack-Guide) | [Tags](Tags) · [Datapacks](Datapacks) · [Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen) · [Custom Strains](Custom-Strains) |
+| **write an addon, a datapack or a resource pack** | [Addon Development](Addon-Development) · [Datapacks](Datapacks) · [Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen) · [Resource Packs](Resource-Packs) | [Stability Promise](Stability-Promise) |
+| **play on an older Minecraft version** | [Installation](Installation#which-file) | [Minecraft 26.x](Minecraft-26.x) · [Minecraft 1.18.2 and Hemp-Craft](Minecraft-1.18.2-and-Hemp-Craft) · [Minecraft 1.16.5 and GanjaCraft](Minecraft-1.16.5-and-GanjaCraft) |
+| **help make the mod** (code, art, a translation or a better word in one) | [Contributing](Contributing) | [Building from Source](Building-from-Source) · [Translating](Translating) |
 | **look something up** | [Items and Blocks](Items-and-Blocks) | [Genetics](Genetics) · [Advancements](Advancements) · [Glossary](Glossary) |
 
 ## What's in it

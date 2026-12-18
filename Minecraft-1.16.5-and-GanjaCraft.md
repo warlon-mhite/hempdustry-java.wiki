@@ -1,4 +1,4 @@
-[Home](Home) › Getting started › Minecraft 1.16.5 and GanjaCraft
+[Home](Home) › Minecraft versions › Minecraft 1.16.5 and GanjaCraft
 
 Hempdustry 2 on **Minecraft 1.16.5, for Forge**, and how it opens a **GanjaCraft** world so you can keep playing in it. It is the same mod as on the newer versions, minus what Minecraft 1.16.5 itself does not have. This page covers what is different, which GanjaCraft builds it reads, what each GanjaCraft item becomes, and what does not come through.
 
@@ -175,7 +175,7 @@ A 1.16.5 world, a converted GanjaCraft world included, can be taken to a newer M
 | **Needs** | Minecraft 1.16.5, Forge **36.2.39** or newer, Java 8. JEI 7 is optional |
 | **`pack.mcmeta`** | `pack_format` **6**, for data packs and resource packs alike |
 | **Config** | the same file and the same keys as 2.1 has on every other version; the settings 2.2 added are not in it ([Configuration](Configuration)) |
-| **Ids** | the same `hempdustry:` ids as on the newer versions, so a world moves up with everything it holds, apart from the things listed [above](#what-1165-does-not-have). A datapack does not move unchanged: 1.16.5's folders, recipes and loot are written the old way ([Datapacks](Datapacks#minecraft-1165-and-1182)) |
+| **Ids** | the same `hempdustry:` ids as on the newer versions, so a world moves up with everything it holds, apart from the things listed [above](#what-1165-does-not-have). A datapack does not move unchanged: 1.16.5's folders, recipes and loot are written the old way ([Recipes, Loot and Worldgen](Recipes-Loot-and-Worldgen#minecraft-1165-and-1182)) |
 | **GanjaCraft** | nothing to set up. Take the GanjaCraft jar out of the server's `mods` folder and start the server. Players' inventories convert when each player first joins |
 
 See also: [Installation](Installation) · [About](About) · [FAQ](FAQ) · [Stability Promise](Stability-Promise)

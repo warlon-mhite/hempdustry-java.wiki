@@ -1,4 +1,4 @@
-[Home](Home) › Hash › Hash and Concentrates
+[Home](Home) › Smoking and hash › Hash and Concentrates
 
 ![A hash bench: a Sifting Box, a hot Hemp Press and a table of hash](images/screens/hash-bench.webp)
 
